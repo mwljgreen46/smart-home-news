@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-06",
   "news": [
     {
       "id": 1,
@@ -22230,6 +22230,564 @@
       "published": "2026-11-29",
       "categoryLabel": "数据安全",
       "id": 1241
+    },
+    {
+      "date": "2026-12-06",
+      "category": "tech",
+      "title": "DeepSeek开源DeepInfer在华为昇腾平台生产级推理代码，国产算力软件生态成关键",
+      "summary": "12月1日DeepSeek宣布开源自研高性能推理框架DeepInfer在华为昇腾平台上的生产级推理代码，重点优化通信、内存管理与任务调度。此举被解读为国产芯片最缺的可复现软件生态得到补强，也带动A股国产算力产业链重估。",
+      "source": "21财经",
+      "url": "https://m.21jingji.com/article/20261203/herald/4a8a9be835bc00213c407b8cb209faed.html",
+      "keywords": [
+        "DeepSeek",
+        "昇腾",
+        "DeepInfer",
+        "推理框架",
+        "国产算力"
+      ],
+      "published": "2026-12-03",
+      "categoryLabel": "技术前沿",
+      "id": 1242
+    },
+    {
+      "date": "2026-12-06",
+      "category": "tech",
+      "title": "Matter 1.6.1 跟进发布，补齐群组控制与低功耗设备稳定性",
+      "summary": "Matter 1.6.1 版本在 1.6 基础上跟进发布，未引入新设备类型，主要补齐群组控制、低功耗设备等既有功能的稳定性。文章同时指出 Matter 认证设备在新家落地中仍存在多平台适配等落地坑点。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/aqrk6lov/",
+      "keywords": [
+        "Matter 1.6.1",
+        "群组控制",
+        "低功耗",
+        "互操作",
+        "认证"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "技术前沿",
+      "id": 1243
+    },
+    {
+      "date": "2026-12-06",
+      "category": "tech",
+      "title": "芯原戴伟民：端侧AI拐点将至，增量终端市场风景在中国",
+      "summary": "芯原股份戴伟民表示，机器人机械运动与基础感知能力已较成熟，但承担环境理解、任务规划的“大脑”AI仍是瓶颈，端侧AI拐点临近。他判断中国厂商在端侧芯片与增量终端市场具备明显优势。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkavuna6358172.shtml",
+      "keywords": [
+        "端侧AI",
+        "芯片",
+        "具身智能",
+        "任务规划",
+        "终端市场"
+      ],
+      "published": "2026-12-03",
+      "categoryLabel": "技术前沿",
+      "id": 1244
+    },
+    {
+      "date": "2026-12-06",
+      "category": "tech",
+      "title": "国产端侧AI芯片竞速：从参数比拼走向落地决胜",
+      "summary": "行业分析指出，把即时响应、隐私敏感与情境感知类任务放到设备端完成、复杂推理交由云端处理，已成为终端产品的常见架构选择。国内端侧芯片厂商的竞争焦点正从算力参数转向实际落地能力。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4056580680840839",
+      "keywords": [
+        "端侧芯片",
+        "云边协同",
+        "隐私",
+        "架构选择",
+        "国产芯片"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "技术前沿",
+      "id": 1245
+    },
+    {
+      "date": "2026-12-06",
+      "category": "tech",
+      "title": "35B档位端侧多模态模型落地本地，复杂推理与轻量Agent任务可离线完成",
+      "summary": "端侧模型此前长期被限制在几B参数量级，35B档模型真正进入本地，意味着复杂推理、代码编写与轻量级Agent任务首次能在终端离线完成，数据无需离开设备，为家庭隐私敏感场景提供技术基础。",
+      "source": "网易",
+      "url": "https://www.163.com/dy/article/LDAR37L505118DFD.html",
+      "keywords": [
+        "端侧多模态",
+        "35B",
+        "离线推理",
+        "Agent",
+        "数据本地化"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "技术前沿",
+      "id": 1246
+    },
+    {
+      "date": "2026-12-06",
+      "category": "tech",
+      "title": "Amazon EC2 at the Edge 进入受限预览，把实例计算推到边缘节点",
+      "summary": "AWS 推出面向数据包处理优化的 EC2 Edge 实例，可在靠近用户的边缘站点运行通用工作负载。该方向为家庭网关、区域边缘计算等轻量化算力部署提供了云厂商侧的实现路径。",
+      "source": "Amazon Web Services",
+      "url": "https://aws.amazon.com/ec2/edge/",
+      "keywords": [
+        "EC2 Edge",
+        "边缘计算",
+        "云边协同",
+        "实例",
+        "AWS"
+      ],
+      "published": "2026-11-29",
+      "categoryLabel": "技术前沿",
+      "id": 1247
+    },
+    {
+      "date": "2026-12-06",
+      "category": "tech",
+      "title": "Qwen 4 发布，主打端侧与本地应用的高性能智能",
+      "summary": "Hugging Face 宣布推出 Qwen 4，定位为面向端侧与本地应用的前沿智能模型。业界认为这标志着产业正从纯云端推理转向在边缘与本地设备上直接运行高能力AI。",
+      "source": "AIToolly",
+      "url": "https://aitoolly.com/ai-news/article/2026-12-05-welcome-qwen-4-hugging-face-announces-cutting-edge-intelligence-for-on-device-applications",
+      "keywords": [
+        "Qwen 4",
+        "端侧应用",
+        "本地推理",
+        "Hugging Face",
+        "大模型"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "技术前沿",
+      "id": 1248
+    },
+    {
+      "date": "2026-12-06",
+      "category": "policy",
+      "title": "黑龙江9部门联合印发《促进智能家居消费行动实施方案》，七大举措激发消费潜力",
+      "summary": "黑龙江省商务厅、省发改委、省工信厅等9部门联合印发《促进智能家居消费行动实施方案》，从产品升级、场景推广、回收支持等七大方面推动智能家居消费。地方层面以政策组合拳拉动全屋智能需求。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1108963951_121124542",
+      "keywords": [
+        "智能家居",
+        "消费促进",
+        "实施方案",
+        "黑龙江",
+        "全屋智能"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "政策标准",
+      "id": 1249
+    },
+    {
+      "date": "2026-12-06",
+      "category": "policy",
+      "title": "上海发布住房品质新规：2030年建成“安全、舒适、绿色、智慧”住房体系",
+      "summary": "上海印发《关于进一步提升本市住房品质的实施方案》，提出到2030年围绕标准、设计、材料、建造、运维、治理六个环节，建立政策、标准、技术、产业四大体系。方案同时推动BIM与智慧住建应用。",
+      "source": "21财经",
+      "url": "https://m.21jingji.com/article/20261201/herald/ffbc7d7b913d7b405e87f6da71829bb3.html",
+      "keywords": [
+        "好房子",
+        "住房品质",
+        "智慧住建",
+        "BIM",
+        "上海"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "政策标准",
+      "id": 1250
+    },
+    {
+      "date": "2026-12-06",
+      "category": "policy",
+      "title": "工信部就9项人形机器人强制性国家标准拟立项征求意见",
+      "summary": "随着人形机器人进入家庭陪护、养老医疗、儿童看护和公共服务等场景，工信部就拟制定的9项人形机器人强制性国标公开征求意见。标准落地将直接影响家用机器人产品的安全底线与准入门槛。",
+      "source": "42号电波",
+      "url": "https://ai.42how.com/article/miit-humanoid-robot-mandatory-national-standards",
+      "keywords": [
+        "人形机器人",
+        "强制性国标",
+        "工信部",
+        "家庭陪护",
+        "标准立项"
+      ],
+      "published": "2026-12-03",
+      "categoryLabel": "政策标准",
+      "id": 1251
+    },
+    {
+      "date": "2026-12-06",
+      "category": "policy",
+      "title": "住建部等九部门发文：到2030年打造一批高水平“城市治理智能体”",
+      "summary": "住房城乡建设部联合国家发改委等九部门印发《关于实施“人工智能+城市治理”行动的意见》，聚焦提升城市智慧高效治理水平。意见提出到2030年打造一批高水平城市治理智能体，为社区与家庭侧治理场景提供政策指引。",
+      "source": "投资财经",
+      "url": "https://renzhiwake.com/news/news-bb35a5286a4f",
+      "keywords": [
+        "人工智能+城市治理",
+        "智能体",
+        "住建部",
+        "2030",
+        "社区治理"
+      ],
+      "published": "2026-12-02",
+      "categoryLabel": "政策标准",
+      "id": 1252
+    },
+    {
+      "date": "2026-12-06",
+      "category": "policy",
+      "title": "深圳以《全屋智能应用推广和产业发展的行动方案（2026—2028年）》为统领推进数字家庭",
+      "summary": "深圳市以全屋智能行动方案为统领，龙岗区作为全国首批数字家庭建设试点，已挖掘全屋智能项目60多个、总投资约2.7亿元，推动超万套住房落地，并构建“数字家园”平台体系。",
+      "source": "网易",
+      "url": "https://www.163.com/dy/article/LD16JQTV0530RTB0.html",
+      "keywords": [
+        "全屋智能",
+        "数字家庭",
+        "深圳龙岗",
+        "行动方案",
+        "保障房"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "政策标准",
+      "id": 1253
+    },
+    {
+      "date": "2026-12-06",
+      "category": "policy",
+      "title": "AI赋能家居家电：从单打独斗转向全行业联合攻坚，配套制度与标准待完善",
+      "summary": "行业观点提出，AI家居家电创新需从单点突破转向全行业联合攻坚，将家庭场景优势转化为技术与标准优势。同时需明确AI家居家电的安全、数据合规与责任认定规则，完善适老化和无障碍要求。",
+      "source": "光明网",
+      "url": "https://m.gmw.cn/2026-12/01/content_39132690.htm",
+      "keywords": [
+        "AI家居家电",
+        "数据合规",
+        "适老化",
+        "标准体系",
+        "责任认定"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "政策标准",
+      "id": 1254
+    },
+    {
+      "date": "2026-12-06",
+      "category": "product",
+      "title": "Aqara Hub M3 成桥接中枢，让 Aqara Zigbee 设备接入 Matter 生态",
+      "summary": "Aqara 在首批 Matter 兼容设备中推出 Hub M3，其定位是让自家 Zigbee 设备支持 Matter，从而把既有非 Matter 存量设备带入统一生态。该思路代表“中枢桥接”正成为跨生态互通的主流产品路线。",
+      "source": "Matter Homelab",
+      "url": "https://matterhomelab.com/posts/aqara-hub-m3-matter/",
+      "keywords": [
+        "Aqara Hub M3",
+        "Matter",
+        "Zigbee",
+        "桥接",
+        "家庭中枢"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "产品方案",
+      "id": 1255
+    },
+    {
+      "date": "2026-12-06",
+      "category": "product",
+      "title": "Matter over Wi-Fi 认证设备已达1804款，涵盖灯泡、插座、开关、恒温器等",
+      "summary": "Matter Catalog 统计显示，Wi-Fi 传输的 Matter 认证设备已达1804款，覆盖灯泡、插座、开关与恒温器等品类。数据显示 Thread 与 Wi-Fi 设备混合组网时需要 Thread 边界路由器连接，是家庭网关选型的关键考量。",
+      "source": "Matter Catalog",
+      "url": "https://mattercatalog.com/seo/matter-over-wifi-devices",
+      "keywords": [
+        "Matter over Wi-Fi",
+        "认证设备",
+        "Thread边界路由器",
+        "智能家居",
+        "1804款"
+      ],
+      "published": "2026-12-03",
+      "categoryLabel": "产品方案",
+      "id": 1256
+    },
+    {
+      "date": "2026-12-06",
+      "category": "product",
+      "title": "美的“美享家”以AI智能管家“小美”为中心实现全品类家电深度联动",
+      "summary": "作为美的集团推出的全屋智能家电解决方案，美享家以AI智能管家“小美”为中心，实现全品类家电的深度联动与主动服务。方案体现了从单品智能向家庭级主动式服务的演进方向。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1280/12800338.html",
+      "keywords": [
+        "美享家",
+        "美的",
+        "AI智能管家",
+        "全屋智能",
+        "主动服务"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "产品方案",
+      "id": 1257
+    },
+    {
+      "date": "2026-12-06",
+      "category": "product",
+      "title": "旧安卓手机改造为家庭私人AI服务器：本地模型不交月费、数据不出门",
+      "summary": "文章实测用闲置安卓机改造家庭AI服务器，依托4B级Qwen3.5等端侧模型即可应付日常杂活，无需云端订阅且数据不外传。该方案显著降低了家庭本地算力的入门门槛。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/a4q48m9k/",
+      "keywords": [
+        "旧手机改造",
+        "本地大模型",
+        "家庭服务器",
+        "Qwen",
+        "数据不出门"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "产品方案",
+      "id": 1258
+    },
+    {
+      "date": "2026-12-06",
+      "category": "product",
+      "title": "家用摄像头实测：端侧AI算力与算法模型决定识别准确率与误报率",
+      "summary": "萤石、360、小米等家用无线摄像头实测显示，选型应紧扣三条主线：传感器尺寸与ISP调校决定画质下限，端侧AI算力与算法模型决定识别准确率与误报率，网络协议栈决定接入稳定性。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1109383756_122645258",
+      "keywords": [
+        "家用摄像头",
+        "端侧AI",
+        "ISP",
+        "算法模型",
+        "协议栈"
+      ],
+      "published": "2026-12-02",
+      "categoryLabel": "产品方案",
+      "id": 1259
+    },
+    {
+      "date": "2026-12-06",
+      "category": "product",
+      "title": "Matter 1.6 规格发布跟进：认证设备与功能清单持续扩容",
+      "summary": "Matter Catalog 持续跟踪 Matter 1.6 及 1.6.1 版本的发布节奏、认证证书与型号统计。目前 1.6.1 版本尚未有新的证书与型号记录，配套设备仍以 1.6 及以下版本为主。",
+      "source": "Matter Catalog",
+      "url": "https://mattercatalog.com/matter-versions/1-6",
+      "keywords": [
+        "Matter 1.6",
+        "认证统计",
+        "固件升级",
+        "CSA",
+        "设备版本"
+      ],
+      "published": "2026-11-29",
+      "categoryLabel": "产品方案",
+      "id": 1260
+    },
+    {
+      "date": "2026-12-06",
+      "category": "scenario",
+      "title": "数字家庭建设随居民需求走：老旧小区改造后居民自费加装全屋智能",
+      "summary": "以合肥瑶海区教师新村A区为例，老旧小区完成改造后居民自费加装全屋智能系统。文章指出各地数字家庭建设正转向以场景化应用为牵引，重点覆盖安防、看护、家务、环境与医疗等方向。",
+      "source": "澎湃新闻",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34595324",
+      "keywords": [
+        "数字家庭",
+        "老旧小区",
+        "全屋智能",
+        "场景化应用",
+        "改造"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "场景落地",
+      "id": 1261
+    },
+    {
+      "date": "2026-12-06",
+      "category": "scenario",
+      "title": "科技适老：毫米波雷达防摔监测仪等设备在养老驿站与居家场景落地",
+      "summary": "进博会现场集中展示毫米波雷达防摔监测仪、可升降智能护理床、AI陪伴玩具等科技适老化设备，相关设备已在部分养老驿站和居民居家落地。工作人员坦言监测覆盖有限，需在玄关、客厅多点布设才能形成防护网。",
+      "source": "光明网",
+      "url": "https://life.gmw.cn/2026-12/02/content_39134695.htm",
+      "keywords": [
+        "科技适老",
+        "毫米波雷达",
+        "防摔监测",
+        "养老驿站",
+        "居家照护"
+      ],
+      "published": "2026-12-02",
+      "categoryLabel": "场景落地",
+      "id": 1262
+    },
+    {
+      "date": "2026-12-06",
+      "category": "scenario",
+      "title": "成都居家养老：家庭陪伴机器人以移动底盘补位全屋跟随陪护",
+      "summary": "成都家庭陪伴机器人进入居家养老日常场景，搭载移动底盘后可支持全屋跟随陪护，家属联动端口便于子女远程了解长辈居家状态。健康数据记录与家属端联动后，提醒、报警与状态查看实现衔接。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1110201432_123036280",
+      "keywords": [
+        "陪伴机器人",
+        "居家养老",
+        "移动底盘",
+        "家属联动",
+        "成都"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "场景落地",
+      "id": 1263
+    },
+    {
+      "date": "2026-12-06",
+      "category": "scenario",
+      "title": "深圳龙岗957套保障性住房按数字家庭标准建设，搭载鸿蒙全屋智能",
+      "summary": "深圳市龙岗区安居麒龙苑及麟龙苑的957套保障性住房全部按数字家庭标准建设，搭载华为鸿蒙系统全屋智能。龙岗区作为全国首批数字家庭建设试点，已推动超万套住房落地。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1108463167_121119268",
+      "keywords": [
+        "保障性住房",
+        "数字家庭",
+        "鸿蒙",
+        "龙岗区",
+        "全屋智能"
+      ],
+      "published": "2026-11-30",
+      "categoryLabel": "场景落地",
+      "id": 1264
+    },
+    {
+      "date": "2026-12-06",
+      "category": "scenario",
+      "title": "具身养老机器人落地社区居家：已在浙苏鲁川多省养老项目应用",
+      "summary": "2026年居家及机构场景具身养老机器人选型推荐显示，相关产品已在浙江、江苏、山东、四川等省份的社区居家养老服务项目中落地，配合社区完成独居老人日常巡护、慢病指标监测与应急呼叫响应。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1108931121_121848417",
+      "keywords": [
+        "具身机器人",
+        "社区养老",
+        "独居老人",
+        "巡护",
+        "应急呼叫"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "场景落地",
+      "id": 1265
+    },
+    {
+      "date": "2026-12-06",
+      "category": "scenario",
+      "title": "住宅3.0时代：Matter改善跨品牌整合，但复杂情境自动化仍需同一生态",
+      "summary": "文章指出Matter协议确实改善了部分跨品牌整合问题，但目前支持品项仍以灯具、插座为主，复杂情境自动化在单一生态内最顺畅。这为家庭AI接管不同房间的落地边界提供了现实参照。",
+      "source": "民生电子报",
+      "url": "https://lifenews.com.tw/628186",
+      "keywords": [
+        "住宅3.0",
+        "Matter",
+        "跨品牌",
+        "情境自动化",
+        "生态"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "场景落地",
+      "id": 1266
+    },
+    {
+      "date": "2026-12-06",
+      "category": "scenario",
+      "title": "家庭联防方案升级：守护人标记诈骗号码同步至家人手机黑名单",
+      "summary": "2026年远程守护老人方案已进化到“家庭联防”级别，守护人标记的诈骗号码会同步至家人手机黑名单，实现一人标记、全家拦截。鸿蒙AI远程协助支持扫码即绑定定位、围栏与诈骗拦截。",
+      "source": "微博",
+      "url": "https://weibo.com/2/detail/comos:nkazffh8455371",
+      "keywords": [
+        "家庭联防",
+        "诈骗拦截",
+        "手机定位",
+        "适老",
+        "黑名单同步"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "场景落地",
+      "id": 1267
+    },
+    {
+      "date": "2026-12-06",
+      "category": "security",
+      "title": "智能家居摄像头安全隐患：默认凭证与公开索引网站导致实时画面外泄",
+      "summary": "廉价智能门铃和摄像头常使用默认凭证，攻击设备接入家庭网络后即可扫描并生成实时画面链接；明网上还存在按城市索引开放摄像头的网站，设备主人毫不知情。文章建议更改密码并启用多因素认证。",
+      "source": "控场AI",
+      "url": "https://kongchang.com/articles/ni-de-she-xiang-tou-zheng-zai-bao-lu-ni-zhi-neng-jia-ju-she-bei-de-an-quan-yin-h",
+      "keywords": [
+        "默认凭证",
+        "摄像头",
+        "实时画面泄露",
+        "多因素认证",
+        "固件更新"
+      ],
+      "published": "2026-12-02",
+      "categoryLabel": "数据安全",
+      "id": 1268
+    },
+    {
+      "date": "2026-12-06",
+      "category": "security",
+      "title": "北京三中院发布隐私权典型案例，明确家用安防监控合法边界",
+      "summary": "北京三中院发布隐私权、个人信息权益保护典型案例，其中“私设摄像头侵犯邻居隐私权案”划定了家用安防监控的合法边界，对患者人格权与敏感个人信息保护亦给出司法指引，为家庭场景数据采集提供合规参照。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1108997150_121106842",
+      "keywords": [
+        "隐私权",
+        "典型案例",
+        "家用监控",
+        "合法边界",
+        "北京三中院"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "数据安全",
+      "id": 1269
+    },
+    {
+      "date": "2026-12-06",
+      "category": "security",
+      "title": "民法典案例：家门口为防盗安装摄像头被判拆除并删除全部信息",
+      "summary": "法院依据民法典第二百八十八条判决被告拆除摄像头并删除摄像头内涉及原告的全部信息，判决已生效。该案例明确了家庭防盗监控在相邻关系中的合规边界与信息删除义务。",
+      "source": "澎湃新闻",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34589976",
+      "keywords": [
+        "民法典",
+        "相邻关系",
+        "摄像头拆除",
+        "信息删除",
+        "防盗"
+      ],
+      "published": "2026-11-29",
+      "categoryLabel": "数据安全",
+      "id": 1270
+    },
+    {
+      "date": "2026-12-06",
+      "category": "security",
+      "title": "全屋智能数据隐私保护方案对比：本地化处理与采集边界成关键指标",
+      "summary": "对比文章指出，除本地化处理外，隐私判断还有两项关键标准：设备数据采集边界是否公开透明，以及第三方合规检测背书是否可查。端侧协同能力则被视为主流方案的加分项。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1280/12800337.html",
+      "keywords": [
+        "数据隐私",
+        "本地化处理",
+        "采集边界",
+        "合规检测",
+        "全屋智能"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "数据安全",
+      "id": 1271
+    },
+    {
+      "date": "2026-12-06",
+      "category": "security",
+      "title": "34款APP及SDK存在违规收集个人信息行为，源自个人信息保护专项行动",
+      "summary": "依据《关于开展2026年个人信息保护系列专项行动的公告》及《个人信息保护法》《网络安全法》等法规，工信部通报34款APP及SDK存在违规收集个人信息等行为，用户可对照自查卸载。",
+      "source": "21财经",
+      "url": "https://m.21jingji.com/article/20261204/herald/5da758323f484c9411241e09c5863782.html",
+      "keywords": [
+        "个人信息保护",
+        "专项行动",
+        "APP违规",
+        "SDK",
+        "工信部"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "数据安全",
+      "id": 1272
     }
   ]
 }
