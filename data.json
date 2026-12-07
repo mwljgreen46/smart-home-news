@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "news": [
     {
       "id": 1,
@@ -22788,6 +22788,384 @@
       "published": "2026-12-04",
       "categoryLabel": "数据安全",
       "id": 1272
+    },
+    {
+      "date": "2026-12-07",
+      "category": "tech",
+      "title": "Home Assistant 2026.12 正式发布：Matter 1.5 车库门/门闸/天窗等新闭口设备类型全面支持",
+      "summary": "Home Assistant 2026.12 版本（Under cover）正式发布，最显著变化是支持 Matter 1.5 新增的 closure 设备类型，包括车库门、门闸和屋顶天窗，并在内部映射为 cover 实体。同时新增带标签的多路插座拆分支持、多型号 Matter 摄像头与双向音频等能力，进一步完善本地化智能家居中枢的设备兼容能力。",
+      "source": "Home Assistant 官方博客",
+      "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/",
+      "keywords": [
+        "Home Assistant",
+        "Matter 1.5",
+        "车库门",
+        "智能家居中枢",
+        "本地化"
+      ],
+      "published": "2026-12-02",
+      "categoryLabel": "技术前沿",
+      "id": 1273
+    },
+    {
+      "date": "2026-12-07",
+      "category": "tech",
+      "title": "Matter Server 1.5.0 Beta 上线：新增摄像头双向音频，支持 Matter 1.6.1",
+      "summary": "Home Assistant 的 Matter Server 1.5.0 进入 Beta 阶段，在 Matter 1.5.1 基础上加入摄像头双向音频（two-way audio）支持，并将协议栈升级至 Matter 1.6.1。该版本让家庭中枢具备更完整的对讲与安防交互能力，是 Matter 协议从设备控制走向音视频交互的关键一步。",
+      "source": "DEV Community",
+      "url": "https://dev.to/mango7777/home-assistants-matter-server-150-beta-adds-two-way-camera-audio-and-matter-161-69o",
+      "keywords": [
+        "Matter Server",
+        "双向音频",
+        "Matter 1.6.1",
+        "Home Assistant",
+        "Beta"
+      ],
+      "published": "2026-11-30",
+      "categoryLabel": "技术前沿",
+      "id": 1274
+    },
+    {
+      "date": "2026-12-07",
+      "category": "tech",
+      "title": "边缘AI需求转向本地运算，40 TOPS成市场分水岭",
+      "summary": "生成式AI应用快速扩张，企业与消费者的AI算力需求正从云端延伸至终端设备与企业内部，边缘AI市场进入新一轮成长期。行业观点认为，40 TOPS 的本地算力已成为边缘AI芯片与家庭网关产品化的重要分水岭，直接影响智能家居中枢的选型标准。",
+      "source": "DIGITIMES",
+      "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776662_NR95NL9Z72LNRZ1D55H2I",
+      "keywords": [
+        "边缘AI",
+        "40 TOPS",
+        "本地推理",
+        "端侧算力",
+        "市场分水岭"
+      ],
+      "published": "2026-12-02",
+      "categoryLabel": "技术前沿",
+      "id": 1275
+    },
+    {
+      "date": "2026-12-07",
+      "category": "tech",
+      "title": "云端拼架构、端侧拼场景，国产AI芯片进入系统型竞争阶段",
+      "summary": "国产 AI 芯片竞争正从单点算力指标转向系统能力比拼，云端强调架构与生态，端侧强调场景落地与能效。报道提到有厂商正推进基于自研 RISC-V IP 的下一代 AI 端侧芯片，预计采用 12nm 制程，在提升本地推理算力的同时兼顾算法部署与功耗控制。",
+      "source": "21财经",
+      "url": "https://m.21jingji.com/article/20261204/herald/c93ecc4489060606b9cb26bd13f22049.html",
+      "keywords": [
+        "国产AI芯片",
+        "RISC-V",
+        "端侧推理",
+        "12nm",
+        "系统级竞争"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "技术前沿",
+      "id": 1276
+    },
+    {
+      "date": "2026-12-07",
+      "category": "tech",
+      "title": "全球端侧AI芯片出货量预计同比增长78%，中国边缘与端侧市场规模突破210亿元",
+      "summary": "行业测算显示，2026年全球端侧 AI 芯片出货量预计同比增长 78%，中国边缘与端侧 AI 芯片市场规模预计突破 210 亿元，年增速约 45%，远超云端 AI 芯片 12% 的增速。这一结构性差异意味着家庭网关、摄像头、智能门锁等端侧设备将成为算力需求主要增量来源。",
+      "source": "搜狐科技",
+      "url": "https://www.sohu.com/a/1109236934_122014422",
+      "keywords": [
+        "端侧AI芯片",
+        "出货量增长78%",
+        "210亿元",
+        "边缘智能",
+        "算力需求"
+      ],
+      "published": "2026-12-02",
+      "categoryLabel": "技术前沿",
+      "id": 1277
+    },
+    {
+      "date": "2026-12-07",
+      "category": "policy",
+      "title": "工信部就9项人形机器人强制性国标拟立项征求意见",
+      "summary": "12月2日，工业和信息化部科技司公示《工业和信息化部强制性国家标准制修订计划（征求意见稿）》，涉及9项人形机器人强制性国家标准拟立项。人形机器人是家庭照护、适老看护等场景的关键载体，强制性国标将对其安全、可靠性与接口形成统一约束。",
+      "source": "42号电波",
+      "url": "https://ai.42how.com/article/miit-humanoid-robot-mandatory-national-standards",
+      "keywords": [
+        "工信部",
+        "人形机器人",
+        "强制性国标",
+        "拟立项",
+        "征求意见"
+      ],
+      "published": "2026-12-03",
+      "categoryLabel": "政策标准",
+      "id": 1278
+    },
+    {
+      "date": "2026-12-07",
+      "category": "policy",
+      "title": "九部门推进“AI+城市治理”，2030年目标与FTTR室内布线纳入“好房子”建设要求",
+      "summary": "九部门联合启动“AI+城市治理”行动并提出到2030年的阶段目标，将开展“宽带提质”专项行动，把光纤到房间（FTTR）室内布线要求纳入“好房子”建设要求，加快制定全屋组网技术方案。同时提出发展全屋智能，强化人工智能在房屋交易、物业运维等环节的应用。",
+      "source": "AIBase",
+      "url": "https://news.aibase.com/news/408452284191035239",
+      "keywords": [
+        "AI+城市治理",
+        "FTTR",
+        "好房子",
+        "全屋智能",
+        "九部门"
+      ],
+      "published": "2026-12-03",
+      "categoryLabel": "政策标准",
+      "id": 1279
+    },
+    {
+      "date": "2026-12-07",
+      "category": "policy",
+      "title": "黑龙江9部门联合发文，七大举措全面激发智能家居消费潜力",
+      "summary": "黑龙江9部门联合发文提出七大举措激发智能家居消费潜力，依托消费品以旧换新补贴政策，鼓励家居卖场、购物中心和品牌专卖店设置智能家居体验专区，支持有条件的销售主体设立智能家居体验中心、全屋智能和数字家庭样板间，从渠道端推动智能家居渗透率提升。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1108963951_121124542",
+      "keywords": [
+        "黑龙江",
+        "九部门",
+        "智能家居消费",
+        "以旧换新",
+        "体验中心"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "政策标准",
+      "id": 1280
+    },
+    {
+      "date": "2026-12-07",
+      "category": "policy",
+      "title": "“十五五”规划纲要提出丰富智能家居场景、制定智能家居互联互通标准",
+      "summary": "政策面上，“十五五”规划纲要明确提出丰富智能家居场景、推动智能新产品应用、制定智能家居互联互通标准。这为智慧家庭产业提供了顶层政策依据，也意味着国产互联互通标准与国际标准的对接将成为行业主线工作。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1108442049_121118717",
+      "keywords": [
+        "十五五规划",
+        "互联互通标准",
+        "智能家居场景",
+        "全屋智能",
+        "赛道分化"
+      ],
+      "published": "2026-11-30",
+      "categoryLabel": "政策标准",
+      "id": 1281
+    },
+    {
+      "date": "2026-12-07",
+      "category": "product",
+      "title": "Matter 的第二个坑：设备过了 Matter 认证，连进新平台功能却没带全",
+      "summary": "有用户反馈已通过 Matter 认证的灯具接入新的智能家居平台后，实际可用功能并不完整，出现“认证通过但功能缺失”的落地痛点。这提示消费者选购时应关注设备在具体生态中的功能映射情况，也说明 Matter 生态的跨平台一致性仍有改进空间。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/aqrk6lov/",
+      "keywords": [
+        "Matter认证",
+        "功能缺失",
+        "跨平台",
+        "灯具",
+        "生态互通"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "产品方案",
+      "id": 1282
+    },
+    {
+      "date": "2026-12-07",
+      "category": "product",
+      "title": "追觅中控屏与智能门锁实测：拒绝过度依赖云端，安防设备须具备本地化运算能力",
+      "summary": "实测提出行业主张：所有涉及安防与基础通行的设备必须具备本地化运算能力。智能门锁的掌静脉与3D结构光数据均在端侧处理，响应延迟压到毫秒级，同时降低隐私泄露风险，中控屏与全屋方案的联动体验也以本地化作为选型底线。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1108367841_122645258",
+      "keywords": [
+        "智能门锁",
+        "掌静脉",
+        "3D结构光",
+        "本地化运算",
+        "中控屏"
+      ],
+      "published": "2026-11-30",
+      "categoryLabel": "产品方案",
+      "id": 1283
+    },
+    {
+      "date": "2026-12-07",
+      "category": "product",
+      "title": "UGREEN HomeAgent HA100 智能家居中枢：本地优先处理保证断网可用",
+      "summary": "UGREEN 推出的 HomeAgent HA100 是一款面向家庭场景的智能家居安全中枢，主打 local-first 本地优先处理，确保在互联网中断期间各类自动化与安防功能仍可持续运行。该思路代表了家用中枢从“云端依赖”转向“本地闭环”的产品趋势。",
+      "source": "InfiniteBrief",
+      "url": "https://infinitebrief.com/blog/ugreen-homeagent-ha100",
+      "keywords": [
+        "HomeAgent HA100",
+        "本地优先",
+        "家庭中枢",
+        "断网可用",
+        "智能安防"
+      ],
+      "published": "2026-12-03",
+      "categoryLabel": "产品方案",
+      "id": 1284
+    },
+    {
+      "date": "2026-12-07",
+      "category": "product",
+      "title": "2026全屋智能主流方案测评：COLMO、华为、海尔前装交付体系对比",
+      "summary": "对比测评聚焦高端全屋智能方案的免语音联动能力与交付标准。COLMO 依托统一负责到底的交付标准，输出明确的开关点位施工图与标准底盒预留规范；华为与海尔拥有较完善的授权门店体系，而部分互联网品牌在重度前装方案的落地能力上仍显不足。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1279/12792370.html",
+      "keywords": [
+        "全屋智能",
+        "前装交付",
+        "无感联动",
+        "COLMO",
+        "底盒预留"
+      ],
+      "published": "2026-12-02",
+      "categoryLabel": "产品方案",
+      "id": 1285
+    },
+    {
+      "date": "2026-12-07",
+      "category": "scenario",
+      "title": "科技适老：毫米波雷达防摔监测仪、智能护理床等设备把照护支持融入居家场景",
+      "summary": "在北京一家康养企业的居家适老化改造样板间，集中展示了毫米波雷达防摔监测仪、可升降智能护理床、AI陪伴玩具等科技适老化设备，把看不见的安全防护和照护支持融进日常居家场景。智能设备接入后，老人离床时间过长或离开活动区域可自动报警，设备报警、护理站接警、第一时间处置的响应链条已跑通。",
+      "source": "光明网",
+      "url": "https://life.gmw.cn/2026-12/02/content_39134695.htm",
+      "keywords": [
+        "科技适老",
+        "毫米波雷达",
+        "防摔监测",
+        "智能护理床",
+        "居家照护"
+      ],
+      "published": "2026-12-02",
+      "categoryLabel": "场景落地",
+      "id": 1286
+    },
+    {
+      "date": "2026-12-07",
+      "category": "scenario",
+      "title": "成都家庭陪伴机器人进入居家养老日常场景，健康数据与家属端联动",
+      "summary": "成都家庭陪伴机器人加速进入居家养老日常场景，通过大字体、语音播报、简化操作路径等适老化设计降低使用门槛。健康数据记录与家属端联动后，提醒、报警与状态查看能够有效衔接，搭载移动底盘的机型还支持全屋跟随陪护。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1110270101_362225",
+      "keywords": [
+        "陪伴机器人",
+        "居家养老",
+        "适老化设计",
+        "家属联动",
+        "成都"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "场景落地",
+      "id": 1287
+    },
+    {
+      "date": "2026-12-07",
+      "category": "scenario",
+      "title": "万兆光网试点加速：168个试点项目中136个通过验收，FTTR进入现网检验",
+      "summary": "今年4月，全国168个万兆光网试点项目中已有136个通过验收，50G PON、Wi-Fi 7、FTTR 等技术在万兆小区、工厂、园区三大场景完成现网检验。运营商层面，中国联通在深圳已建成6个万兆商圈、2个试点小区，家庭侧万兆网络底座正在成型。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkarxea9709341.shtml",
+      "keywords": [
+        "万兆光网",
+        "50G PON",
+        "Wi-Fi 7",
+        "FTTR",
+        "试点验收"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "场景落地",
+      "id": 1288
+    },
+    {
+      "date": "2026-12-07",
+      "category": "scenario",
+      "title": "边缘工业AI智能体落地OT监控、网络安全与能效优化",
+      "summary": "随着AI使用规模扩大，云端推理、数据传输与令牌成本持续上升，边缘部署成为降本与控制工作负载运行位置的关键手段。案例显示借助 HPE Private Cloud AI 进行边缘部署，可让AI智能体承担 OT 监控、网络安全与能效优化等任务，降低成本并改善实时性。",
+      "source": "Engineering China",
+      "url": "https://www.engineering-china.com/news/118269-%E8%BE%B9%E7%BC%98%E5%B7%A5%E4%B8%9Aai%E6%99%BA%E8%83%BD%E4%BD%93%E5%8A%A9%E5%8A%9Bot%E7%9B%91%E6%8E%A7%E3%80%81%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%B8%8E%E8%83%BD%E6%95%88%E4%BC%98%E5%8C%96",
+      "keywords": [
+        "边缘AI智能体",
+        "OT监控",
+        "能效优化",
+        "边缘部署",
+        "令牌成本"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "场景落地",
+      "id": 1289
+    },
+    {
+      "date": "2026-12-07",
+      "category": "security",
+      "title": "你的摄像头正在暴露你：廉价智能门铃与摄像头默认凭证成重灾区",
+      "summary": "廉价智能门铃和摄像头常使用默认凭证，攻击者将设备接入家庭网络后即可扫描并生成实时画面链接，公开网络上还存在按城市索引开放摄像头的网站，设备主人往往毫不知情。文章提示家庭安防设备的凭证管理与网络隔离仍是当前最大的隐私风险敞口。",
+      "source": "控场AI",
+      "url": "https://kongchang.com/articles/ni-de-she-xiang-tou-zheng-zai-bao-lu-ni-zhi-neng-jia-ju-she-bei-de-an-quan-yin-h",
+      "keywords": [
+        "摄像头安全",
+        "默认凭证",
+        "隐私泄露",
+        "家庭网络",
+        "智能门铃"
+      ],
+      "published": "2026-12-02",
+      "categoryLabel": "数据安全",
+      "id": 1290
+    },
+    {
+      "date": "2026-12-07",
+      "category": "security",
+      "title": "How to Secure IoT Devices: 2026年欧盟CRA、英国PSTI与美国Cyber Trust Mark的合规要求",
+      "summary": "文章梳理了2026年欧盟《网络韧性法案》(CRA)、英国PSTI规则与美国Cyber Trust Mark对IoT设备制造商提出的具体要求，包括漏洞处置期限、默认凭证禁止、SBOM与安全更新承诺等。对智能家居出海厂商而言，合规能力已成为产品准入门槛。",
+      "source": "Sidekick Interactive",
+      "url": "https://www.sidekickinteractive.com/iot/how-to-secure-iot-devices/",
+      "keywords": [
+        "IoT安全合规",
+        "欧盟CRA",
+        "英国PSTI",
+        "Cyber Trust Mark",
+        "默认凭证"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "数据安全",
+      "id": 1291
+    },
+    {
+      "date": "2026-12-07",
+      "category": "security",
+      "title": "智能家居设备成黑客新目标：智能门锁与电视成为主要攻击入口",
+      "summary": "文章分析智能家居的真实威胁面，指出智能门锁、电视等设备因常驻家庭网络且更新滞后，容易成为攻击者横向移动的入口，并给出针对家庭网络与设备的基本防护建议。对全屋智能部署而言，网络分区与固件更新管理是降低风险的关键动作。",
+      "source": "Xiaomi MIUI 资讯",
+      "url": "https://pl.xiaomi-miui.gr/asfaleia-exypnou-spitiou-smart-home-hackers/",
+      "keywords": [
+        "智能门锁",
+        "网络安全",
+        "横向移动",
+        "固件更新",
+        "网络分区"
+      ],
+      "published": "2026-12-01",
+      "categoryLabel": "数据安全",
+      "id": 1292
+    },
+    {
+      "date": "2026-12-07",
+      "category": "security",
+      "title": "全屋智能数据隐私三方案对比：本地化处理、采集边界透明度与合规检测背书",
+      "summary": "对比评测指出，判断全屋智能方案的数据隐私水平，除本地化处理外另有两项关键标准：一是设备数据采集边界是否公开透明，二是第三方合规检测背书是否可查。以美的全屋智能为例，其本地闭环设计使断网时基础场景控制不受影响。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1280/12800337.html",
+      "keywords": [
+        "数据隐私",
+        "本地化处理",
+        "采集边界",
+        "合规检测",
+        "全屋智能"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "数据安全",
+      "id": 1293
     }
   ]
 }
