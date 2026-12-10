@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "news": [
     {
       "id": 1,
@@ -24210,6 +24210,438 @@
       "published": "2026-12-06",
       "categoryLabel": "数据安全",
       "id": 1351
+    },
+    {
+      "date": "2026-12-10",
+      "category": "tech",
+      "title": "Home Assistant 2026.12：拆分 Matter 具名插座设备，新增 Matter 1.5 闭锁设备支持",
+      "summary": "Home Assistant 2026.12 版本将 Matter 中带具名插座的设备拆分为独立实体，并新增对 Matter 1.5 闭锁类设备的支持。安全机制上，自 1.6.0 起若设备未经 CSA 签署认证或返回无效安全数据，控制器将直接拒绝配网。",
+      "source": "MatterHome.io",
+      "url": "https://matterhome.io/news/home-assistant-2026-12-matter-outlets-closures",
+      "keywords": [
+        "Home Assistant",
+        "Matter 1.5",
+        "闭锁设备",
+        "具名插座",
+        "Matter 2026.12"
+      ],
+      "published": "2026-12-03",
+      "categoryLabel": "技术前沿",
+      "id": 1352
+    },
+    {
+      "date": "2026-12-10",
+      "category": "tech",
+      "title": "OHF Matter Server 1.5 发布：新增 Matter 1.6.1 支持、摄像头 API 与更快的离线检测",
+      "summary": "Open Home Foundation 发布的 Matter Server 1.5 版本已加入对 Matter 1.6.1 的支持，并提供摄像头 API，大幅加快离线设备检测速度。作为开源自建家庭中枢的关键组件，其更新直接提升本地自动化稳定性。",
+      "source": "SmartHomeAssistant.co.uk",
+      "url": "https://smarthomeassistant.co.uk/articles/home-automation/home-assistant-matter-setup",
+      "keywords": [
+        "Matter Server",
+        "Matter 1.6.1",
+        "摄像头API",
+        "Open Home Foundation",
+        "本地中枢"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "技术前沿",
+      "id": 1353
+    },
+    {
+      "date": "2026-12-10",
+      "category": "tech",
+      "title": "Global-Link 智能门锁通过 Matter over Thread 认证",
+      "summary": "Global-Link 房车智能门锁于 2026 年 12 月 2 日获得连接标准联盟（CSA）Matter 认证，采用 Matter over Thread 协议。这表明门锁这一高安全要求品类正在持续向 Thread 生态迁移。",
+      "source": "HomeKit News",
+      "url": "https://homekitnews.com/2026/12/06/global-link-motorhome-smart-lock-gains-matter-over-thread-certification/",
+      "keywords": [
+        "Matter认证",
+        "Matter over Thread",
+        "智能门锁",
+        "CSA",
+        "房车智能"
+      ],
+      "published": "2026-12-06",
+      "categoryLabel": "技术前沿",
+      "id": 1354
+    },
+    {
+      "date": "2026-12-10",
+      "category": "tech",
+      "title": "国产大模型与自主算力基座加速适配，推理端 CUDA 壁垒松动",
+      "summary": "国产大模型正主动适配华为昇腾 950DT、阿里平头哥真武 M890 超节点等自主算力基座，并已完成推理部署与优化。推理环节对 CUDA 的生态壁垒正在消解，训练侧也出现更多破冰迹象。",
+      "source": "新华网",
+      "url": "https://www.news.cn/tech/20261208/3b599cc566194b33bae39a27bcfba203/c.html",
+      "keywords": [
+        "国产大模型",
+        "昇腾950DT",
+        "真武M890",
+        "推理部署",
+        "自主算力"
+      ],
+      "published": "2026-12-08",
+      "categoryLabel": "技术前沿",
+      "id": 1355
+    },
+    {
+      "date": "2026-12-10",
+      "category": "tech",
+      "title": "全屋智能狂卷 2026：无人家务起风，家庭 AI 中枢成行业主线",
+      "summary": "文章指出 Agent 与机器人技术成熟让无人家务初现落地曙光，互联破壁、端侧算力普及与传统家电焕新正在改写行业底层逻辑。家庭本地 AI 中枢从概念走向规模产品化阶段。",
+      "source": "AI-Club",
+      "url": "https://www.ai-club.cn/news-article/77643",
+      "keywords": [
+        "家庭AI中枢",
+        "无人家务",
+        "Agent",
+        "端侧算力",
+        "家电互联"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "技术前沿",
+      "id": 1356
+    },
+    {
+      "date": "2026-12-10",
+      "category": "policy",
+      "title": "消费品国家标准升级工作方案发布，智能家居等品类在列",
+      "summary": "国家市场监管部门发布消费品国家标准升级工作方案，涉及学生用品、智能家居、潮玩等多个品类。方案提出完善消费品术语、分类、通用试验方法等基础标准，健全安全风险管控标准。",
+      "source": "福州新闻网",
+      "url": "https://news.fznews.com.cn/gngj/20261208/r3516H5960.shtml",
+      "keywords": [
+        "国家标准",
+        "智能家居",
+        "消费品",
+        "安全风险管控",
+        "标准升级"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "政策标准",
+      "id": 1357
+    },
+    {
+      "date": "2026-12-10",
+      "category": "policy",
+      "title": "广东已开工“好房子”试点项目 68 个，发布相关标准 32 项",
+      "summary": "广东推进“好房子”试点建设，已开工试点项目 68 个，发布相关标准 32 项，总投资超 6800 亿元。政策强调科技赋能与装配式装修技术应用，推动住宅品质与产业链升级。",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkciwkh3185319.shtml",
+      "keywords": [
+        "好房子",
+        "试点项目",
+        "广东省",
+        "标准体系",
+        "装配式装修"
+      ],
+      "published": "2026-12-08",
+      "categoryLabel": "政策标准",
+      "id": 1358
+    },
+    {
+      "date": "2026-12-10",
+      "category": "policy",
+      "title": "浙江明确 2026 年家电、数码、智能家居产品以旧换新补贴截止日期",
+      "summary": "浙江商务部门明确领取以旧换新补贴的家电、数码、智能家居产品销售发票须于 2026 年 12 月 31 日前开具，所有补贴产品送货及消费者签收最晚于 2027 年 1 月 31 日前完成。",
+      "source": "凤凰网",
+      "url": "https://feng.ifeng.com/c/8yeyxjRePnu",
+      "keywords": [
+        "以旧换新",
+        "智能家居",
+        "补贴截止",
+        "浙江省",
+        "国补"
+      ],
+      "published": "2026-12-07",
+      "categoryLabel": "政策标准",
+      "id": 1359
+    },
+    {
+      "date": "2026-12-10",
+      "category": "policy",
+      "title": "住建部明确建设城市生命体征监测网，智能家居进入“好房子”新要求",
+      "summary": "住建部将同有关部门建设城市生命体征监测网并推进试点城市建设，北京则提出建立房屋安全数字档案等常态化住房维护机制。政策端正在把居住品质与数字化底座绑定。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/am9o637p/",
+      "keywords": [
+        "住建部",
+        "城市生命体征",
+        "好房子",
+        "数字家庭",
+        "房屋安全数字档案"
+      ],
+      "published": "2026-12-03",
+      "categoryLabel": "政策标准",
+      "id": 1360
+    },
+    {
+      "date": "2026-12-10",
+      "category": "policy",
+      "title": "以旧换新提质：2026 年家电补贴精简至 6 类，数码智能品类增至 4 类",
+      "summary": "2026 年家电以旧换新补贴范围由 2025 年的 12 类精简至 6 类，支持一级能效或水效标准产品；数码智能类补贴品类从 3 类增至 4 类，新增智能眼镜。市场评论认为消费分层已成共识。",
+      "source": "21经济网",
+      "url": "https://www.21jingji.com/article/20261208/herald/4d185790ebcef892405120bc049a25c6.html",
+      "keywords": [
+        "以旧换新",
+        "家电补贴",
+        "数码智能",
+        "消费分层",
+        "一级能效"
+      ],
+      "published": "2026-12-08",
+      "categoryLabel": "政策标准",
+      "id": 1361
+    },
+    {
+      "date": "2026-12-10",
+      "category": "product",
+      "title": "苹果 HomeView 供不应求，发货时间推迟至明年二月",
+      "summary": "苹果 HomeView 智能家居中枢市场需求超出产能，发货时间推迟至明年二月。该设备定位为家中核心接入点，提供 Siri 人工智能、iPhone 小组件与智能家居控制等能力。",
+      "source": "网易订阅",
+      "url": "https://www.163.com/dy/article/LD7UC6IK0511BLFD.html",
+      "keywords": [
+        "苹果HomeView",
+        "家庭中枢",
+        "Siri",
+        "智能家居控制",
+        "供货延迟"
+      ],
+      "published": "2026-12-03",
+      "categoryLabel": "产品方案",
+      "id": 1362
+    },
+    {
+      "date": "2026-12-10",
+      "category": "product",
+      "title": "苹果首款 AI 桌面机器人曝光：9 英寸屏加机械臂，或明年亮相",
+      "summary": "苹果或将推出带 9 英寸屏幕与机械臂的 AI 桌面机器人，定位并非平板或智能音箱，而是把屏幕、音响、智能家居控制与 AI 助手整合在一起的家庭中控设备，并具备主动对话能力。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1112286369_100032554",
+      "keywords": [
+        "苹果",
+        "AI桌面机器人",
+        "家庭中控",
+        "机械臂",
+        "Siri"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "产品方案",
+      "id": 1363
+    },
+    {
+      "date": "2026-12-10",
+      "category": "product",
+      "title": "绿联 HomeAgent HA100 Pro 发布：NAS 迈向家庭智能中枢",
+      "summary": "基于 Armv9 架构的绿联 HomeAgent HA100 Pro 落地本地 AI 与隐私体验，标志着 NAS 从单纯存储设备向家庭智能中枢演进。本地 AI 可统一存储并主动理解家庭照片、视频数据，执行智能打标与语义检索。",
+      "source": "17173",
+      "url": "https://news.17173.com/content/12092026/140053886.shtml",
+      "keywords": [
+        "绿联",
+        "HomeAgent",
+        "NAS",
+        "本地AI",
+        "Armv9"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "产品方案",
+      "id": 1364
+    },
+    {
+      "date": "2026-12-10",
+      "category": "product",
+      "title": "端侧平台芯片 A311Y3 正式量产，进入家庭边缘算力场景",
+      "summary": "科创板半导体企业披露三季报，端侧平台芯片 A311Y3 已正式量产，并随部分客户新品进入家庭边缘算力场景，机器人方向已有联合验证。本地算力需求增长带动端侧 AI 芯片第二增长曲线。",
+      "source": "中国金融信息网",
+      "url": "https://www.cnfin.com/gs-lb/detail/20261206/4505232_1.html",
+      "keywords": [
+        "端侧芯片",
+        "A311Y3",
+        "家庭边缘算力",
+        "量产",
+        "本地推理"
+      ],
+      "published": "2026-12-06",
+      "categoryLabel": "产品方案",
+      "id": 1365
+    },
+    {
+      "date": "2026-12-10",
+      "category": "scenario",
+      "title": "华为鸿蒙智家长春体验店启动运营，主打居家养老智能联动",
+      "summary": "华为鸿蒙智家授权体验店于 12 月 1 日在长春二道红星美凯龙店运营，店内展示语音控制照明窗帘、燃气水浸监测自动关阀等适老智慧功能，解决老人独居用火用水安全与起居难题。",
+      "source": "新浪新闻",
+      "url": "https://www.sina.cn/weibo/detail/5373198477826039.html",
+      "keywords": [
+        "鸿蒙智家",
+        "居家养老",
+        "适老化",
+        "燃气监测",
+        "门店落地"
+      ],
+      "published": "2026-12-07",
+      "categoryLabel": "场景落地",
+      "id": 1366
+    },
+    {
+      "date": "2026-12-10",
+      "category": "scenario",
+      "title": "成都家庭陪伴机器人进入居家养老日常场景",
+      "summary": "成都推出面向居家养老的家庭陪伴机器人，采用大字体、语音播报、简化操作路径等适老化设计。健康数据记录与家属端联动后，提醒、报警和状态查看形成闭环。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1110270101_362225",
+      "keywords": [
+        "陪伴机器人",
+        "居家养老",
+        "适老化设计",
+        "家属联动",
+        "健康数据"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "场景落地",
+      "id": 1367
+    },
+    {
+      "date": "2026-12-10",
+      "category": "scenario",
+      "title": "移动陪护终端落地独居长辈日常：跌倒识别报警与用药提醒",
+      "summary": "成都翎世破晓自主研发的移动陪护终端集成用药管理与提醒、跌倒识别紧急报警、健康辅诊、食物营养热量计算、自动跟随、AI 智能陪伴六项能力，聚焦独居老人居家照护场景。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1110563597_123036280",
+      "keywords": [
+        "移动陪护终端",
+        "跌倒识别",
+        "用药提醒",
+        "独居老人",
+        "居家照护"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "场景落地",
+      "id": 1368
+    },
+    {
+      "date": "2026-12-10",
+      "category": "scenario",
+      "title": "全球 AI 加速进入养老照护：日本 SOMPO 与 NTT 推进物理 AI",
+      "summary": "文章梳理 2026 年 AI 在养老行业的落地进展，包括日本 SOMPO 控股与 NTT 合作探索物理 AI，以及 LifeLoop、Birdie、Cera、SafelyYou 等企业的运营落地与风险监测实践。",
+      "source": "虎嗅",
+      "url": "https://m.huxiu.com/article/4912271.html",
+      "keywords": [
+        "养老照护",
+        "物理AI",
+        "SOMPO",
+        "NTT",
+        "风险监测"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "场景落地",
+      "id": 1369
+    },
+    {
+      "date": "2026-12-10",
+      "category": "scenario",
+      "title": "日照市推进新建住宅智能化场景设计，智能家居纳入全装修标准配置",
+      "summary": "日照市实施房屋品质提升工程，加快推进“好房子”建设，推进新建住宅智能化场景设计，支持将智能家居系统纳入全装修标准配置方案，拓展人工智能在“好房子”全生命周期的应用。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1112449338_121218495",
+      "keywords": [
+        "好房子",
+        "全装修",
+        "智能家居系统",
+        "住宅智能化",
+        "AI应用"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "场景落地",
+      "id": 1370
+    },
+    {
+      "date": "2026-12-10",
+      "category": "security",
+      "title": "GL.iNet 路由器 GoodCloud 配置错误被利用，家庭与旅行路由器遭恶意软件感染",
+      "summary": "网络设备厂商 GL.iNet 确认，黑客利用其 GoodCloud 远程管理服务的安全漏洞，向其他客户连接的设备下发管理命令并植入恶意软件。漏洞可导致在特定路由器上以管理员权限执行命令。",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/tech/hackers-infect-home-travel-routers-malware",
+      "keywords": [
+        "GL.iNet",
+        "GoodCloud漏洞",
+        "路由器",
+        "恶意软件",
+        "家庭网络"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "数据安全",
+      "id": 1371
+    },
+    {
+      "date": "2026-12-10",
+      "category": "security",
+      "title": "12 月三项数据安全法规落地，企业合规清单更新",
+      "summary": "12 月密集落地的数据安全法规涉及个人信息保护、数据跨境与算法风险等议题；公安部同期发布 2026 年第 3 号公共安全行业标准公告，25 项标准正式发布，含强制性标准 2 项。",
+      "source": "域智盾",
+      "url": "https://www.yzdsaas.com/pages/news/4541.html",
+      "keywords": [
+        "数据安全法规",
+        "个人信息保护",
+        "数据跨境",
+        "强制性国标",
+        "合规"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "数据安全",
+      "id": 1372
+    },
+    {
+      "date": "2026-12-10",
+      "category": "security",
+      "title": "全屋智能数据隐私保护对比：本地化处理与采集边界成核心标准",
+      "summary": "评测指出全屋智能隐私保护不能只看加密，传感器触发、灯光自动亮起、门锁状态变化等高频动作若每次上云处理，数据出户次数将大幅上升。本地化处理、采集边界公开透明与第三方合规检测背书是三项关键判断标准。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1280/12800337.html",
+      "keywords": [
+        "数据隐私",
+        "本地化处理",
+        "数据出户",
+        "采集边界",
+        "全屋智能"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "数据安全",
+      "id": 1373
+    },
+    {
+      "date": "2026-12-10",
+      "category": "security",
+      "title": "Mirai 僵尸网络在 IoT/OT 边缘设备载荷中占比达 92.9%",
+      "summary": "研究显示，在 12 个月周期内，Mirai 家族占边缘设备唯一载荷的 92.9%，暴露 IoT/OT 设备在网络隔离与默认防护上的根本性短板，家庭网关与摄像头等常驻设备是重点风险面。",
+      "source": "Dark Reading",
+      "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "keywords": [
+        "Mirai",
+        "僵尸网络",
+        "IoT安全",
+        "边缘设备",
+        "网络隔离"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "数据安全",
+      "id": 1374
+    },
+    {
+      "date": "2026-12-10",
+      "category": "security",
+      "title": "澳大利亚隐私政策新规 2026 年 12 月 10 日起生效",
+      "summary": "澳大利亚维多利亚州相关机构提示，12 月 10 日起生效的新要求规定隐私政策须说明涉及的个人信息类别，以及完全或实质影响个人决策的自动化决策类型，机构需同步更新隐私政策文本。",
+      "source": "AICV",
+      "url": "https://www.aicvic.com.au/new-requirements-from-10-december-2026-is-your-privacy-policy-up-to-date/",
+      "keywords": [
+        "隐私政策",
+        "自动化决策",
+        "个人信息",
+        "合规要求",
+        "澳大利亚"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "数据安全",
+      "id": 1375
     }
   ]
 }
