@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "news": [
     {
       "id": 1,
@@ -24642,6 +24642,420 @@
       "published": "2026-12-09",
       "categoryLabel": "数据安全",
       "id": 1375
+    },
+    {
+      "date": "2026-12-11",
+      "category": "tech",
+      "title": "智能家居在迎接它的Home Agent时刻吗",
+      "summary": "文章探讨智能家居从设备控制向 Home Agent 演进的路径，认为 A2A 协议的落地将使不同 Agent 之间可交换任务与设备能力，家电厂商不必在封闭生态与沦为执行器之间二选一。美的已于 2026 年 3 月发布自进化家居智能体 MevoX，覆盖空气、用水、烹饪等六大系统，主打高阶推理与持续记忆。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/p/4078022537975432",
+      "keywords": [
+        "Home Agent",
+        "A2A协议",
+        "自进化智能体",
+        "美的MevoX",
+        "全屋智能"
+      ],
+      "published": "2026-12-11",
+      "categoryLabel": "技术前沿",
+      "id": 1376
+    },
+    {
+      "date": "2026-12-11",
+      "category": "tech",
+      "title": "国产端侧 AI 芯片竞速：从“参数比拼”到“落地决胜”",
+      "summary": "国产端侧 AI 芯片以统一架构覆盖视觉感知、Transformer 与大模型推理、物理 AI 推理等负载，支持 INT4、INT8、INT16 与 FP16 混合精度。竞争焦点正从峰值算力参数转向真实场景中的落地能力与能效比。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4056580680840839",
+      "keywords": [
+        "端侧AI芯片",
+        "混合精度",
+        "视觉感知",
+        "大模型推理",
+        "能效比"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "技术前沿",
+      "id": 1377
+    },
+    {
+      "date": "2026-12-11",
+      "category": "tech",
+      "title": "国产大模型加速适配本土芯片，推理端CUDA壁垒松动",
+      "summary": "研究报告认为中国正从依附英伟达 CUDA 的模型“移植”路线，转向围绕本土芯片生态搭建更独立的优化栈，并判断在推理环节 CUDA 在中国已不再构成壁垒。国产芯片目前已能承担大模型推理和部分后训练任务，尚无法承担预训练任务。",
+      "source": "AIBase",
+      "url": "https://news.aibase.com/zh/flash/417326058122166189",
+      "keywords": [
+        "CUDA壁垒",
+        "国产大模型",
+        "推理优化栈",
+        "本土芯片生态",
+        "后训练"
+      ],
+      "published": "2026-12-07",
+      "categoryLabel": "技术前沿",
+      "id": 1378
+    },
+    {
+      "date": "2026-12-11",
+      "category": "tech",
+      "title": "到底什么是“算力网络”？",
+      "summary": "算力网络将中心云的一部分算力下沉到通信网络的各个层级，使算力更靠近用户，以满足低时延算力需求。该理念为家庭网关、云边端协同的架构设计提供了参考：本地优先响应、云端承接长尾任务。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/1858434719471494",
+      "keywords": [
+        "算力网络",
+        "算力下沉",
+        "低时延",
+        "云边协同",
+        "网关"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "技术前沿",
+      "id": 1379
+    },
+    {
+      "date": "2026-12-11",
+      "category": "tech",
+      "title": "边缘网关部署：镜像、配置与远程运维",
+      "summary": "文章系统介绍边缘网关的镜像制作、配置管理与远程运维实践，指出网关断电易损坏根分区，应将可写范围限定在缓存与日志卷，掉电最多丢失最后几秒数据。缓存盘建议采用工业级 SSD，按每天 20GB 写入量折算寿命。",
+      "source": "涛思数据 TDengine",
+      "url": "https://www.taosdata.com/iiot-knowledge/40790.html",
+      "keywords": [
+        "边缘网关",
+        "远程运维",
+        "镜像部署",
+        "工业级SSD",
+        "掉电保护"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "技术前沿",
+      "id": 1380
+    },
+    {
+      "date": "2026-12-11",
+      "category": "policy",
+      "title": "消费品国家标准升级“路线图”明确，家电标准多点发力",
+      "summary": "市场监管总局发布消费品国家标准升级“路线图”，聚焦智能家电等新兴领域。目前中国已先后制定并发布 20 项智能家电领域国家标准，从智能评价、交互体验、场景应用和安全管控等方面划定规范，为技术创新与消费扩容提供依据。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1112469194_121124358",
+      "keywords": [
+        "国家标准",
+        "智能家电标准",
+        "路线图",
+        "安全管控",
+        "市场监管总局"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "政策标准",
+      "id": 1381
+    },
+    {
+      "date": "2026-12-11",
+      "category": "policy",
+      "title": "市场监管总局：“十四五”以来累计发布消费品相关国家标准2500多项",
+      "summary": "“十四五”以来累计发布消费品相关国家标准 2500 多项，其中在家电家具、电子产品、眼视光产品、儿童用品等重点民生领域出台 124 项强制性国家标准。标准持续升级正成为推动智能家居等新兴消费高质量发展的关键抓手。",
+      "source": "21经济网",
+      "url": "https://www.21jingji.com/article/20261208/herald/5cc465ee792db06a2c1c2e6aea1c7499.html",
+      "keywords": [
+        "强制性国标",
+        "消费品标准",
+        "市场监管总局",
+        "2500项",
+        "智能家居"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "政策标准",
+      "id": 1382
+    },
+    {
+      "date": "2026-12-11",
+      "category": "policy",
+      "title": "告别概念营销、低价劣质，新标准赋能消费品智能化转型升级",
+      "summary": "市场监管总局发布会指出，人工智能、物联网加速走进日常生活，智能家居等新兴消费快速兴起。监管部门通过新标准规范市场秩序，推动行业从概念营销转向实质性的智能化转型升级。",
+      "source": "澎湃新闻",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34652978",
+      "keywords": [
+        "新标准",
+        "反概念营销",
+        "智能化转型",
+        "物联网",
+        "发布会"
+      ],
+      "published": "2026-12-08",
+      "categoryLabel": "政策标准",
+      "id": 1383
+    },
+    {
+      "date": "2026-12-11",
+      "category": "policy",
+      "title": "GB/Z 185—2026智能体互联系列国家标准落地",
+      "summary": "GB/Z 185—2026 智能体互联系列国家标准落地，标志智能体产业由孤岛走向全域协同互联。政策与标准双轮驱动下，智能体之间的接口、语义与能力发现机制逐步规范化，为家庭多 Agent 协同提供了标准化基础。",
+      "source": "AIBase",
+      "url": "https://news.aibase.com/zh/flash/345652473004546142",
+      "keywords": [
+        "GB/Z185—2026",
+        "智能体互联",
+        "标准落地",
+        "多Agent",
+        "全域协同"
+      ],
+      "published": "2026-12-10",
+      "categoryLabel": "政策标准",
+      "id": 1384
+    },
+    {
+      "date": "2026-12-11",
+      "category": "policy",
+      "title": "全屋智能狂卷2026：智能家居互联互通强制性国家标准加快制定",
+      "summary": "2026 年 9 月商务部等八部门联合印发《促进智能家居消费行动方案》，明确提出加快制定智能家居互联互通强制性国家标准；11 月底小米、美的、海信、TCL 等头部企业率先达成互联互通共识，推动行业从封闭生态走向开放互通。",
+      "source": "AI-Club",
+      "url": "https://www.ai-club.cn/news-article/77643",
+      "keywords": [
+        "促进智能家居消费行动方案",
+        "互联互通",
+        "强制性国标",
+        "八部门",
+        "生态开放"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "政策标准",
+      "id": 1385
+    },
+    {
+      "date": "2026-12-11",
+      "category": "product",
+      "title": "宜家首款智能恒温器 Liljebagge 发售，支持 Matter over Thread",
+      "summary": "宜家首款智能恒温器 Liljebagge 正式发售，采用 Thread 无线通信技术并支持 Matter over Thread 协议，可通过智能家居平台远程调节不同房间的供暖温度，同时支持设备端手动操作。",
+      "source": "网易订阅",
+      "url": "https://www.163.com/dy/article/LDQEDVT80511B8LM.html",
+      "keywords": [
+        "宜家",
+        "Liljebagge",
+        "Matter over Thread",
+        "智能恒温器",
+        "供暖"
+      ],
+      "published": "2026-12-10",
+      "categoryLabel": "产品方案",
+      "id": 1386
+    },
+    {
+      "date": "2026-12-11",
+      "category": "product",
+      "title": "2026全屋智能年终大盘点：全屋AI元年，机器人干活实现了吗？",
+      "summary": "盘点 2026 年全屋智能进展，海信在 IFA 2026 推出 AI 伴侣套系，依托 V AIOS（海外版 JUOS）覆盖厨房、洗护、空气与能源场景，并带来可做家务、与全屋家电联动的管家机器人 Savvy。全屋 AI 中枢成为竞争焦点。",
+      "source": "网易订阅",
+      "url": "https://www.163.com/dy/article/LDLISB1O051100B9.html",
+      "keywords": [
+        "全屋AI中枢",
+        "IFA2026",
+        "海信Savvy",
+        "V AIOS",
+        "家务机器人"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "产品方案",
+      "id": 1387
+    },
+    {
+      "date": "2026-12-11",
+      "category": "product",
+      "title": "Midea Shows AI Home Agent and Robots at IFA 2026",
+      "summary": "美的在柏林 IFA 2026 展会上发布 SMART MASTER AI 家庭生态，展示 AI 家居智能体与配套机器人阵容，标志家电巨头从单品智能转向系统级家庭智能体方案，争夺家庭场景的入口与调度中枢地位。",
+      "source": "Daily AI Brief",
+      "url": "https://dailyaibrief.com/news/midea-ai-home-agent-robots-ifa-2026-CkoSaFvT",
+      "keywords": [
+        "美的",
+        "SMART MASTER AI",
+        "IFA2026",
+        "AI Home Agent",
+        "家庭机器人"
+      ],
+      "published": "2026-12-06",
+      "categoryLabel": "产品方案",
+      "id": 1388
+    },
+    {
+      "date": "2026-12-11",
+      "category": "product",
+      "title": "钛媒体「最佳智能家居产品」揭榜：2026 EDGE AWARDS",
+      "summary": "钛媒体发布 2026 EDGE AWARDS 最佳智能家居产品榜单，云鲸逍遥 003 Ultra 扫地机器人（冰川甄选版）入选，将 AI 深植清洁硬件，从“识别物体”进阶为“理解场景”，体现家电产品向场景语义理解的演进方向。",
+      "source": "AI-Club",
+      "url": "https://www.ai-club.cn/news-article/78119",
+      "keywords": [
+        "EDGE AWARDS",
+        "云鲸逍遥003 Ultra",
+        "场景理解",
+        "扫地机器人",
+        "产品榜单"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "产品方案",
+      "id": 1389
+    },
+    {
+      "date": "2026-12-11",
+      "category": "product",
+      "title": "华为、追觅及主流方案实测：2026年智能家居推荐清单，按场景挑对核心单品",
+      "summary": "实测对比主流全屋智能方案，推荐清单覆盖门锁、清洁等核心场景。中控屏类单品内置 AI 语音助手，支持 Zigbee 3.0、Wi-Fi 和蓝牙多协议接入，相当于自带网关的全屋遥控器，可一屏查看能耗状态并切换环境模式。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1112565835_122645258",
+      "keywords": [
+        "全屋智能方案",
+        "多协议接入",
+        "自带网关",
+        "场景化选购",
+        "AI语音助手"
+      ],
+      "published": "2026-12-10",
+      "categoryLabel": "产品方案",
+      "id": 1390
+    },
+    {
+      "date": "2026-12-11",
+      "category": "scenario",
+      "title": "小区物业想做智慧养老，先从这几步下手",
+      "summary": "文章给出物业落地智慧养老的实施路径，重点解决误报问题：毫米波雷达通过算法排除窗帘、风扇等常见干扰，并支持标记不需要侦测的区域。告警触发后先通过智能生活小助手双向对讲核实，确认情况再安排人员上门。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1110789187_122978412",
+      "keywords": [
+        "智慧养老",
+        "毫米波雷达",
+        "误报处理",
+        "双向对讲",
+        "物业服务"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "场景落地",
+      "id": 1391
+    },
+    {
+      "date": "2026-12-11",
+      "category": "scenario",
+      "title": "深圳居家养老怎样选家庭陪伴机器人",
+      "summary": "面向深圳家庭的居家养老选购指南，强调产品从概念落地到普通家庭日常生活的适配性，兼顾长辈居家感受与远方子女的牵挂，关注移动底盘、AI 机器视觉、语音与屏幕触控等低门槛交互入口。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1110913862_123036280",
+      "keywords": [
+        "居家养老",
+        "陪伴机器人选购",
+        "AI机器视觉",
+        "交互入口",
+        "落地适配"
+      ],
+      "published": "2026-12-06",
+      "categoryLabel": "场景落地",
+      "id": 1392
+    },
+    {
+      "date": "2026-12-11",
+      "category": "scenario",
+      "title": "2026老房改造不砸墙：全屋智能家电套系推荐与主流后装方案盘点",
+      "summary": "针对存量住宅改造需求，盘点全屋智能家电套系与主流后装方案。在智能化体验上，以“能动口不动手”的 AI 小美管家为核心，适配新房硬装收尾查漏补缺与老房翻新的两类典型路径。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1280/12800335.html",
+      "keywords": [
+        "老房改造",
+        "后装方案",
+        "全屋智能套系",
+        "AI小美管家",
+        "不动手交互"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "场景落地",
+      "id": 1393
+    },
+    {
+      "date": "2026-12-11",
+      "category": "scenario",
+      "title": "石头P系列接入全屋智能：门锁反锁触发全屋清扫等联动场景",
+      "summary": "通过 Matter 协议，石头 P 系列扫地机器人可与米家、HomeKit 等生态打通，实现“门锁反锁触发全屋清扫”“扫地机启动时窗帘自动关闭”等场景联动。石头 P 系列无需额外加购专用网关或中枢设备，固件升级即可接入。",
+      "source": "新浪新闻",
+      "url": "https://k.sina.com.cn/article_7879922989_1d5ae152d068020diq.html",
+      "keywords": [
+        "Matter协议",
+        "石头扫地机",
+        "生态联动",
+        "场景自动化",
+        "无网关接入"
+      ],
+      "published": "2026-12-11",
+      "categoryLabel": "场景落地",
+      "id": 1394
+    },
+    {
+      "date": "2026-12-11",
+      "category": "security",
+      "title": "快自查！这34款APP及SDK存在违规收集个人信息等行为",
+      "summary": "工信部信息通信管理局经第三方检测机构抽查，共发现 34 款 APP 及 SDK 存在侵害用户权益行为（含违规收集个人信息），并予以通报。要求相关 APP 及 SDK 按规定整改，整改不到位的将依法依规开展处置。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1110780230_121106994",
+      "keywords": [
+        "工信部",
+        "34款APP",
+        "违规收集个人信息",
+        "SDK整改",
+        "个人信息保护"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "数据安全",
+      "id": 1395
+    },
+    {
+      "date": "2026-12-11",
+      "category": "security",
+      "title": "2026哪家全屋智能数据隐私保护好？三款方案深度对比",
+      "summary": "对三款全屋智能方案的隐私保护能力做横向对比，提出三条判断标准：是否本地化处理、数据采集边界是否公开透明、第三方合规检测背书是否可查。文章强调依赖云端运转的家庭越主动，隐私泄露顾虑越深，越需本地处理兜底。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1280/12800337.html",
+      "keywords": [
+        "全屋智能隐私",
+        "本地化处理",
+        "数据采集边界",
+        "合规检测背书",
+        "方案对比"
+      ],
+      "published": "2026-12-05",
+      "categoryLabel": "数据安全",
+      "id": 1396
+    },
+    {
+      "date": "2026-12-11",
+      "category": "security",
+      "title": "Connected cameras in Namur expose homeowner's privacy breach",
+      "summary": "比利时纳umur的联网摄像头暴露住户隐私，说明默认口令或弱口令会让智能家居设备成为远程监控入口。该案例凸显智能家居技术的普遍风险：设备默认凭据未改时，用户几乎无防护地暴露在家庭影像泄露风险之下。",
+      "source": "News Minimalist",
+      "url": "https://www.newsminimalist.com/articles/connected-cameras-in-namur-expose-homeowners-privacy-breach-b886aaa2",
+      "keywords": [
+        "联网摄像头",
+        "弱口令",
+        "远程监控",
+        "家庭影像泄露",
+        "IoT安全"
+      ],
+      "published": "2026-12-07",
+      "categoryLabel": "数据安全",
+      "id": 1397
+    },
+    {
+      "date": "2026-12-11",
+      "category": "security",
+      "title": "别被安全漏洞报告吓到，普通人维护家庭网络设备安全的实用指南",
+      "summary": "实用指南指出，用户往往只更新手机和电脑，却忽略路由器、摄像头、智能音箱等常驻设备。固件过期的智能家居设备往往成为家庭网络中最薄弱环节，需建立定期固件更新与默认密码修改的习惯。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1110270411_122154728",
+      "keywords": [
+        "固件更新",
+        "路由器安全",
+        "摄像头安全",
+        "智能音箱",
+        "弱口令防护"
+      ],
+      "published": "2026-12-04",
+      "categoryLabel": "数据安全",
+      "id": 1398
     }
   ]
 }
