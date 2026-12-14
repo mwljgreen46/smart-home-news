@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "news": [
     {
       "id": 1,
@@ -25876,6 +25876,420 @@
       "published": "2026-12-11",
       "categoryLabel": "数据安全",
       "id": 1445
+    },
+    {
+      "date": "2026-12-14",
+      "category": "tech",
+      "title": "端侧AI浪潮渐起 中信建投看好SoC、传感器及声学等硬件增量机会",
+      "summary": "中信建投研报指出，将Agent嵌入终端是长期趋势，将持续拉动SoC、传感器、声学等硬件升级。联想AI主机P7整机重量约300g，本地算力最高达190 TOPS，可支持最高122B参数本地大模型与128K上下文处理。端侧算力提升正成为家庭智能设备形态演进的核心驱动力。",
+      "source": "网易订阅",
+      "url": "https://www.163.com/dy/article/LE11L57K05198UNI.html",
+      "keywords": [
+        "端侧AI",
+        "SoC",
+        "本地算力",
+        "大模型",
+        "智能硬件"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "技术前沿",
+      "id": 1446
+    },
+    {
+      "date": "2026-12-14",
+      "category": "tech",
+      "title": "2026年家电机器人赛道与CES智能体趋势报告",
+      "summary": "H33研报系统梳理2026年家电机器人赛道与CES智能体趋势，按部署层级拆解云端、边缘与端侧的算力量级与核心职责。云端承担长程规划、跨户学习与技能库分发，算力量级达百T至千T级，边缘层负责家庭网关推理与本地场景调度。",
+      "source": "H33研报",
+      "url": "https://www.h33.top/report/20261213-fec8",
+      "keywords": [
+        "家电机器人",
+        "CES",
+        "智能体",
+        "云边端",
+        "算力分层"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "技术前沿",
+      "id": 1447
+    },
+    {
+      "date": "2026-12-14",
+      "category": "tech",
+      "title": "Edge AI Wave Rising: CSC Bullish on Incremental Hardware Opportunities in SoC, Sensors, and Acoustics",
+      "summary": "中信建投（CSC）表示，Agent嵌入终端是长期趋势，将持续驱动SoC、声学等硬件升级，看好边缘AI带来的增量硬件机会。该判断与端侧模型加速下沉的产业节奏一致，为家庭端侧设备供应链提供投资指引。",
+      "source": "Longbridge",
+      "url": "https://longbridge.com/en/news/308570860",
+      "keywords": [
+        "Edge AI",
+        "端侧Agent",
+        "SoC",
+        "声学器件",
+        "产业链"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "技术前沿",
+      "id": 1448
+    },
+    {
+      "date": "2026-12-14",
+      "category": "tech",
+      "title": "米家网关与中枢网关深度解析：从协议到本地化自动化的智能家居基石",
+      "summary": "文章拆解米家网关与中枢网关的协议栈差异，并给出判断场景是否已本地化的验证方法：断网关后场景仍能正常执行即为本地化，否则说明依赖云端。家庭网关承担协议转换与自动化下发的枢纽角色，是云边端算力落地的关键节点。",
+      "source": "CSDN博客",
+      "url": "https://blog.csdn.net/weixin_28256233/article/details/172181810",
+      "keywords": [
+        "家庭网关",
+        "中枢网关",
+        "本地化自动化",
+        "协议转换",
+        "米家"
+      ],
+      "published": "2026-12-10",
+      "categoryLabel": "技术前沿",
+      "id": 1449
+    },
+    {
+      "date": "2026-12-14",
+      "category": "policy",
+      "title": "全屋智能狂卷2026：无人家务起风，家庭AI中枢越来越重要",
+      "summary": "2026年9月商务部等八部门联合印发《促进智能家居消费行动方案》，明确提出加快制定智能家居互联互通强制性国家标准。政策与产业形成共振，全屋智能从单品竞争转向互联互通与AI中枢能力竞争。",
+      "source": "AI-Club",
+      "url": "https://www.ai-club.cn/news-article/77643",
+      "keywords": [
+        "促进智能家居消费行动方案",
+        "强制性国标",
+        "互联互通",
+        "家庭AI中枢",
+        "八部门"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "政策标准",
+      "id": 1450
+    },
+    {
+      "date": "2026-12-14",
+      "category": "policy",
+      "title": "广东已开工“好房子”试点项目68个",
+      "summary": "广东省在新型技术赋能方面引导行业应用大空间结构体系、装配式内装技术、模块化可变家居等，并在设计中预留智慧家居、智能安防、智慧消防、智慧停车等条件。好房子建设正成为智慧家居的重要落地场景入口。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkciwkh3185319.shtml",
+      "keywords": [
+        "好房子",
+        "广东试点",
+        "智慧家居",
+        "智能安防",
+        "智慧消防"
+      ],
+      "published": "2026-12-08",
+      "categoryLabel": "政策标准",
+      "id": 1451
+    },
+    {
+      "date": "2026-12-14",
+      "category": "policy",
+      "title": "强化科技赋能开展数字家庭建设，浙江已布局122个试点项目覆盖77个县（市、区）",
+      "summary": "浙江强化科技赋能，推广智能建造、绿色建造、装配式装修，开展数字家庭建设，已布局122个试点项目覆盖77个县市区，同时推广BIM技术、绿色建材与光伏建筑一体化。数字家庭被纳入省级建设与装修标准体系。",
+      "source": "杭州网",
+      "url": "https://hznews.hangzhou.com.cn/shehui/content/2026-12/12/content_9423134.htm",
+      "keywords": [
+        "数字家庭",
+        "浙江试点",
+        "智能建造",
+        "BIM",
+        "好房子"
+      ],
+      "published": "2026-12-12",
+      "categoryLabel": "政策标准",
+      "id": 1452
+    },
+    {
+      "date": "2026-12-14",
+      "category": "policy",
+      "title": "从“合规”到“优质” 厦门市以标准引领“好房子”建设",
+      "summary": "厦门累计培育32家骨干企业、7家产业基地，加快与智能卫浴、安防、家居等配套产业成链强链，并举办“好房子”科技暨智能建造展览会。地方以标准体系牵引智能家居配套产业协同，产业成链成团效应显现。",
+      "source": "网易订阅",
+      "url": "https://www.163.com/dy/article/LDQ6U3TT0530QRMB.html",
+      "keywords": [
+        "厦门",
+        "好房子标准",
+        "产业基地",
+        "智能家居配套",
+        "智能建造"
+      ],
+      "published": "2026-12-10",
+      "categoryLabel": "政策标准",
+      "id": 1453
+    },
+    {
+      "date": "2026-12-14",
+      "category": "product",
+      "title": "消费级NAS龙头发布本地AI中枢HomeAgent，摄像头、智能相框和智能音箱同步亮相",
+      "summary": "该厂商依托本地存储与数据管理积累，向家庭智能场景延伸，在柏林IFA展期间发布本地AI中枢HomeAgent，摄像头、智能相框、智能音箱等配套产品同步亮相，并与WorkBuddy、vivo开展生态合作。本地存储+本地AI成为家庭中枢的新形态。",
+      "source": "21财经",
+      "url": "https://m.21jingji.com/article/20261208/herald/6399a6e7bd7f34943a0e24b022d21159.html",
+      "keywords": [
+        "HomeAgent",
+        "本地AI中枢",
+        "NAS",
+        "IFA",
+        "智能音箱"
+      ],
+      "published": "2026-12-08",
+      "categoryLabel": "产品方案",
+      "id": 1454
+    },
+    {
+      "date": "2026-12-14",
+      "category": "product",
+      "title": "苹果2027年AI新品阵容曝光：首款智能眼镜、HomeView机器人版本等",
+      "summary": "报道称苹果2027年将推出一款由人工智能驱动的桌面机器人，HomeView的机器人版本可旋转屏幕漂浮在太空中，作为全天的家庭和工作伴侣，并配带摄像头传感器的AirPods。全球智能家居赛道正从单品智能转向全屋空间智能。",
+      "source": "网易订阅",
+      "url": "https://www.163.com/dy/article/LE2N5ENV0511B8LM.html",
+      "keywords": [
+        "苹果",
+        "HomeView",
+        "桌面机器人",
+        "智能眼镜",
+        "空间智能"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "产品方案",
+      "id": 1455
+    },
+    {
+      "date": "2026-12-14",
+      "category": "product",
+      "title": "2026全屋智能年终盘点：全屋AI元年，机器人干活实现了吗？",
+      "summary": "盘点显示，头部厂商除家庭机器人体系外，还在8月底发布行业首款智能伴侣级家庭AIOS——JUOS，依托自研星海大模型与四大原生引擎，即使电视关屏也能感知客厅成员与情境并主动调度空调、灯光等设备。11月底小米、美的、海信、TCL等17家企业完成全国首次跨品牌互联互通。",
+      "source": "网易订阅",
+      "url": "https://www.163.com/dy/article/LDLISB1O051100B9.html",
+      "keywords": [
+        "全屋智能",
+        "JUOS",
+        "家庭AIOS",
+        "跨品牌互联",
+        "全屋AI"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "产品方案",
+      "id": 1456
+    },
+    {
+      "date": "2026-12-14",
+      "category": "product",
+      "title": "IKEA 三款 Matter 智能灯外泄：管状灯、灯带、蘑菇天花灯或于2027年初CES亮相",
+      "summary": "IKEA 传出三款全新智能灯，包括工业风管状灯、灯带与蘑菇天花灯，均支持 Matter over Thread，可接入不同品牌的智能家居平台。国际家居巨头加速补齐Matter生态，Matter over Thread成为新品默认选项。",
+      "source": "ezone",
+      "url": "https://ezone.hk/article/20123931/ikea-%E4%B8%89%E6%AC%BE-matter-%E6%99%BA%E8%83%BD%E7%87%88%E5%A4%96%E6%B4%A9-%E7%AE%A1%E7%8B%80%E7%87%88-%E7%87%88%E5%B8%A6-%E8%98%91%E8%8F%87%E5%A4%A9%E8%8A%B1%E7%87%88%E5%82%B3-%E5%B9%B4%E5%88%9D-ces-%E4%BA%AE%E7%9B%B8",
+      "keywords": [
+        "IKEA",
+        "Matter over Thread",
+        "智能灯",
+        "CES",
+        "跨品牌接入"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "产品方案",
+      "id": 1457
+    },
+    {
+      "date": "2026-12-14",
+      "category": "product",
+      "title": "2026年AI陪伴机器人深度测评：歪觅、海信、LOOI等五款热门机型真实体验与选购指南",
+      "summary": "测评显示，AI陪伴机器人的AI追随算法与全屋巡航功能已较成熟，走到哪跟到哪，遇障自动减速避让；内置的智能家电控制中枢可联动家中IoT设备，定时休眠策略也考虑到隐私保护。陪伴机器人正从玩具走向家庭IoT控制节点。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1111482101_122645060",
+      "keywords": [
+        "AI陪伴机器人",
+        "全屋巡航",
+        "IoT联动",
+        "隐私保护",
+        "选购指南"
+      ],
+      "published": "2026-12-07",
+      "categoryLabel": "产品方案",
+      "id": 1458
+    },
+    {
+      "date": "2026-12-14",
+      "category": "product",
+      "title": "国产大模型与自主算力基座加速适配",
+      "summary": "新华社《经济参考报》报道，DeepSeek开源了在华为昇腾平台上的生产级推理代码DeepInfer，并已在华为昇腾950DT和阿里平头哥真武M890超节点上进行推理部署与优化。国产软硬件协同为端侧与边缘算力提供新基座。",
+      "source": "经济参考网（新华社）",
+      "url": "http://jjckb.xinhuanet.com/20261208/f3dcc54005e84c48944374e01e8ff650/c.html",
+      "keywords": [
+        "DeepInfer",
+        "昇腾950DT",
+        "平头哥真武M890",
+        "自主算力",
+        "推理部署"
+      ],
+      "published": "2026-12-08",
+      "categoryLabel": "产品方案",
+      "id": 1459
+    },
+    {
+      "date": "2026-12-14",
+      "category": "scenario",
+      "title": "湖北移动织密银发族居家安全网 一键呼救连通千家万户",
+      "summary": "湖北移动通过家庭、村组、乡镇和平台四方24小时协同，把居家安全守护从被动等待发现转向主动及时响应。一键呼救能力实现老人异常状态下的快速触达与联动处置，适老看护进入运营化阶段。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkctzrk5991218.shtml",
+      "keywords": [
+        "适老看护",
+        "一键呼救",
+        "银发族",
+        "居家安全",
+        "闭环响应"
+      ],
+      "published": "2026-12-11",
+      "categoryLabel": "场景落地",
+      "id": 1460
+    },
+    {
+      "date": "2026-12-14",
+      "category": "scenario",
+      "title": "居家养老痛点散落在日常：为什么“管家模式”正在成为核心解法",
+      "summary": "文章指出居家养老的痛点分散在日常起居而非单一突发事件，因此“管家模式”成为核心解法：老人家中智能守护设备触发紧急拉绳报警后，生活管家第一时间致电确认平安，并联动技术团队排查隐患、承诺异常立即更换。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkctzrp4969525.shtml",
+      "keywords": [
+        "居家养老",
+        "管家模式",
+        "紧急拉绳",
+        "智能守护设备",
+        "人工响应"
+      ],
+      "published": "2026-12-11",
+      "categoryLabel": "场景落地",
+      "id": 1461
+    },
+    {
+      "date": "2026-12-14",
+      "category": "scenario",
+      "title": "央视关注！崔各庄这家全场景智慧康养中心 点亮老年幸福生活",
+      "summary": "该康养中心墙面排布烟雾探测器、燃气报警器、水浸感应器、毫米波雷达、紧急呼叫器等智能安防设备，为老年家庭织起无形安全防护网，监测到异常风险可快速预警响应。全场景智慧康养成为适老社区的落地样板。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1112982470_121123789",
+      "keywords": [
+        "智慧康养中心",
+        "毫米波雷达",
+        "紧急呼叫器",
+        "智能安防",
+        "适老社区"
+      ],
+      "published": "2026-12-10",
+      "categoryLabel": "场景落地",
+      "id": 1462
+    },
+    {
+      "date": "2026-12-14",
+      "category": "scenario",
+      "title": "电视“听话”了！金山“爱管家”东东居家康养智能体落地",
+      "summary": "金山东方有线落地“爱管家”东东居家康养智能体，依托AI能力将挂号配药、老年助餐、陪诊助行、适老化改造等便民功能整合到电视端入口。把电视变成老年群体的智能服务入口，是适老场景的重要产品化路径。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1114181538_122014422",
+      "keywords": [
+        "居家康养智能体",
+        "电视入口",
+        "适老化改造",
+        "陪诊助行",
+        "AI能力"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "场景落地",
+      "id": 1463
+    },
+    {
+      "date": "2026-12-14",
+      "category": "security",
+      "title": "第十六届信息安全法律大会召开 专家研讨人工智能立法与抗量子密码迁移",
+      "summary": "大会同步发布《智能体安全漏洞治理蓝皮书》（中英文版）、《法律与人工智能》《关于推动人工智能与密码技术协调创新的倡议》等成果。智能体漏洞治理正式进入法律与标准层面，家居侧智能体的安全合规要求将逐步细化。",
+      "source": "网易订阅",
+      "url": "https://www.163.com/dy/article/LDL6K35M0514R9OJ.html",
+      "keywords": [
+        "信息安全法律大会",
+        "智能体安全漏洞",
+        "抗量子密码",
+        "人工智能立法",
+        "蓝皮书"
+      ],
+      "published": "2026-12-08",
+      "categoryLabel": "数据安全",
+      "id": 1464
+    },
+    {
+      "date": "2026-12-14",
+      "category": "security",
+      "title": "持续监听引发隐私顾虑，新罕布什尔州审查苹果 Apple Watch 新 AI 功能",
+      "summary": "该新功能可持续监听周边声音并生成文字记录或AI摘要，被指可能违反各州关于录音告知与知情同意的法规，已有专家向州议员指出风险。穿戴设备端侧持续感知的隐私合规边界正成为监管焦点，直接影响家庭语音交互方案设计。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-08/doc-inkckhyt6774717.shtml",
+      "keywords": [
+        "持续监听",
+        "知情同意",
+        "Apple Watch",
+        "隐私法规",
+        "州议员审查"
+      ],
+      "published": "2026-12-08",
+      "categoryLabel": "数据安全",
+      "id": 1465
+    },
+    {
+      "date": "2026-12-14",
+      "category": "security",
+      "title": "守住人机边界，让智能机器人向善而行",
+      "summary": "文章指出固定点位监控设备已形成较成熟的管理规范，而机器人在居室、病房、通道自主移动时，为导航避障扫描环境很可能在任务之外捕捉到无关人员影像与对话信息。家庭移动机器人需要建立人机边界与数据最小化的伦理指引。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1112517020_121124300",
+      "keywords": [
+        "人机边界",
+        "家庭机器人",
+        "数据最小化",
+        "伦理指引",
+        "隐私保护"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "数据安全",
+      "id": 1466
+    },
+    {
+      "date": "2026-12-14",
+      "category": "security",
+      "title": "凌晨3点，摄像头自己转向了床：装摄像头的家庭，先把这5个洞堵上",
+      "summary": "今年7月TP-Link两款摄像头（Kasa EC70/EC71 v4）被曝高危漏洞，同型号所有摄像头共用一套加密凭证，只要与用户处于同一网络即可破解加密流。文章给出关闭云端外网访问、开启强口令与二次验证等5项加固建议，家庭摄像头安全需用户主动配置。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/anv5d60p/",
+      "keywords": [
+        "TP-Link",
+        "摄像头漏洞",
+        "共享加密凭证",
+        "家庭网络安全",
+        "权限加固"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "数据安全",
+      "id": 1467
+    },
+    {
+      "date": "2026-12-14",
+      "category": "security",
+      "title": "IPカメラ脆弱点発見：過基正統部、メーカーに改善措置要求",
+      "summary": "韩国消费者院与KISA公布IP摄像头实测结果，KISA在部分产品中发现可导致隐私侵害的主要脆弱点，已通报相关企业并要求采取改善措施。家用网络摄像头供应链的安全整改正在加速，家庭设备选型需关注厂商修复能力。",
+      "source": "SwannNews",
+      "url": "https://jp.swn.kr/2026/12/12/ip%E3%82%AB%E3%83%A1%E3%83%A9%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E8%84%86%E5%BC%B1%E7%82%B9%E7%99%BA%E8%A6%8B-%E9%81%8E%E5%9F%BA%E6%AD%A3%E7%B5%B1%E9%83%A8%E3%80%81%E3%83%A1/",
+      "keywords": [
+        "IP摄像头",
+        "KISA",
+        "安全脆弱点",
+        "消费者院",
+        "隐私侵害"
+      ],
+      "published": "2026-12-12",
+      "categoryLabel": "数据安全",
+      "id": 1468
     }
   ]
 }
