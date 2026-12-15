@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "news": [
     {
       "id": 1,
@@ -26290,6 +26290,482 @@
       "published": "2026-12-12",
       "categoryLabel": "数据安全",
       "id": 1468
+    },
+    {
+      "date": "2026-12-15",
+      "category": "tech",
+      "title": "Home Assistant 迁移至 Matter.js 实现设备接入，获 Open Home Foundation 支持有望获官方认证",
+      "summary": "Home Assistant 正将设备集成能力迁移到开源的 Matter.js 实现，并在 Open Home Foundation 背书下推进官方 Matter 认证。这意味着 Matter 生态的控制器侧实现有望进一步开源、去中心化，不再完全依赖 CSA 官方参考栈。",
+      "source": "Matter Alpha",
+      "url": "https://www.matteralpha.com/industry-news/home-assistant-s-migrating-to-matter-js-for-device-integration",
+      "keywords": [
+        "Matter.js",
+        "Home Assistant",
+        "Matter认证",
+        "智能家居互联"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "技术前沿",
+      "id": 1469
+    },
+    {
+      "date": "2026-12-15",
+      "category": "tech",
+      "title": "Matter 推出四年仍未兑现承诺，Home Assistant 抢先实现了互联互通",
+      "summary": "文章指出 Matter 发布四年后仍未完全达到统一智能家居的预期目标，Home Assistant 反而通过多协议本地集成先一步实现了设备统一管理。对行业而言，跨品牌互联短期内仍需依赖本地化网关与混合协议方案。",
+      "source": "XDA Developers",
+      "url": "https://www.xda-developers.com/matter-supposed-make-smart-home-brands-irrelevant-home-assistant-first/",
+      "keywords": [
+        "Matter协议",
+        "互联互通",
+        "Home Assistant",
+        "智能家居"
+      ],
+      "published": "2026-12-12",
+      "categoryLabel": "技术前沿",
+      "id": 1470
+    },
+    {
+      "date": "2026-12-15",
+      "category": "tech",
+      "title": "海光信息亮相2026智能计算大会，展示云边端算力体系",
+      "summary": "海光在 2026 智能计算大会上展示云、边、端一体化算力体系，其中 C86 系列 CPU 原生兼容 x86 生态，在端侧与边缘场景表现突出；深算 DCU 系列面向高密度 AI 算力任务。云边端协同正成为算力下沉家庭场景的主流路线。",
+      "source": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20260710A04Q3H00",
+      "keywords": [
+        "云边端算力",
+        "海光信息",
+        "边缘计算",
+        "国产算力"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "技术前沿",
+      "id": 1471
+    },
+    {
+      "date": "2026-12-15",
+      "category": "tech",
+      "title": "智能家居在迎接它的 Home Agent 时刻吗",
+      "summary": "36氪梳理 Home Agent 趋势：美的 2026 年 3 月发布 MevoX「自进化家居智能体」，主打高阶推理与持续记忆，覆盖空气、用水、烹饪等六大系统。文章指出若 A2A 协议落地，不同 Agent 可直接交换任务与设备能力，家电厂商不必在封闭生态与沦为执行器之间二选一。",
+      "source": "36氪",
+      "url": "https://www.36kr.com/p/4078022537975432",
+      "keywords": [
+        "Home Agent",
+        "MevoX",
+        "A2A",
+        "家居智能体"
+      ],
+      "published": "2026-12-11",
+      "categoryLabel": "技术前沿",
+      "id": 1472
+    },
+    {
+      "date": "2026-12-15",
+      "category": "tech",
+      "title": "从零打造 C 引擎：Qwen4-35B 在手机 NPU 上跑出 20tps",
+      "summary": "开发者从零编写 C 引擎，让 Qwen4-35B 大模型直接在手机 NPU 上运行，生成速度达到 20tps。该成果展示了端侧 AI 的高效推理潜力，为家庭本地部署大模型提供了一条轻量化路径。",
+      "source": "控场AI",
+      "url": "https://kongchang.com/articles/cong-ling-da-zao-cyin-qing-qwen4-35bzai-shou-ji-npupao-chu-20tps",
+      "keywords": [
+        "Qwen4-35B",
+        "NPU",
+        "端侧推理",
+        "C引擎"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "技术前沿",
+      "id": 1473
+    },
+    {
+      "date": "2026-12-15",
+      "category": "tech",
+      "title": "从各自适配到原生共建：国产 AI 芯片生态呼唤统一接口",
+      "summary": "文章指出国产 AI 芯片生态长期处于各自适配阶段，缺乏统一接口标准。MiniMax M4 已在昇腾 950DT 与阿里平头哥真武 M890 超节点完成推理部署，通过自研稀疏注意力与 KV 缓存下沉 SSD 技术大幅压缩缓存占用。",
+      "source": "AIBase",
+      "url": "https://news.aibase.com/zh/flash/745929298113722343",
+      "keywords": [
+        "国产AI芯片",
+        "昇腾950DT",
+        "推理部署",
+        "统一接口"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "技术前沿",
+      "id": 1474
+    },
+    {
+      "date": "2026-12-15",
+      "category": "policy",
+      "title": "国务院关于《扩大消费「十五五」规划》的批复：推动单品智能向全屋智能发展",
+      "summary": "规划明确支持家居家电消费智能化升级，发展新一代智能终端，促进智能家居设备互联互通，推动单品智能向全屋智能发展。这是十五五期间智慧家庭消费的顶层政策依据。",
+      "source": "商务部",
+      "url": "https://www.mofcom.gov.cn/zcfb/gnmygl/art/2026/art_5380352808354d8698109165d3fe4aaa.html",
+      "keywords": [
+        "十五五规划",
+        "全屋智能",
+        "智能家居消费",
+        "互联互通"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "政策标准",
+      "id": 1475
+    },
+    {
+      "date": "2026-12-15",
+      "category": "policy",
+      "title": "全屋智能跨品牌时代：智能家居互联互通强制性国家标准推进",
+      "summary": "工信部公示的强制国标制修订计划中，5 项《智能家居互联互通》系列标准同时立项，从局域网接入、测试方法一路管到公共指令集和物模型。此前 GB/T 46456 系列推荐性国标已于今年 2 月 1 日实施，局域互联部分已引入 Matter 机制。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/a70gg8mg/",
+      "keywords": [
+        "强制性国标",
+        "智能家居互联互通",
+        "Matter",
+        "物模型"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "政策标准",
+      "id": 1476
+    },
+    {
+      "date": "2026-12-15",
+      "category": "policy",
+      "title": "杭州探索「好房子」建设路径，市建委联合行业协会发起推动智能家居建设倡议",
+      "summary": "杭州在「好房子」建设实施路径中提出，技术不止于「防」更在于「智」，市建委会同行业协会发起《关于进一步深入推动我市智能家居建设的倡议》，加快推动智能家居在新建住宅项目中的落地应用。",
+      "source": "杭州网",
+      "url": "https://hznews.hangzhou.com.cn/chengshi/content/2026-12/14/content_9423951.htm",
+      "keywords": [
+        "好房子",
+        "智能家居倡议",
+        "住宅品质",
+        "杭州"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "政策标准",
+      "id": 1477
+    },
+    {
+      "date": "2026-12-15",
+      "category": "policy",
+      "title": "市住建局召开智能家居工作座谈会：制定统一技术标准和接口规范",
+      "summary": "温州住建局在智能家居工作座谈会上提出，引导链主企业牵头组建产业联盟，制定统一技术标准和接口规范，并建设核心网关与行业垂类大模型，把标准制定权和协议话语权抓在手里。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1113630099_121106832",
+      "keywords": [
+        "智能家居座谈会",
+        "核心网关",
+        "行业大模型",
+        "产业联盟"
+      ],
+      "published": "2026-12-12",
+      "categoryLabel": "政策标准",
+      "id": 1478
+    },
+    {
+      "date": "2026-12-15",
+      "category": "policy",
+      "title": "从「合规」到「优质」：厦门以标准引领「好房子」建设",
+      "summary": "厦门累计培育 32 家骨干企业、7 家产业基地，加快与智能卫浴、安防、家居等配套产业成链强链，推动设计研发、智能装备、施工应用协同发展，并以标准体系推动住宅品质与智能建造融合。",
+      "source": "网易",
+      "url": "https://www.163.com/dy/article/LDQ6U3TT0530QRMB.html",
+      "keywords": [
+        "好房子标准",
+        "智能建造",
+        "产业成链",
+        "厦门"
+      ],
+      "published": "2026-12-10",
+      "categoryLabel": "政策标准",
+      "id": 1479
+    },
+    {
+      "date": "2026-12-15",
+      "category": "policy",
+      "title": "智慧养老不能只拼设备：鼓励社区、养老机构设置智能产品体验区",
+      "summary": "人民网指出，当前不少适老智能产品功能齐全但操作门槛高，相关《方案》直击这一难题，鼓励社区和养老机构设置体验场景，帮助老年人熟悉智能产品使用方法，把技术真正落到使用端。",
+      "source": "人民网·健康",
+      "url": "http://health.people.com.cn/n1/2026/1211/c14739-40849369.html",
+      "keywords": [
+        "智慧养老",
+        "适老化",
+        "体验区",
+        "落地场景"
+      ],
+      "published": "2026-12-11",
+      "categoryLabel": "政策标准",
+      "id": 1480
+    },
+    {
+      "date": "2026-12-15",
+      "category": "product",
+      "title": "WAGO 加入 Works with Home Assistant，带来六款认证 Matter 设备",
+      "summary": "WAGO 成为 Works with Home Assistant 计划最新成员，带来六款通过 Matter 认证的设备，包括继电器与百叶窗控制器，均支持 Thread 或其他低功耗协议，可对既有灯具、插座做智能化改造。",
+      "source": "Matter Devices",
+      "url": "https://matterdevices.io/news/wago-joins-works-with-home-assistant-with-six-matter-devices/",
+      "keywords": [
+        "WAGO",
+        "Matter认证",
+        "Home Assistant",
+        "继电器"
+      ],
+      "published": "2026-12-11",
+      "categoryLabel": "产品方案",
+      "id": 1481
+    },
+    {
+      "date": "2026-12-15",
+      "category": "product",
+      "title": "IKEA 三款 Matter 智能灯曝光：管状灯、灯带、蘑菇天花灯拟 2027 年初 CES 亮相",
+      "summary": "IKEA 传出三款全新 Matter 智能灯产品，均支持 Matter over Thread，可接入不同品牌的智能家居平台，预计 2027 年初在 CES 上亮相，进一步扩充其 Matter 设备矩阵。",
+      "source": "ezone",
+      "url": "https://ezone.hk/article/20123931/ikea-%E4%B8%89%E6%AC%BE-matter-%E6%99%BA%E8%83%BD%E7%87%88%E5%A4%96%E6%B4%A9-%E7%AE%A1%E7%8B%80%E7%87%88-%E7%87%88%E5%B8%B6-%E8%98%91%E8%8F%87%E5%A4%A9%E8%8A%B1%E7%87%88%E5%82%B3-%E5%B9%B4%E5%88%9D-ces-%E4%BA%AE%E7%9B%B8",
+      "keywords": [
+        "IKEA",
+        "Matter智能灯",
+        "Matter over Thread",
+        "CES 2027"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "产品方案",
+      "id": 1482
+    },
+    {
+      "date": "2026-12-15",
+      "category": "product",
+      "title": "2026 全屋智能年终盘点：全屋 AI 元年，机器人干活实现了吗",
+      "summary": "年度盘点显示家电厂商正从单品智能转向全屋 AI：发布行业首款智能伴侣级家庭 AIOS——JUOS，依托自研星海大模型与四大原生引擎，即使电视关屏也能感知在场成员与情境并主动调度空调、灯光。GIIC 联盟此前也发布了覆盖 12 大类产品的《智家统一互联系列标准》。",
+      "source": "网易",
+      "url": "https://www.163.com/dy/article/LDLISB1O051100B9.html",
+      "keywords": [
+        "全屋AI",
+        "家庭AIOS",
+        "JUOS",
+        "智家互联标准"
+      ],
+      "published": "2026-12-08",
+      "categoryLabel": "产品方案",
+      "id": 1483
+    },
+    {
+      "date": "2026-12-15",
+      "category": "product",
+      "title": "2026 全屋智能升级清单：追觅、华为、萤石三款设备实测",
+      "summary": "实测显示，追觅中控屏的核心价值在于「协议中枢化」，支持 Wi-Fi、蓝牙多模连接并可接入 Zigbee 3.0，把客厅分散的灯具、窗帘、空调统一收纳到一块 IPS 屏幕上；华为方案在隐私与家庭成员生物特征区分上表现更好。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1114733820_122645258",
+      "keywords": [
+        "全屋智能升级",
+        "追觅中控屏",
+        "Zigbee 3.0",
+        "多协议网关"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "产品方案",
+      "id": 1484
+    },
+    {
+      "date": "2026-12-15",
+      "category": "product",
+      "title": "2026 家用安防怎么选：萤石与海雀三款热门监控摄像头体验报告",
+      "summary": "面向有婴幼儿、独居老人或养宠物的家庭，三款摄像头的 360° 全景巡航加 AI 行为分析可把被动查看变成主动关怀，同时引入隐私加密协议以降低家庭视频数据泄露风险。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1114266022_122645258",
+      "keywords": [
+        "家用安防",
+        "监控摄像头",
+        "AI行为分析",
+        "隐私加密"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "产品方案",
+      "id": 1485
+    },
+    {
+      "date": "2026-12-15",
+      "category": "scenario",
+      "title": "居家养老痛点散落在日常：「管家模式」正成为核心解法",
+      "summary": "文章提出以「三位一体」模式破解居家养老痛点：以智能音箱为载体的智能管家、具备养老护理与应急救护资质的真人生活管家、以及副高及以上职称且具三甲医院背景的真人医生管家，形成技术与人工服务结合的照护闭环。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkctzrp4969525.shtml",
+      "keywords": [
+        "居家养老",
+        "管家模式",
+        "智能音箱",
+        "医养结合"
+      ],
+      "published": "2026-12-11",
+      "categoryLabel": "场景落地",
+      "id": 1486
+    },
+    {
+      "date": "2026-12-15",
+      "category": "scenario",
+      "title": "北京崔各庄全场景智慧康养中心获央视关注",
+      "summary": "该中心以实景复刻居家场景，定制可落地的适老方案；墙面排布烟雾探测器、燃气报警器、水浸感应器、毫米波雷达、紧急呼叫器等智能安防设备，为老年家庭织起无形安全防护网，异常可快速预警响应。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1112982470_121123789",
+      "keywords": [
+        "智慧康养中心",
+        "毫米波雷达",
+        "适老方案",
+        "居家安防"
+      ],
+      "published": "2026-12-10",
+      "categoryLabel": "场景落地",
+      "id": 1487
+    },
+    {
+      "date": "2026-12-15",
+      "category": "scenario",
+      "title": "金山「爱管家」东东居家康养智能体在开发区率先落地",
+      "summary": "居家康养智能体通过电视这一适老入口落地，同步推出开发区专属页面，整合辖区便民服务与政策内容，老年人通过电视机即可进行政策查询、反诈学习等日常服务。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1114181538_122014422",
+      "keywords": [
+        "居家康养智能体",
+        "电视适老入口",
+        "智慧社区",
+        "反诈"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "场景落地",
+      "id": 1488
+    },
+    {
+      "date": "2026-12-15",
+      "category": "scenario",
+      "title": "洛必德家庭康养机器人迭代至 5.0 版本，落地接近千台",
+      "summary": "洛必德持续押注陪伴型家庭机器人，5.0 版本已落地接近千台，未来目标是把价格做到万元以下。其路线是「君子」式陪伴——不代替老人完成危险动作，而是通过陪伴交互、健康数据管理与家属端联动提供支持。",
+      "source": "网易",
+      "url": "https://www.163.com/dy/article/LE3U5GFM0550WHYR.html",
+      "keywords": [
+        "家庭康养机器人",
+        "陪伴机器人",
+        "康养落地",
+        "家属端联动"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "场景落地",
+      "id": 1489
+    },
+    {
+      "date": "2026-12-15",
+      "category": "scenario",
+      "title": "从养老到享老，银发经济越来越潮：全链条适老服务落地",
+      "summary": "人民日报报道，服务中心提供「专业评估+场景设计+无障碍改造+智能养老设备集成」的全链条服务，床头加装报警器、卧室铺设防滑地砖、扶手与折叠式淋浴凳配齐，整体花费一万余元，标志适老改造从单品走向系统集成。",
+      "source": "21财经",
+      "url": "https://m.21jingji.com/article/20261214/herald/0f56e3d43807e193a6e2a355cd1f6bb2.html",
+      "keywords": [
+        "银发经济",
+        "适老化改造",
+        "全链条服务",
+        "智能养老设备"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "场景落地",
+      "id": 1490
+    },
+    {
+      "date": "2026-12-15",
+      "category": "security",
+      "title": "Home Assistant 曝出严重漏洞：远程攻击者可绕过身份验证入侵系统",
+      "summary": "Home Assistant 出现可绕过身份验证的严重漏洞，对于暴露在公网或依赖远程访问的家庭自动化系统构成实质性威胁，可能导致家庭设备被操控或隐私数据泄露，用户需尽快升级修复。",
+      "source": "80aj",
+      "url": "https://www.80aj.com/2026/12/13/home-assistant-auth-bypass/",
+      "keywords": [
+        "Home Assistant",
+        "身份验证绕过",
+        "远程入侵",
+        "漏洞"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "数据安全",
+      "id": 1491
+    },
+    {
+      "date": "2026-12-15",
+      "category": "security",
+      "title": "智能家居中控软件因底层库漏洞紧急推送补丁",
+      "summary": "智能家居中控软件因依赖的底层库 orjson 被发现存在安全漏洞，官方紧急推送修复补丁。虽然目前尚未发现被大规模利用，但恶意代码可能借此入侵家庭中控系统并导致远程控制失效。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1113632204_122154728",
+      "keywords": [
+        "orjson漏洞",
+        "中控系统",
+        "智能家居安全",
+        "补丁"
+      ],
+      "published": "2026-12-12",
+      "categoryLabel": "数据安全",
+      "id": 1492
+    },
+    {
+      "date": "2026-12-15",
+      "category": "security",
+      "title": "凌晨三点摄像头自己转向床：家庭摄像头的五个安全漏洞要堵上",
+      "summary": "今年 6 月安徽蚌埠一位独居女士发现客厅摄像头无人操作自行转向并对准床铺，后台显示陌生账号一天登录 13 次。文章建议在家庭场景中避免卧室布设、关闭云端弱口令、定期轮换账号与开启本地化存储。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/anv5d60p/",
+      "keywords": [
+        "摄像头入侵",
+        "家庭隐私",
+        "账号共享",
+        "本地存储"
+      ],
+      "published": "2026-12-08",
+      "categoryLabel": "数据安全",
+      "id": 1493
+    },
+    {
+      "date": "2026-12-15",
+      "category": "security",
+      "title": "网络犯罪走向智能化：智能家居设备成为隐私数据采集入口",
+      "summary": "文章指出非法操控自动驾驶、智能家居、工业控制系统等设备已危及人身与公共安全，而借助智能设备大量采集用户隐私，正形成从数据监控到精准侵害的犯罪链条，亟需强化 IoT 侧治理。",
+      "source": "AIBase",
+      "url": "https://news.aibase.com/zh/flash/68180758911432316",
+      "keywords": [
+        "IoT安全",
+        "隐私数据采集",
+        "网络犯罪",
+        "智能家居风险"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "数据安全",
+      "id": 1494
+    },
+    {
+      "date": "2026-12-15",
+      "category": "security",
+      "title": "2026 年生成式 AI 声学窃听与键盘推理安全报告发布",
+      "summary": "报告指出声学侧信道攻击正在绕过传统隐私保护框架：治安与噪声条款只能规制可感知噪声，对无感、被动的键盘声学推理几乎无约束力；个保法要求证明「已识别到特定自然人」，在仅推断按键而未关联身份时存在监管空白。",
+      "source": "H33研报",
+      "url": "https://www.h33.top/report/20261215-7427",
+      "keywords": [
+        "声学侧信道",
+        "键盘推理",
+        "生成式AI",
+        "隐私监管"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "数据安全",
+      "id": 1495
+    },
+    {
+      "date": "2026-12-15",
+      "category": "security",
+      "title": "遍布全国的摄像头可能成为敌人帮凶：家用监控设备安全风险再敲警钟",
+      "summary": "文章以俄乌冲突中居民摄像头被入侵用于导弹制导为例，提示消费级摄像头一旦被控即成为泄密与定位工具，2016 年也有过两万五千台 CCTV 组成僵尸网络的先例，物联网安全防护优先级需提升。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1114150314_121141921",
+      "keywords": [
+        "摄像头安全",
+        "物联网安全",
+        "僵尸网络",
+        "地缘风险"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "数据安全",
+      "id": 1496
     }
   ]
 }
