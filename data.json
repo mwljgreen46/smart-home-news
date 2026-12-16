@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-16",
   "news": [
     {
       "id": 1,
@@ -26766,6 +26766,492 @@
       "published": "2026-12-13",
       "categoryLabel": "数据安全",
       "id": 1496
+    },
+    {
+      "date": "2026-12-16",
+      "category": "tech",
+      "title": "Matter 1.5 正式发布：摄像头首次纳入标准，智能家居标准版图扩展",
+      "summary": "连接标准联盟（CSA）发布 Matter 1.5，将摄像头等此前缺失的设备类型正式纳入同一套规范，推动智能家居标准从传感器、白电进一步延伸至视频安防设备。该版本被视为智能家居生态走向全屋统一语言的关键一步。",
+      "source": "Matter Alpha",
+      "url": "https://www.matteralpha.com/industry-news/matter-1-5-introduces-camera-support-finally",
+      "keywords": [
+        "Matter 1.5",
+        "CSA联盟",
+        "摄像头",
+        "互联标准",
+        "智能家居"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "技术前沿",
+      "id": 1497
+    },
+    {
+      "date": "2026-12-16",
+      "category": "tech",
+      "title": "Home Assistant 迁移至 Matter.js 设备集成，开源实现有望获得官方认证",
+      "summary": "在 Open Home Foundation 支持下，Home Assistant 将设备集成迁移至 Matter.js，该实现预计可获得官方 Matter 认证。这有助于降低第三方生态的接入门槛，让非商业化的开源方案也能参与统一标准生态。",
+      "source": "Matter Alpha",
+      "url": "https://www.matteralpha.com/industry-news/home-assistant-s-migrating-to-matter-js-for-device-integration",
+      "keywords": [
+        "Home Assistant",
+        "Matter.js",
+        "开源",
+        "认证",
+        "设备集成"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "技术前沿",
+      "id": 1498
+    },
+    {
+      "date": "2026-12-16",
+      "category": "tech",
+      "title": "全屋智能狂卷 2026：无人家务起风，家庭 AI 中枢成竞争焦点",
+      "summary": "行业观察指出，家务机器人赛道正在挤占部分家庭服务场景，家庭 AI 中枢的重要性随之上升。绿联等厂商将 NAS 业务延伸至全屋智能，推出 HomeAgent 系列本地 AI 中枢，兼具 Matter 控制器、家庭安防主机与本地 AI 服务器角色。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4103633895184261",
+      "keywords": [
+        "家庭AI中枢",
+        "全屋智能",
+        "HomeAgent",
+        "Matter",
+        "家务机器人"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "技术前沿",
+      "id": 1499
+    },
+    {
+      "date": "2026-12-16",
+      "category": "tech",
+      "title": "“听懂”正在成为端侧智能的第一瓶颈",
+      "summary": "随着大模型能力向终端延伸，语音识别准确率成为端侧落地的首要瓶颈。FTTR 光猫、机顶盒等家庭终端本身即是家庭网络中枢，天然是边缘算力节点；量化、蒸馏、剪枝工具链趋于通用，部署方法正在标准化。",
+      "source": "AI-Club",
+      "url": "https://www.ai-club.cn/news-article/80516",
+      "keywords": [
+        "端侧智能",
+        "语音识别",
+        "边缘算力",
+        "模型量化",
+        "家庭网关"
+      ],
+      "published": "2026-12-12",
+      "categoryLabel": "技术前沿",
+      "id": 1500
+    },
+    {
+      "date": "2026-12-16",
+      "category": "tech",
+      "title": "智能体 AI 推动家庭计算走向系统级创新，NAS 迈向家庭智能中枢",
+      "summary": "行业报道称智能体 AI 正把家庭计算从数据存储推向主动服务。家庭数据不仅统一存储在本地，本地 AI 还能理解数据、主动识别重要内容并执行任务，Armv9 架构、绿联 HomeAgent HA100 Pro 等本地 AI 与隐私方案落地。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1281/12819031.html",
+      "keywords": [
+        "家庭计算",
+        "智能体AI",
+        "本地AI",
+        "NAS",
+        "隐私"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "技术前沿",
+      "id": 1501
+    },
+    {
+      "date": "2026-12-16",
+      "category": "policy",
+      "title": "5 项《智能家居互联互通》强制性国标同时立项，周期 18 个月",
+      "summary": "工信部公示的强制国标制修订计划中，5 项《智能家居互联互通》系列标准同时立项，涵盖局域网接入要求、测试方法、公共指令集、物模型与安全规范，性质均为强制性。这将直接影响 2028 年前后的国产品牌互联格局。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/avgvgnm9/",
+      "keywords": [
+        "强制性国标",
+        "智能家居互联互通",
+        "公共指令集",
+        "物模型",
+        "工信部"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "政策标准",
+      "id": 1502
+    },
+    {
+      "date": "2026-12-16",
+      "category": "policy",
+      "title": "推荐性国标 GB/T 46456 系列落地，成为国内跨品牌互联核心依据",
+      "summary": "智能家居互联互通推荐性国标 GB/T 46456 系列于去年 10 月发布、今年 2 月 1 日正式实施，被称为国内跨品牌智能家居互联的核心国标，其局域网互联部分已对互联方式作出规范，为强标落地提供过渡期依据。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/az8zz5v5/",
+      "keywords": [
+        "GB/T 46456",
+        "推荐性国标",
+        "跨品牌互联",
+        "局域网",
+        "智能家居"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "政策标准",
+      "id": 1503
+    },
+    {
+      "date": "2026-12-16",
+      "category": "policy",
+      "title": "工信部公告批准 274 项行业标准，含具身智能数据生成等新技术规范",
+      "summary": "工信部发布 2026 年第 30 号公告，集中批准包括《人工智能 关键基础技术 具身智能数据生成系统技术要求》在内的 274 项行业标准，覆盖具身智能数据、大模型与智能家居相关技术方向，为产业研发与测试提供统一依据。",
+      "source": "百度百科",
+      "url": "https://baike.baidu.com/en/item/Announcement%20No.%2030%20of%202026%20of%20the%20Ministry%20of%20Industry%20and%20Information%20Technology%20of%20the%20People%27s%20Republic%20of%20China/7911131",
+      "keywords": [
+        "工信部公告",
+        "行业标准",
+        "具身智能",
+        "274项标准",
+        "人工智能"
+      ],
+      "published": "2026-12-12",
+      "categoryLabel": "政策标准",
+      "id": 1504
+    },
+    {
+      "date": "2026-12-16",
+      "category": "policy",
+      "title": "《智能家用电器的智能化技术要求和评价》2026 年 5 月 1 日实施，设立智能效用子体系",
+      "summary": "该标准对智能家电的互联能力、数据安全等提出要求，并设立智能效用子体系作为评价维度。结合 CES 智能体趋势与家电机器人赛道报告，智能家电的合规门槛与智能化评价体系正同步收紧。",
+      "source": "H33研报",
+      "url": "https://www.h33.top/report/20261213-fec8",
+      "keywords": [
+        "智能家电标准",
+        "智能效用",
+        "数据安全",
+        "评价体系",
+        "家电机器人"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "政策标准",
+      "id": 1505
+    },
+    {
+      "date": "2026-12-16",
+      "category": "policy",
+      "title": "地方住建部门召开智能家居座谈会，强调标准制定权与协议话语权",
+      "summary": "地方住建局在智能家居工作座谈中提出，要引导链主企业牵头组建产业联盟，制定统一技术标准和接口规范，建设核心网关与行业垂类大模型，把标准制定权和协议话语权掌握在本地产业手中。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1113630099_121106832",
+      "keywords": [
+        "智能家居",
+        "产业联盟",
+        "接口规范",
+        "行业大模型",
+        "地方政策"
+      ],
+      "published": "2026-12-12",
+      "categoryLabel": "政策标准",
+      "id": 1506
+    },
+    {
+      "date": "2026-12-16",
+      "category": "policy",
+      "title": "2026 年国补范围调整：大家电保留，智能家居补贴改由地方自定",
+      "summary": "国补新政要求产品须为 1 级能效或水效标准，厨电与小家电退出国家层面统一补贴，智能家居类补贴改由地方自行确定。这将直接影响全屋智能产品的终端价格与渠道推广策略。",
+      "source": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20251231A02TH300",
+      "keywords": [
+        "国补",
+        "智能家居补贴",
+        "能效标准",
+        "以旧换新",
+        "地方自定"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "政策标准",
+      "id": 1507
+    },
+    {
+      "date": "2026-12-16",
+      "category": "product",
+      "title": "绿联 HomeAgent HA100 Pro 落地本地 AI 与隐私体验，Armv9 筑基",
+      "summary": "绿联 HomeAgent HA100 Pro 基于 Armv9 架构构建，主打本地 AI 推理与隐私体验，把 NAS 从存储设备升级为家庭智能中枢，承接本地数据理解与主动服务能力，是家庭侧“AI 本地化”落地的代表机型。",
+      "source": "17173",
+      "url": "https://news.17173.com/content/12092026/140053886.shtml",
+      "keywords": [
+        "HomeAgent",
+        "绿联",
+        "Armv9",
+        "本地AI",
+        "家庭中枢"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "产品方案",
+      "id": 1508
+    },
+    {
+      "date": "2026-12-16",
+      "category": "product",
+      "title": "华为智能门锁 2 Pro 上线 AI 掌静脉识别，解决秋冬与老人指纹失效痛点",
+      "summary": "华为新品门锁主打 AI 掌静脉与 3D 人脸识别双活体方案，识别速度压在 0.5 秒以内，针对手指脱皮、雨天手汗、老人指纹磨损等传统指纹锁识别率下滑场景提供替代路径。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1114733820_122645258",
+      "keywords": [
+        "华为门锁",
+        "掌静脉识别",
+        "3D人脸",
+        "双活体",
+        "全屋智能"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "产品方案",
+      "id": 1509
+    },
+    {
+      "date": "2026-12-16",
+      "category": "product",
+      "title": "鸿蒙智选海雀摄像头：800 万像素全向云台，64G 机身内存免云订阅",
+      "summary": "海雀摄像头采用 64G 机身内存支持本地循环录像，无需绑定云端订阅即可让核心隐私数据掌握在用户手中；800 万像素配合全向云台，面向居家看护场景提供持续覆盖。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1115242297_122645258",
+      "keywords": [
+        "海雀摄像头",
+        "本地存储",
+        "隐私",
+        "全向云台",
+        "居家看护"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "产品方案",
+      "id": 1510
+    },
+    {
+      "date": "2026-12-16",
+      "category": "product",
+      "title": "追觅 X60 Pro Steam 扫地机展示具身智能家庭落地实践",
+      "summary": "以追觅 X60 Pro Steam 扫地机为代表性产品，呈现具身智能技术体系在真实家庭场景的应用，涵盖环境识别、自然语言交互、动态避障、复杂清洁与自主维护等功能，厂商称已进入全球 4200 万户家庭。",
+      "source": "网易",
+      "url": "https://www.163.com/dy/article/LE6UGUV70514R9OJ.html",
+      "keywords": [
+        "具身智能",
+        "扫地机",
+        "环境识别",
+        "自然语言交互",
+        "追觅"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "产品方案",
+      "id": 1511
+    },
+    {
+      "date": "2026-12-16",
+      "category": "scenario",
+      "title": "居家养老痛点散落日常，“管家模式”成为核心解法",
+      "summary": "文章指出居家养老的真实痛点分散在日常生活中，智能守护设备触发紧急拉绳后，生活管家第一时间致电确认平安并联动技术团队排查隐患，形成设备—管家—技术的服务闭环。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkctzrp4969525.shtml",
+      "keywords": [
+        "居家养老",
+        "管家模式",
+        "紧急拉绳",
+        "看护闭环",
+        "智能守护"
+      ],
+      "published": "2026-12-11",
+      "categoryLabel": "场景落地",
+      "id": 1512
+    },
+    {
+      "date": "2026-12-16",
+      "category": "scenario",
+      "title": "广州健康陪伴机器人方案：AI 视觉加语音交互面向独居长辈",
+      "summary": "广州相关方案以移动底盘与 AI 视觉为硬件基础，以语音交互和屏幕触控作为适老化入口，通过健康数据记录与家属端联动形成服务闭环，针对独居长辈居家安全与陪伴难题。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1113123658_123036280",
+      "keywords": [
+        "陪伴机器人",
+        "独居老人",
+        "适老化",
+        "AI视觉",
+        "家属联动"
+      ],
+      "published": "2026-12-11",
+      "categoryLabel": "场景落地",
+      "id": 1513
+    },
+    {
+      "date": "2026-12-16",
+      "category": "scenario",
+      "title": "智能居家设备为老人加装安全防线：智能呼叫器与红外跌倒监测雷达",
+      "summary": "适老化改造方案中，卫生间安装智能呼叫器分机，老人按键或拉绳即可直接呼叫子女报警；红外跌倒监测雷达在发现老人长时间无活动时自动报警并同步上传后台，形成本地+云端双层看护。",
+      "source": "新浪新闻",
+      "url": "https://k.sina.cn/article_6250824982_m17494051603301cft9.html",
+      "keywords": [
+        "智能呼叫器",
+        "跌倒监测",
+        "适老化改造",
+        "报警",
+        "居家安全"
+      ],
+      "published": "2026-12-11",
+      "categoryLabel": "场景落地",
+      "id": 1514
+    },
+    {
+      "date": "2026-12-16",
+      "category": "scenario",
+      "title": "Yeelight 易来携手中国移动，共建 AI 智能家庭新生态",
+      "summary": "易来与中国移动达成合作，将通信能力、AI 技术与全屋智能产品体系优势互补，推动 AI 家庭应用在运营商渠道的落地，为智能家居提供网络侧与算力侧协同的新路径。",
+      "source": "新浪家居",
+      "url": "https://jiaju.sina.com.cn/news-ZG202612101656560001.html",
+      "keywords": [
+        "易来",
+        "中国移动",
+        "AI智能家庭",
+        "全屋智能",
+        "生态合作"
+      ],
+      "published": "2026-12-10",
+      "categoryLabel": "场景落地",
+      "id": 1515
+    },
+    {
+      "date": "2026-12-16",
+      "category": "scenario",
+      "title": "智能控制系统重塑全屋智能与智慧卖场应用格局",
+      "summary": "文章认为智能家居行业下半场比拼的是场景落地能力，技术须服务于真实需求而非制造伪痛点，企业研发投入最终要经受复杂应用场景检验，智慧卖场的选型与体验设计随之重构。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1112901980_120464292",
+      "keywords": [
+        "场景落地",
+        "智慧卖场",
+        "智能控制系统",
+        "全屋智能",
+        "选型"
+      ],
+      "published": "2026-12-10",
+      "categoryLabel": "场景落地",
+      "id": 1516
+    },
+    {
+      "date": "2026-12-16",
+      "category": "scenario",
+      "title": "《文化享老·广州共识》发布，从硬件适老与产业协同四方面提出倡议",
+      "summary": "梨花文化品牌升级暨 AI 生态新品发布会上发布《文化享老·广州共识》，从硬件适老、软件陪伴、文化素养适老与产业协同四个方面提出倡议，推动 AI 生态产品在适老场景的可用性。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1115293596_122979637",
+      "keywords": [
+        "文化享老",
+        "广州共识",
+        "适老化",
+        "AI生态",
+        "产业协同"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "场景落地",
+      "id": 1517
+    },
+    {
+      "date": "2026-12-16",
+      "category": "security",
+      "title": "智能体与具身智能治理提速：工信部通报第 8 批侵害用户权益 APP 及 SDK",
+      "summary": "文章梳理国内外 AI 法治新规与判例，聚焦智能体与具身智能治理提速；同时工信部发布 2026 年第 8 批侵害用户权益 APP 及 SDK 通报，抽查个人信息收集合规性，要求限期整改，拒不整改依法处置。",
+      "source": "AIBase",
+      "url": "https://news.aibase.com/zh/flash/72448435271764357",
+      "keywords": [
+        "工信部",
+        "APP通报",
+        "SDK",
+        "个人信息",
+        "合规整改"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "数据安全",
+      "id": 1518
+    },
+    {
+      "date": "2026-12-16",
+      "category": "security",
+      "title": "数据合规与 AI 治理动态：山东网信执法与多地监管进展",
+      "summary": "依据个人信息保护相关法律及专项行动公告，第三方检测抽查发现 34 款 APP 及 SDK 违法违规收集使用个人信息，被通报者须限期整改，整改不到位将依法处置，监管执法持续常态化。",
+      "source": "AIBase",
+      "url": "https://news.aibase.com/zh/flash/697063733682791619",
+      "keywords": [
+        "数据合规",
+        "网信执法",
+        "个人信息保护",
+        "APP整改",
+        "监管"
+      ],
+      "published": "2026-12-09",
+      "categoryLabel": "数据安全",
+      "id": 1519
+    },
+    {
+      "date": "2026-12-16",
+      "category": "security",
+      "title": "智能家居数据防护五要点：连网设备与家庭数据的隐私盲区",
+      "summary": "文章给出保护连网家居与家庭数据的五项关键措施，指出常见风险来自设备默认口令、未加密的本地存储与第三方云服务绑定。建议在家庭网络侧做设备隔离、启用多因素认证并定期审计授权应用。",
+      "source": "The Market Think",
+      "url": "https://www.themarkethink.com/tecnologia/claves-seguridad-inteligente-hogar/",
+      "keywords": [
+        "家居数据安全",
+        "设备隔离",
+        "多因素认证",
+        "隐私盲区",
+        "云服务绑定"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "数据安全",
+      "id": 1520
+    },
+    {
+      "date": "2026-12-16",
+      "category": "security",
+      "title": "别把家交给云端：智能家居“AI 本地化”先算清三笔账",
+      "summary": "从业者实测指出，让数据不出家门目前只有本地化一条路，离线语音在可靠性、延迟与隐私上对开关灯类命令词控制全面胜出。但本地跑大模型按 75W-150W 功率计算，一年电费与硬件折旧合计约千元，端侧算力成本需理性评估。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/a4q6qre7/",
+      "keywords": [
+        "本地化",
+        "端侧算力成本",
+        "离线语音",
+        "隐私",
+        "数据不出家门"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "数据安全",
+      "id": 1521
+    },
+    {
+      "date": "2026-12-16",
+      "category": "security",
+      "title": "Local Smart Home：2026 年完全本地化智能家居指南",
+      "summary": "该指南系统梳理本地数据处理在智能家居中的价值，设备、语音与摄像头数据保留在自有硬件上，无需云端即可离线工作，代表家庭隐私保护从云端合规转向本地化部署的技术路径。",
+      "source": "PromptQuorum",
+      "url": "https://www.promptquorum.com/smart-home/local-smart-home-complete-guide",
+      "keywords": [
+        "本地智能家居",
+        "无云",
+        "离线工作",
+        "隐私保护",
+        "本地数据处理"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "数据安全",
+      "id": 1522
+    },
+    {
+      "date": "2026-12-16",
+      "category": "security",
+      "title": "家用摄像头隐私选购：认准带本地安全芯片、传输层加密的型号",
+      "summary": "多款家用摄像头实测显示，具备本地安全芯片、传输层加密与端到端加密协议的机型可有效防止云端泄露风险；婴儿房场景中内置算力芯片让 AI 算法跑在本地端，隐私数据不出家门。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1115230230_122645258",
+      "keywords": [
+        "家用摄像头",
+        "安全芯片",
+        "端到端加密",
+        "本地算力",
+        "隐私"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "数据安全",
+      "id": 1523
     }
   ]
 }
