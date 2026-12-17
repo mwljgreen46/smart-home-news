@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "news": [
     {
       "id": 1,
@@ -27252,6 +27252,474 @@
       "published": "2026-12-15",
       "categoryLabel": "数据安全",
       "id": 1523
+    },
+    {
+      "date": "2026-12-17",
+      "category": "tech",
+      "title": "Matter 1.5正式发布：摄像头支持成为标准扩展核心",
+      "summary": "连接标准联盟（CSA）发布 Matter 1.5，将摄像头类设备正式纳入标准体系，是 Matter 规范向家居全域覆盖的关键一步。新版本还改进桥接设备与 Hub 的配合方式并解决设备锁定问题，为消费者提供更多跨品牌选择自由度。",
+      "source": "Matter Alpha",
+      "url": "https://www.matteralpha.com/industry-news/matter-1-5-introduces-camera-support-finally",
+      "keywords": [
+        "Matter 1.5",
+        "摄像头支持",
+        "CSA",
+        "跨品牌互联",
+        "智能家居标准"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "技术前沿",
+      "id": 1524
+    },
+    {
+      "date": "2026-12-17",
+      "category": "tech",
+      "title": "Home Assistant 迁移至 Matter.js 实现设备集成",
+      "summary": "Home Assistant 正将设备集成能力迁移至 Matter.js，在 Open Home Foundation 背书下，Matter.js 有望取得官方 Matter 认证。这一举措意味着本地优先的开源智能家居平台在标准合规性上进一步补齐，降低生态碎片化带来的接入成本。",
+      "source": "Matter Alpha",
+      "url": "https://www.matteralpha.com/industry-news/home-assistant-s-migrating-to-matter-js-for-device-integration",
+      "keywords": [
+        "Home Assistant",
+        "Matter.js",
+        "本地化控制",
+        "Matter 认证",
+        "开源生态"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "技术前沿",
+      "id": 1525
+    },
+    {
+      "date": "2026-12-17",
+      "category": "tech",
+      "title": "Home Assistant 2026.12 版本发布：Cover Dialog、按钮触发与能源管理增强",
+      "summary": "Home Assistant 2026.12 于 2026 年 12 月 2 日正式发布，带来封面对话框、按钮触发器等新交互能力，并强化能源管理模块。其持续坚持本地控制与隐私优先的路线，代表家庭边缘侧控制中枢的开源演进方向。",
+      "source": "Smart Home Assistant",
+      "url": "https://smarthomeassistant.co.uk/articles/home-automation/home-assistant-2026-12-update",
+      "keywords": [
+        "Home Assistant 2026.12",
+        "本地控制",
+        "隐私优先",
+        "能源管理",
+        "家庭中枢"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "技术前沿",
+      "id": 1526
+    },
+    {
+      "date": "2026-12-17",
+      "category": "tech",
+      "title": "端侧AI浪潮渐起：中信建投看好SoC、传感器及声学等硬件增量机会",
+      "summary": "中信建投证券研报指出，端侧 AI 正从概念走向规模化，SoC、传感器、声学等硬件环节迎来增量机会。技术路线上呈现端云混合形态，由端侧处理与云端推理协同，兼顾响应效率与模型能力。端侧算力是家庭智能中枢落地的关键前提。",
+      "source": "网易（智通财经/中信建投研报）",
+      "url": "https://www.163.com/dy/article/LE11L57K05198UNI.html",
+      "keywords": [
+        "端侧AI",
+        "SoC",
+        "端云混合",
+        "智能家居硬件",
+        "增量空间"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "技术前沿",
+      "id": 1527
+    },
+    {
+      "date": "2026-12-17",
+      "category": "tech",
+      "title": "“听懂”成为端侧智能第一瓶颈：语音交互与家庭网关算力分析",
+      "summary": "文章指出语音交互的准确率与抗噪能力已成为端侧智能落地家庭场景的首要瓶颈，涉及算法、时延、模态、语料与算子等环节。FTTR 光猫、机顶盒等家庭终端因常供电、有稳定回传，成为天然的边缘算力节点。部署侧需适配 RK3576、昇腾310B 等国产低功耗平台。",
+      "source": "AI-Club（转载网易科技）",
+      "url": "https://www.ai-club.cn/news-article/80516",
+      "keywords": [
+        "端侧语音",
+        "家庭网关",
+        "边缘算力",
+        "低功耗平台",
+        "时延优化"
+      ],
+      "published": "2026-12-12",
+      "categoryLabel": "技术前沿",
+      "id": 1528
+    },
+    {
+      "date": "2026-12-17",
+      "category": "tech",
+      "title": "影微创新以千万级出货筑牢端侧AI芯片底座：算法与芯片一体化协同",
+      "summary": "影微创新坚持算法与芯片一体化自研路线，自研高性能低功耗 NPU 计算架构，围绕端侧大模型本地化运行需求，前瞻布局视频大模型、多模态大模型与世界模型方向。千万级出货量说明端侧 AI 芯片已从验证走向规模化商用。",
+      "source": "搜狐（影微创新）",
+      "url": "https://www.sohu.com/a/1115723471_166680",
+      "keywords": [
+        "端侧AI芯片",
+        "NPU架构",
+        "多模态大模型",
+        "一体化自研",
+        "规模出货"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "技术前沿",
+      "id": 1529
+    },
+    {
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "独家对话美的尚喆：强制国标重构智能家电竞争逻辑，不互联互通AI就是“瞎子聋子”",
+      "summary": "美的全屋智能总经理尚喆表示，《智能家居互联互通》强制性国家标准已正式进入产业化落地阶段，11 月全国首次联调联试落地美的，17 家企业携产品原型参与。美的称国标与 Matter 互补而非对立，Matter 管海外通用接入，国标从中国家庭场景出发做顶层设计。",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/roll/2026-12-16/doc-inkehysr1808370.shtml",
+      "keywords": [
+        "强制国标",
+        "智能家居互联互通",
+        "联调联试",
+        "Matter",
+        "产业落地"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "政策标准",
+      "id": 1530
+    },
+    {
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "TCL实业深度参与首批智能家居互联互通验证，推动国家标准产业化落地",
+      "summary": "TCL 实业表示已深度参与首批智能家居互联互通验证。工信部消费品工业司组织制定的《智能家居互联互通》国家标准已开展预研并初步完成草案编制，验证工作正与国标制定同步推进。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-15/doc-inkefnrk7378389.shtml",
+      "keywords": [
+        "智能家居互联互通",
+        "工信部",
+        "标准预研",
+        "TCL",
+        "互操作验证"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "政策标准",
+      "id": 1531
+    },
+    {
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "5项《智能家居互联互通》强制国标在路上：现在买还是等2028",
+      "summary": "2026 年 3 月同时立项的 5 项《智能家居互联互通》系列强制国标覆盖局域网接入要求、测试方法、公共指令集、物模型与安全规范，制修订周期 18 个月。起草组计划 2027 年 1 月开第五次全会、4—5 月技术审查，有望 2027 年 9 月完成标准文本并报批。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/avgvgnm9/",
+      "keywords": [
+        "强制国标",
+        "物模型",
+        "公共指令集",
+        "安全规范",
+        "制定时间表"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "政策标准",
+      "id": 1532
+    },
+    {
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "不用再站队了？全屋智能跨品牌时代来了？公平说：还差一步",
+      "summary": "2026 年 9 月商务部等八部门印发《促进智能家居消费行动方案》，明确提出加快制定智能家居互联互通强制性国家标准；3 月工信部公示的强制国标制修订计划中 5 项系列标准同时立项。政策端推动跨品牌互联，但落地仍需时间。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/a70gg8mg/",
+      "keywords": [
+        "促进智能家居消费行动方案",
+        "商务部",
+        "跨品牌互联",
+        "工信部",
+        "政策推进"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "政策标准",
+      "id": 1533
+    },
+    {
+      "date": "2026-12-17",
+      "category": "policy",
+      "title": "美的等17家完成跨品牌联调，智能家居互联互通进入标准落地阶段",
+      "summary": "联调联试是国标落地前产品上市必须经过的关键技术环节，走完国标认证后相关产品即可上市。美的表示最快明年首批符合国标的互通产品将面向消费者，同时旧家电不在强制改造追溯范围内并设有落地过渡期。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/az8zr3r5/",
+      "keywords": [
+        "跨品牌联调",
+        "国标认证",
+        "首批产品",
+        "存量家电",
+        "过渡期"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "政策标准",
+      "id": 1534
+    },
+    {
+      "date": "2026-12-17",
+      "category": "product",
+      "title": "WAGO携六款Matter认证设备加入 Works with Home Assistant 计划",
+      "summary": "德国电气设备厂商 WAGO 加入 Works with Home Assistant 计划，推出六款经 Matter 认证的继电器与窗帘控制器，提供 Thread 与 Wi-Fi 两种版本。设备通过本地 Matter 运行、无需云端接入，体现家庭控制本地化的产品方向。",
+      "source": "Matter Alpha",
+      "url": "https://www.matteralpha.com/news/wago-matter-relays-blind-controllers-works-with-home-assistant",
+      "keywords": [
+        "WAGO",
+        "Works with Home Assistant",
+        "Matter认证",
+        "窗帘控制",
+        "本地运行"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "产品方案",
+      "id": 1535
+    },
+    {
+      "date": "2026-12-17",
+      "category": "product",
+      "title": "小米智能屏显开关2（双开四键）开售，售价179元",
+      "summary": "小米智能屏显开关 2 采用四键双开设计，左下、右下键默认控制两路灯光负载，左上、右上键默认为无线开关用于触发自动化场景。所有按键均可在米家 App 中自定义名称与功能，单火、零火线路均适用。",
+      "source": "17173",
+      "url": "https://news.17173.com/content/12152026/113232394.shtml",
+      "keywords": [
+        "小米",
+        "智能屏显开关",
+        "场景触发",
+        "米家生态",
+        "入门级产品"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "产品方案",
+      "id": 1536
+    },
+    {
+      "date": "2026-12-17",
+      "category": "product",
+      "title": "萤石Y5000FVX入户安防：3D人脸与掌静脉双摄方案",
+      "summary": "萤石 Y5000FVX 未堆砌参数，主打 3D 人脸识别、掌静脉识别与双摄组合的入户安防能力。掌静脉皮下血管成像不受手指脱皮或湿滑影响，配合 AI 动态学习算法，老人小孩均可快速解锁。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1114265332_122645258",
+      "keywords": [
+        "萤石",
+        "掌静脉识别",
+        "3D人脸",
+        "入户安防",
+        "智能门锁"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "产品方案",
+      "id": 1537
+    },
+    {
+      "date": "2026-12-17",
+      "category": "product",
+      "title": "苹果室内摄像头上手：NFC配对简化智能家居安装流程",
+      "summary": "苹果室内摄像头支持 NFC 配对，简化了智能家居设备安装与家庭中枢的绑定流程。延续此前为智能摄像头提供的隐私框架：视频流在 Apple TV、HomePod 等家庭中枢本地分析，仅在检测到特定事件时上传加密片段。",
+      "source": "控场AI",
+      "url": "https://kongchang.com/articles/ping-guo-shi-nei-she-xiang-tou-shang-shou-nfcpei-dui-jian-hua-zhi-neng-jia-ju",
+      "keywords": [
+        "苹果",
+        "室内摄像头",
+        "NFC配对",
+        "本地分析",
+        "隐私框架"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "产品方案",
+      "id": 1538
+    },
+    {
+      "date": "2026-12-17",
+      "category": "product",
+      "title": "海雀与神眸智能监控实测：2026年家庭AI看护的产品分化",
+      "summary": "海雀 5i 与室外版面向有婴幼儿、宠物需求的年轻家庭及改善型住房用户，鸿蒙智选海雀双雀Pro以 360 度无死角双摄覆盖客厅、婴儿房等看护空间。神眸 BC4ProMax 则侧重去网化与长续航，AI-ISP 优化动态范围，4G 模组加大容量电池覆盖无网无电场景。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1115252055_122645258",
+      "keywords": [
+        "海雀",
+        "神眸",
+        "家庭AI看护",
+        "4G模组",
+        "长续航"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "产品方案",
+      "id": 1539
+    },
+    {
+      "date": "2026-12-17",
+      "category": "product",
+      "title": "智能家居十大品牌生态盘点：从华为、追觅到主流方案的选型逻辑",
+      "summary": "文章盘点华为、追觅等主流品牌的全屋智能生态，指出 2026 年家居智能化已从尝鲜期进入深水区，选品牌本质是选底层协议、系统稳定性与售后服务的综合体验。追觅中控面板采用 Zigbee3.0、Wi-Fi 与蓝牙多模融合架构，外网波动下仍可保障指令毫秒级下发。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1115741327_122645258",
+      "keywords": [
+        "全屋智能",
+        "品牌生态",
+        "多模融合",
+        "本地执行",
+        "选型逻辑"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "产品方案",
+      "id": 1540
+    },
+    {
+      "date": "2026-12-17",
+      "category": "scenario",
+      "title": "智能居家设备给老人加一道安全防线：跌倒监测雷达与远程呼叫",
+      "summary": "适老化方案通过红外跌倒监测雷达等设备，在老人长时间无活动时自动报警并同步上传后台，子女端可查看老人年龄、地址等基本情况。设备支持一键呼叫子女报警，形成“感知—告警—响应”的居家看护闭环。",
+      "source": "新浪新闻",
+      "url": "https://k.sina.cn/article_6250824982_m17494051603301cft9.html",
+      "keywords": [
+        "适老化",
+        "跌倒监测",
+        "居家看护",
+        "远程呼叫",
+        "子女端联动"
+      ],
+      "published": "2026-12-11",
+      "categoryLabel": "场景落地",
+      "id": 1541
+    },
+    {
+      "date": "2026-12-17",
+      "category": "scenario",
+      "title": "广州老人健康陪伴机器人：应对独居长辈居家难题",
+      "summary": "相关方案以移动底盘和 AI 视觉为硬件基础，以语音交互和屏幕触控作为适老化入口，以健康数据记录与家属端联动形成服务闭环。坚持 AI、机器人与健康管理融合路径，面向独居老人群体。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1113123658_123036280",
+      "keywords": [
+        "陪伴机器人",
+        "独居老人",
+        "AI视觉",
+        "健康数据",
+        "适老化交互"
+      ],
+      "published": "2026-12-10",
+      "categoryLabel": "场景落地",
+      "id": 1542
+    },
+    {
+      "date": "2026-12-17",
+      "category": "scenario",
+      "title": "海尔智家亮相中国房地产科学发展论坛，作答“AI好房子”标准",
+      "summary": "在存量时代，家庭场景成为 AI 规模化落地的重要支点。海尔智家分享智慧家庭二十年探索实践，智慧家庭全球累计注册用户已超 1.3 亿，并获欧睿国际全球智慧家庭销售额第一企业认证，地产与家装渠道成为智慧家庭落地的新入口。",
+      "source": "网易（海尔智家）",
+      "url": "https://www.163.com/dy/article/LE9G7PN40530UO89.html",
+      "keywords": [
+        "AI好房子",
+        "海尔智家",
+        "存量市场",
+        "家庭场景落地",
+        "地产渠道"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "场景落地",
+      "id": 1543
+    },
+    {
+      "date": "2026-12-17",
+      "category": "scenario",
+      "title": "2026老房改造不砸墙：全屋智能家电套系推荐与主流方案横评",
+      "summary": "老房改造选型建议按高频场景倒推，优先配齐归家、安防、环境调节与交互控制四类骨干设备，预算不要花在凿墙补漆等改造上。即使断网，基于蓝牙 Mesh 组网的智能开关、传感器与照明仍可实现本地场景联动。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1284/12847030.html",
+      "keywords": [
+        "老房改造",
+        "全屋智能方案",
+        "场景倒推",
+        "本地联动",
+        "成本控制"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "场景落地",
+      "id": 1544
+    },
+    {
+      "date": "2026-12-17",
+      "category": "security",
+      "title": "2026全屋智能隐私安全怎么选：从本地处理到端到端加密的深度拆解",
+      "summary": "文章给出全屋智能隐私选型的多维判断标准：本地处理与端到端加密、上云强制性与加密方式、权限管理、生物特征数据是否存储在本地模组而非上传。同时提示查看生态认证与接入规范，华为鸿蒙智家有统一安全框架与白皮书。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1284/12849022.html",
+      "keywords": [
+        "端到端加密",
+        "本地处理",
+        "生物特征",
+        "鸿蒙智家白皮书",
+        "权限管理"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "数据安全",
+      "id": 1545
+    },
+    {
+      "date": "2026-12-17",
+      "category": "security",
+      "title": "智能摄像头的安全“黑洞”：你在看家，别人在看你",
+      "summary": "报道聚焦家用智能摄像头在数据安全上的隐患，包括云端存储周期、账号权限与厂商数据处理机制等争议点。业内数据称录像数据每 72 小时自动覆盖一次，但用户对数据流向与删除机制的知情权仍需加强。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/1721920585729",
+      "keywords": [
+        "家用摄像头",
+        "数据安全",
+        "云端存储",
+        "隐私泄露",
+        "72小时覆盖"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "数据安全",
+      "id": 1546
+    },
+    {
+      "date": "2026-12-17",
+      "category": "security",
+      "title": "智能门锁感应卡安全吗：63%可被复制，CPU卡才是稳妥选择",
+      "summary": "测评指出市面感应卡中约 63% 存在被复制风险，IC 卡在门锁生态中被视为需警惕的类型，建议认准 CPU 卡方案，德施曼、凯迪仕、绿米、华为均有适配产品；普通家庭也可在 App 中关闭 IC 卡功能过渡，老人小孩家庭优先选 CPU 卡。",
+      "source": "新浪微博",
+      "url": "https://weibo.com/2/detail/comos:nkcvtyq5500348",
+      "keywords": [
+        "智能门锁",
+        "感应卡复制",
+        "CPU卡",
+        "生物识别",
+        "门锁安全"
+      ],
+      "published": "2026-12-12",
+      "categoryLabel": "数据安全",
+      "id": 1547
+    },
+    {
+      "date": "2026-12-17",
+      "category": "security",
+      "title": "鸿蒙NEXT搭载星盾安全架构：面向AIoT全场景的分层安全体系",
+      "summary": "鸿蒙NEXT 面向 AIoT 全场景时代构建星盾安全架构，从内核到框架、系统再到应用实现原生 OS 级安全。智能汽车、智能家居等全场景设备需要统一的安全体系支撑，这为家庭终端与车机设备的安全基线提供了参考。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/2829500749715846",
+      "keywords": [
+        "鸿蒙NEXT",
+        "星盾安全架构",
+        "原生OS安全",
+        "AIoT",
+        "分层防护"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "数据安全",
+      "id": 1548
+    },
+    {
+      "date": "2026-12-17",
+      "category": "security",
+      "title": "2026家用监控摄像头选购指南：本地MicroSD与云端加密的取舍",
+      "summary": "选购分析指出家用摄像头的本地 MicroSD 卡循环录制适合短期回溯，支持 NAS 或云存储的用户更看重数据加密等级。智能门锁等涉及生物特征的设备，建议确认特征数据存储在本地模组而非上传云端。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1113951870_122645258",
+      "keywords": [
+        "监控摄像头",
+        "本地存储",
+        "云端加密",
+        "NAS",
+        "生物特征数据"
+      ],
+      "published": "2026-12-12",
+      "categoryLabel": "数据安全",
+      "id": 1549
     }
   ]
 }
