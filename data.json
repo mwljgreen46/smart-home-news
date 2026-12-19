@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-19",
   "news": [
     {
       "id": 1,
@@ -27720,6 +27720,330 @@
       "published": "2026-12-12",
       "categoryLabel": "数据安全",
       "id": 1549
+    },
+    {
+      "date": "2026-12-19",
+      "category": "tech",
+      "title": "大模型战火烧到端侧：一场重构产业格局的算力革命",
+      "summary": "端侧大模型正在从概念走向规模量产，业界普遍采用“CPU+GPU+NPU+ISP”混合集成架构，适配1-10亿参数的端侧小模型。国产芯片中瑞芯微RK182X作为独立NPU算力达20TOPS，后摩智能M50算力可达160TOPS，主要落地在智能音箱、智能门锁等家庭端侧场景。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/3582031645866882",
+      "keywords": [
+        "端侧大模型",
+        "NPU",
+        "混合架构",
+        "瑞芯微",
+        "后摩智能"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "技术前沿",
+      "id": 1550
+    },
+    {
+      "date": "2026-12-19",
+      "category": "tech",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "summary": "文章指出，语音“听懂”能力已成为端侧智能落地的首要瓶颈，主流国产家庭终端SoC的NPU算力普遍低于6TOPS，内存容量与带宽受成本约束。FTTR光猫、机顶盒等常供电、有稳定回传的终端成为天然边缘算力节点；同时国产SoC推理工具链（RKNN、CANN等）算子覆盖与量化支持逐步完善，模型跨芯片迁移成本下降。",
+      "source": "AI-Club",
+      "url": "https://www.ai-club.cn/news-article/80516",
+      "keywords": [
+        "端侧智能",
+        "语音交互",
+        "NPU算力",
+        "FTTR",
+        "推理工具链"
+      ],
+      "published": "2026-12-12",
+      "categoryLabel": "技术前沿",
+      "id": 1551
+    },
+    {
+      "date": "2026-12-19",
+      "category": "tech",
+      "title": "86亿美元七年长协落地，CPU推理算力开始兑现",
+      "summary": "大规模推理长协落地显示CPU推理算力需求进入兑现期，高并发、碎片化的请求分发与数据处理高度依赖CPU。行业普遍判断2024至2025年以云端训练为主，2026至2028年将转为云端训练与边缘推理并重，边缘推理的算力底座由通用CPU与加速卡共同支撑。",
+      "source": "网易订阅",
+      "url": "https://www.163.com/dy/article/LEBKP7I00519DDQ2.html",
+      "keywords": [
+        "CPU推理",
+        "边缘推理",
+        "算力长协",
+        "云边协同",
+        "推理算力"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "技术前沿",
+      "id": 1552
+    },
+    {
+      "date": "2026-12-19",
+      "category": "tech",
+      "title": "机构：端侧AI加速渗透，智能终端开启新篇章",
+      "summary": "端侧AI加速渗透带动智能终端硬件规格快速升级，芯片侧NPU与CPU、GPU异构协同持续演进。长上下文、多模态及Agent任务对内存容量、带宽与能效提出更高要求，模型部署与芯片架构的协同适配成为竞争关键，SoC、传感器与声学等硬件环节迎来增量机会。",
+      "source": "网易订阅",
+      "url": "https://www.163.com/dy/article/LEBSM3F90550WHYR.html",
+      "keywords": [
+        "端侧AI",
+        "异构协同",
+        "智能终端",
+        "NPU",
+        "能效比"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "技术前沿",
+      "id": 1553
+    },
+    {
+      "date": "2026-12-19",
+      "category": "policy",
+      "title": "5项强制国标在路上：智能家居现在买，还是等2028",
+      "summary": "工信部公示的强制国标制修订计划中，5项《智能家居互联互通》系列标准于2026年3月同时立项，性质均为强制性、周期18个月，覆盖局域网接入要求、测试方法、公共指令集、物模型与安全规范。业内普遍预期2028年前后完整落地，影响购买决策与厂商产品规划节奏。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/avgvgnm9/",
+      "keywords": [
+        "强制国标",
+        "物模型",
+        "公共指令集",
+        "局域网接入",
+        "落地时间表"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "政策标准",
+      "id": 1554
+    },
+    {
+      "date": "2026-12-19",
+      "category": "policy",
+      "title": "美的尚喆：与华为、小米、TCL、海信等已打通智能家居互联互通链路",
+      "summary": "美的集团全屋智能总经理尚喆表示，《智能家居互联互通》强制性国家标准已正式进入产业化落地阶段，与华为、小米、TCL、海信等已打通互联互通链路。首批17家企业为期两天的互联互通联合调试，标志着标准正式从文本协议走向产品落地。",
+      "source": "AI-Club",
+      "url": "https://www.ai-club.cn/news-article/83326",
+      "keywords": [
+        "国强标",
+        "互联互通",
+        "跨品牌联调",
+        "美的",
+        "首批产品"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "政策标准",
+      "id": 1555
+    },
+    {
+      "date": "2026-12-19",
+      "category": "product",
+      "title": "IKEA三款Matter智能灯外泄：管状灯、灯带、蘑菇天花灯传2027年初CES亮相",
+      "summary": "IKEA传出三款全新Matter智能灯，包括工业风管状灯、灯带与蘑菇形天花灯，均支持Matter over Thread，可接入不同品牌的智能家居平台。新品预计2027年初在CES亮相，标志着国际家居巨头正在补齐Matter生态拼图。",
+      "source": "ezone",
+      "url": "https://ezone.hk/article/20123931/ikea-%E4%B8%89%E6%AC%BE-matter-%E6%99%BA%E8%83%BD%E7%87%88%E5%A4%96%E6%B4%A9-%E7%AE%A1%E7%8B%80%E7%87%88-%E7%87%88%E5%B8%B6-%E8%98%91%E8%8F%87%E5%A4%A9%E8%8A%B1%E7%87%88%E5%82%B3-%E5%B9%B4%E5%88%9D-ces-%E4%BA%AE%E7%9B%B8",
+      "keywords": [
+        "IKEA",
+        "Matter协议",
+        "Matter over Thread",
+        "智能灯",
+        "CES 2027"
+      ],
+      "published": "2026-12-13",
+      "categoryLabel": "产品方案",
+      "id": 1556
+    },
+    {
+      "date": "2026-12-19",
+      "category": "product",
+      "title": "AI智能体杀入家庭，全屋智能牌局怎么变？对话萤石团队",
+      "summary": "以萤石为例，其依托自研蓝海大模型，可识别门前人形、包裹、儿童和宠物等目标，并提供AI语音助手等服务。AI智能体正从单品功能升级为全屋智能的统一交互层，重塑家庭场景下的产品形态与入口竞争。",
+      "source": "凤凰网科技",
+      "url": "https://tech.ifeng.com/c/8yxK3j1pSLB",
+      "keywords": [
+        "AI智能体",
+        "萤石",
+        "蓝海大模型",
+        "全屋智能",
+        "语音助手"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "产品方案",
+      "id": 1557
+    },
+    {
+      "date": "2026-12-19",
+      "category": "product",
+      "title": "华为、追觅、萤石智能硬件实测：2026年智能家居有哪些功能",
+      "summary": "实测显示头部厂商正把AI智能体架构引入家庭硬件，不再是机械播报，而是基于行为数据做预测。例如检测到老人独自出门或快递包裹长时间滞留，系统会主动推送提醒甚至播放自定义语音，主动式服务成为产品差异化主线。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1116259731_122645258",
+      "keywords": [
+        "华为",
+        "追觅",
+        "萤石",
+        "AI智能体",
+        "主动式服务"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "产品方案",
+      "id": 1558
+    },
+    {
+      "date": "2026-12-19",
+      "category": "product",
+      "title": "炬芯科技发布第二代基于模数混合SRAM的存内计算NPU",
+      "summary": "炬芯科技在第一代产品规模化成果基础上，发布第二代基于模数混合SRAM的存内计算NPU，聚焦下一代低功耗端侧AI。存内计算路线通过减少数据搬运降低功耗，正对准智能家居长待机、常供电设备对能耗与成本的高度敏感需求。",
+      "source": "moomoo",
+      "url": "https://www.moomoo.com/hans/news/post/1007605777",
+      "keywords": [
+        "炬芯科技",
+        "存内计算",
+        "NPU",
+        "低功耗",
+        "端侧AI"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "产品方案",
+      "id": 1559
+    },
+    {
+      "date": "2026-12-19",
+      "category": "scenario",
+      "title": "《社情》特辑｜乐龄无忧：AI与无感测技术编织社区安全网",
+      "summary": "社区计划透过AI与无感测技术编织无形的社区安全网，精准化解独居长者因突发状况而失救的危机。该模式以无摄像头感知降低隐私风险，以算法识别异常行为触发预警，契合居家适老场景对“无形守护”的需求。",
+      "source": "am730",
+      "url": "https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1068688/-%E7%A4%BE%E6%83%85-%E7%89%B9%E8%BC%AF-%E6%A8%82%E9%BD%A1%E7%84%A1%E6%86%82",
+      "keywords": [
+        "乐龄无忧",
+        "独居长者",
+        "无感测",
+        "社区安全网",
+        "适老照护"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "场景落地",
+      "id": 1560
+    },
+    {
+      "date": "2026-12-19",
+      "category": "scenario",
+      "title": "平均年龄80多岁的敬老院里，有一位24小时“隐形护工”",
+      "summary": "在平均年龄80多岁的艾为康敬老院，护理人员和入住老人穿戴了智慧养老设备，实现24小时“隐形护工”式看护。企业围绕健康监测、安全预警、定位看护等养老刚需，持续研发适配不同养老场景的技术与产品。",
+      "source": "新浪新闻（上观新闻）",
+      "url": "https://k.sina.cn/article_5953740931_162dee083067047vsk.html",
+      "keywords": [
+        "智慧养老",
+        "敬老院",
+        "健康监测",
+        "安全预警",
+        "定位看护"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "场景落地",
+      "id": 1561
+    },
+    {
+      "date": "2026-12-19",
+      "category": "scenario",
+      "title": "釜山AI智能养老院开放：从纸尿裤更换到跌倒感知全覆盖",
+      "summary": "釜山市推动AI智能照护服务在区域5家养老院落地，由人工智能实时看护长者健康状态，感知跌倒风险与紧急状况。模式从单一设备告警升级为全流程照护管理，标志AI在机构养老场景的规模化部署提速。",
+      "source": "NOCUTNEWS",
+      "url": "https://ja.nocutnews.co.kr/news/6623105",
+      "keywords": [
+        "智能养老院",
+        "跌倒感知",
+        "釜山市",
+        "AI照护",
+        "规模化落地"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "场景落地",
+      "id": 1562
+    },
+    {
+      "date": "2026-12-19",
+      "category": "scenario",
+      "title": "1个月上线、研发成本降50%：视洞科技如何用AgentCore重塑500万用户的智能安防体验",
+      "summary": "视洞科技依托亚马逊云科技AgentCore构建的AI智能助手，1个月即上线、研发成本下降50%，并已在智能安防产品的“主动服务”场景中落地。智能助手正成为连接用户与增值服务的重要入口，后续将引入更多AgentCore模块。",
+      "source": "AWS 客户案例",
+      "url": "https://aws.amazon.com/cn/solutions/case-studies/visioninsight/",
+      "keywords": [
+        "AgentCore",
+        "智能安防",
+        "主动服务",
+        "视洞科技",
+        "智能助手"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "场景落地",
+      "id": 1563
+    },
+    {
+      "date": "2026-12-19",
+      "category": "security",
+      "title": "2026全屋智能隐私安全怎么选？从本地处理到端到端加密的深度拆解",
+      "summary": "全屋智能采集的隐私数据覆盖极广：门窗传感器记录作息规律，人体存在传感器判断房间是否有人，摄像头与可视门铃采集影像，智能门锁留存指纹与人脸特征。云端方案安全水平取决于服务商运维与合规水平，本地方案则把风险收敛到家庭物理边界内。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1284/12849022.html",
+      "keywords": [
+        "隐私安全",
+        "本地处理",
+        "端到端加密",
+        "人脸特征",
+        "家庭主机"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "数据安全",
+      "id": 1564
+    },
+    {
+      "date": "2026-12-19",
+      "category": "security",
+      "title": "苹果室内摄像头上手：NFC配对简化智能家居",
+      "summary": "苹果室内摄像头通过NFC配对大幅简化智能家居接入流程，延续HomeKit Secure Video（HKSV）隐私框架：视频流经由家庭中枢设备加密处理后再流转。端到端加密架构正成为家庭摄像头产品的差异化核心卖点。",
+      "source": "控场AI",
+      "url": "https://kongchang.com/articles/ping-guo-shi-nei-she-xiang-tou-shang-shou-nfcpei-dui-jian-hua-zhi-neng-jia-ju",
+      "keywords": [
+        "苹果室内摄像头",
+        "NFC配对",
+        "HomeKit",
+        "HKSV",
+        "端到端加密"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "数据安全",
+      "id": 1565
+    },
+    {
+      "date": "2026-12-19",
+      "category": "security",
+      "title": "神眸与叮零实测：2026年家用监控摄像头安装注意事项与避坑指南",
+      "summary": "实测指出智能家居数据裸奔的新闻屡见不鲜，叮零内置的安全芯片提供硬件级加密通道，本地缓存优先于云端上传，比纯软件方案更为可靠。硬件级加密与本地优先缓存，成为家庭摄像头隐私保护的关键技术选择。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1114730147_122645258",
+      "keywords": [
+        "叮零",
+        "神眸",
+        "安全芯片",
+        "硬件级加密",
+        "本地缓存"
+      ],
+      "published": "2026-12-14",
+      "categoryLabel": "数据安全",
+      "id": 1566
+    },
+    {
+      "date": "2026-12-19",
+      "category": "security",
+      "title": "Echo Show 16带着13兆像素摄像头进入客厅：家庭隐私也被带进AI时代",
+      "summary": "带高像素摄像头的家庭显示设备进入客厅，意味着AI视觉感知进一步侵入家庭核心场景，隐私边界问题被重新放大。相关监管指引聚焦遵守PIPEDA等私营部门隐私法律，适用于带有传感器、会收集个人信息的物联网设备制造商。",
+      "source": "飞出国论坛",
+      "url": "https://bbs.fcgvisa.com/t/echo-show-16-13-ai/74952",
+      "keywords": [
+        "Echo Show 16",
+        "摄像头",
+        "家庭隐私",
+        "PIPEDA",
+        "物联网合规"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "数据安全",
+      "id": 1567
     }
   ]
 }
