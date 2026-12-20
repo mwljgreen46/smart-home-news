@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-20",
   "news": [
     {
       "id": 1,
@@ -28044,6 +28044,397 @@
       "published": "2026-12-18",
       "categoryLabel": "数据安全",
       "id": 1567
+    },
+    {
+      "date": "2026-12-20",
+      "category": "tech",
+      "title": "什么是端侧大模型？原理、压缩技术与应用场景",
+      "summary": "端侧大模型在本地完成推理，在移动终端和嵌入式系统等边缘场景中，功耗、体积和散热约束更严格。NPU等低功耗推理芯片使在受限环境中运行压缩后模型成为可能，推动端侧智能发展。",
+      "source": "AWS 亚马逊云科技",
+      "url": "https://aws.amazon.com/cn/what-is/on-device-llm/",
+      "keywords": [
+        "端侧大模型",
+        "模型压缩",
+        "NPU",
+        "边缘推理"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "技术前沿",
+      "id": 1568
+    },
+    {
+      "date": "2026-12-20",
+      "category": "tech",
+      "title": "国产大模型训练加速向国产算力迁移，芯片供给与软件适配仍待突破",
+      "summary": "报道称国内模型推理算力供应链基本能够支撑，但可用先进算力仍有所减少，模型训练向国产算力迁移的趋势明确。文章指出芯片供给增加的同时，软件生态适配仍是产业链共同面对的短板。",
+      "source": "虎嗅网",
+      "url": "https://m.huxiu.com/article/4914870.html",
+      "keywords": [
+        "国产算力",
+        "AI芯片",
+        "模型迁移",
+        "软件生态"
+      ],
+      "published": "2026-12-19",
+      "categoryLabel": "技术前沿",
+      "id": 1569
+    },
+    {
+      "date": "2026-12-20",
+      "category": "tech",
+      "title": "36 New Matter Devices Certified Dec 11-17, 2026",
+      "summary": "截至2026年12月17日，CSA认证台账显示12月11日至17日一周内首次认证的Matter产品型号达36个。Matter 1.6已成为台账中最新版本，认证节奏持续加快，品类覆盖面不断扩展。",
+      "source": "Matter Catalog",
+      "url": "https://mattercatalog.com/new/this-week",
+      "keywords": [
+        "Matter认证",
+        "Matter 1.6",
+        "CSA",
+        "产品台账"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "技术前沿",
+      "id": 1570
+    },
+    {
+      "date": "2026-12-20",
+      "category": "policy",
+      "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+      "summary": "12月18日，工业和信息化部、中央网信办、国家发改委、民政部、交通运输部、文旅部、卫健委、市场监管总局、国家数据局九部门联合印发指南。文件要求到2028年完成至少百项关键标准，并开展指南及重点标准宣贯，引导企业标达标。",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/wm/2026-12-18/doc-inkephqs6089941.shtml",
+      "keywords": [
+        "人形机器人",
+        "标准体系",
+        "九部门",
+        "2028年"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "政策标准",
+      "id": 1571
+    },
+    {
+      "date": "2026-12-20",
+      "category": "policy",
+      "title": "为消费品立规护航",
+      "summary": "文章梳理智能生活领域的标准建设情况：面向“一老一小”重点群体已发布相关国家标准260项，在智能生活领域先后制定发布了20项智能家电领域国家标准，覆盖智能评价、交互体验、场景应用、安全管控等环节。",
+      "source": "光明网",
+      "url": "https://economy.gmw.cn/2026-12/17/content_39157851.htm",
+      "keywords": [
+        "智能家电",
+        "国家标准",
+        "一老一小",
+        "标准体系"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "政策标准",
+      "id": 1572
+    },
+    {
+      "date": "2026-12-20",
+      "category": "policy",
+      "title": "互联互通国标进到样机阶段：先别砸钱换家电，首批产品最快明年见",
+      "summary": "《智能家居互联互通》系列强制性国家标准已进入样机验证阶段，首批产品最快明年面市。标准主要约束新上市产品，存量老家电不在追溯改造范围，不要求全屋换新。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/awwm6l8m/",
+      "keywords": [
+        "互联互通",
+        "强制性国标",
+        "样机验证",
+        "智能家居"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "政策标准",
+      "id": 1573
+    },
+    {
+      "date": "2026-12-20",
+      "category": "policy",
+      "title": "一个APP管全屋，最先能实现哪些功能哪些还做不到？",
+      "summary": "2026年3月工信部公开征求《智能家居互联互通 第1部分：局域网接入要求》等6项强制性国家标准制修订计划项目意见。文章分析统一入口APP当前可实现的功能边界与仍难落地的部分。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/arzl5o5z/",
+      "keywords": [
+        "统一入口",
+        "局域网接入",
+        "强制性标准",
+        "工信部"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "政策标准",
+      "id": 1574
+    },
+    {
+      "date": "2026-12-20",
+      "category": "policy",
+      "title": "上海：加快养老机器人、陪伴机器人、人工智能生活助手等智能服务应用",
+      "summary": "上海发布相关行动方案，面向“一老一小”等重点人群推动人工智能赋能居家养老智能调度，加快养老机器人、陪伴机器人、人工智能生活助手等智能服务应用，提升情感陪伴、健康监测、移位助行等能力。",
+      "source": "NewsNow 实时新闻",
+      "url": "https://shishixinwen.news/news/sina/live/5286387",
+      "keywords": [
+        "养老机器人",
+        "居家养老",
+        "上海政策",
+        "AI生活助手"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "政策标准",
+      "id": 1575
+    },
+    {
+      "date": "2026-12-20",
+      "category": "policy",
+      "title": "AI治理与数据政策集中发布：中央定调与地方行动同步推进",
+      "summary": "12月7日工业和信息化部发布2026年第33号公告，批准《人工智能 产品服务 模型管理平台技术要求》等213项行业标准。文章梳理中央与地方近期在AI治理、数据要素与合规方面的密集政策动作。",
+      "source": "AIBase",
+      "url": "https://news.aibase.com/zh/flash/899055478209553657",
+      "keywords": [
+        "AI治理",
+        "行业标准",
+        "第33号公告",
+        "数据政策"
+      ],
+      "published": "2026-12-19",
+      "categoryLabel": "政策标准",
+      "id": 1576
+    },
+    {
+      "date": "2026-12-20",
+      "category": "product",
+      "title": "天猫精灵全屋智能召开新品发布会，AI驱动：智能升级，未来已来",
+      "summary": "天猫精灵全屋智能发布新品，依托软硬件融合与全新的空间智能AI Agent，重点提升宜居环境、睡眠场景、居家安防、灯光氛围、智能卫浴等重点场景的智能化体验。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/3313450006636290",
+      "keywords": [
+        "天猫精灵",
+        "空间智能AI Agent",
+        "全屋智能",
+        "新品发布"
+      ],
+      "published": "2026-12-19",
+      "categoryLabel": "产品方案",
+      "id": 1577
+    },
+    {
+      "date": "2026-12-20",
+      "category": "product",
+      "title": "追觅、华为、HOPEmusic全屋智能实测：2026年智慧客厅配置与预算规划",
+      "summary": "实测显示HOPEmusic x51智能主机内置安卓11系统与四核处理器，可接入米家APP并在多任务运行时保持流畅。文章给出2026年智慧客厅的设备选型与预算规划建议。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1116259175_122645258",
+      "keywords": [
+        "智能主机",
+        "全屋智能",
+        "中控屏",
+        "预算规划"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "产品方案",
+      "id": 1578
+    },
+    {
+      "date": "2026-12-20",
+      "category": "product",
+      "title": "Shelly Rotary Dimmer Gen4 获 CSA 认证",
+      "summary": "Shelly 全新一代 Rotary Dimmer Gen4 通过 CSA 认证并列入 CSA-IOT 产品库，认证日期为2026年8月25日，已完成 TIS/TRP 测试。该产品面向智能照明调光与本地化家庭控制场景。",
+      "source": "CSA-IOT",
+      "url": "https://csa-iot.org/csa_product/shelly-rotary-dimmer-gen4/",
+      "keywords": [
+        "Shelly",
+        "调光",
+        "CSA认证",
+        "智能照明"
+      ],
+      "published": "2026-12-19",
+      "categoryLabel": "产品方案",
+      "id": 1579
+    },
+    {
+      "date": "2026-12-20",
+      "category": "product",
+      "title": "Home Assistant certifies six Wago Matter devices — with advanced controls that go beyond the Matter standard",
+      "summary": "德国电气设备厂商 Wago 以六款经Matter认证的继电器与窗帘控制器加入 Works with Home Assistant 计划。产品在Matter标准基础上提供更精细的本地控制能力，强化本地化家庭自动化体验。",
+      "source": "Matter Alpha",
+      "url": "https://www.matteralpha.com/news/wago-matter-relays-blind-controllers-works-with-home-assistant",
+      "keywords": [
+        "Matter认证",
+        "Home Assistant",
+        "继电器",
+        "窗帘控制"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "产品方案",
+      "id": 1580
+    },
+    {
+      "date": "2026-12-20",
+      "category": "product",
+      "title": "怎样选适配居家养老场景的家庭陪伴机器人",
+      "summary": "以成都翎世破晓为例，其家庭陪伴机器人整合用药管理与提醒、跌倒识别紧急报警、健康辅诊、食物营养与热量计算、自动跟随等六项核心能力。文章给出居家养老陪伴机器人的选型要点。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1115846935_123036280",
+      "keywords": [
+        "陪伴机器人",
+        "跌倒识别",
+        "居家养老",
+        "健康辅诊"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "产品方案",
+      "id": 1581
+    },
+    {
+      "date": "2026-12-20",
+      "category": "scenario",
+      "title": "卧室、卫生间、智能设备同步改造：老人住得踏实，子女放心多了｜农村适老化改造案例⑤",
+      "summary": "上海市民政局发布农村适老化改造案例，通过卧室、卫生间与智能设备同步改造，引入远程监控、紧急按钮、拉绳报警、人体感知和小夜灯配合使用的智能看护组合，实现对老人居家状况的全天关注。",
+      "source": "上海市民政局",
+      "url": "https://mzj.sh.gov.cn/2026bsmz/20261217/55011fd6d71d488a90cc10ff87a83618.html",
+      "keywords": [
+        "适老化改造",
+        "智慧看护",
+        "上海民政",
+        "紧急呼叫"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "场景落地",
+      "id": 1582
+    },
+    {
+      "date": "2026-12-20",
+      "category": "scenario",
+      "title": "老人身边的“AI+养老”实景实验室",
+      "summary": "2026年6月起，浦东新区设立“AI+养老”实景实验室并以养老院为落地点位，源于养老科技产品与真实需求之间的落差。文章分析该实验室如何推动养老科技产品在真实养老场景中验证。",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkemqfn6499928.shtml",
+      "keywords": [
+        "AI+养老",
+        "实景实验室",
+        "浦东新区",
+        "场景验证"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "场景落地",
+      "id": 1583
+    },
+    {
+      "date": "2026-12-20",
+      "category": "scenario",
+      "title": "AI成了生活搭子：沧州市适老化智能设备走进社区日间照料中心",
+      "summary": "沧州市亚龙湾社区老年日间照料中心引入经过适老化测试的智能设备，可随时关注老人身体状况，为老人提供更安全、便捷、智能的全天候服务。文章呈现AI在社区养老服务中的落地形态。",
+      "source": "新浪新闻",
+      "url": "https://k.sina.cn/article_5953189932_162d6782c067056eok.html",
+      "keywords": [
+        "社区养老",
+        "适老化设备",
+        "日间照料",
+        "健康监测"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "场景落地",
+      "id": 1584
+    },
+    {
+      "date": "2026-12-20",
+      "category": "scenario",
+      "title": "华为、追觅、萤石智能硬件实测：2026年智能家居有哪些功能？",
+      "summary": "实测显示新一代智能家居AI智能体架构不再做机械播报，而是能基于行为数据做预测，例如检测到老人独自出门或快递包裹长时间滞留时主动推送提醒甚至播放自定义语音。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1116259731_122645258",
+      "keywords": [
+        "智能家居实测",
+        "行为预测",
+        "主动提醒",
+        "安防"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "场景落地",
+      "id": 1585
+    },
+    {
+      "date": "2026-12-20",
+      "category": "scenario",
+      "title": "2026年居家养老服务行业企业相关调研分析报告",
+      "summary": "报告指出居家养老在交互层面创新采用“智能音箱+手机APP”双入口模式，老人通过语音即可呼叫真人管家、对接专业医生；子女可通过APP远程查看父母健康数据与居家安防状态，实现远程监护。",
+      "source": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20260626A053R000",
+      "keywords": [
+        "居家养老",
+        "远程监护",
+        "双入口",
+        "行业调研"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "场景落地",
+      "id": 1586
+    },
+    {
+      "date": "2026-12-20",
+      "category": "security",
+      "title": "人工智能法治观察：数据、模型与智能体监管的最新进展",
+      "summary": "全国网络安全标准化技术委员会秘书处12月11日发布个人信息保护领域的《网络安全标准实践指南》。文章同时梳理数据、模型与智能体三个层面的监管最新进展。",
+      "source": "AIBase",
+      "url": "https://news.aibase.com/zh/flash/1140584905407785615",
+      "keywords": [
+        "个人信息保护",
+        "标准实践指南",
+        "智能体监管",
+        "数据合规"
+      ],
+      "published": "2026-12-19",
+      "categoryLabel": "数据安全",
+      "id": 1587
+    },
+    {
+      "date": "2026-12-20",
+      "category": "security",
+      "title": "AI智能体可匹敌私家侦探，隐私边界被重写",
+      "summary": "研究者警告，当调查成本骤降，大规模画像与例行监控可能成为现实，呼吁将侵入性个人画像列为滥用类别并加以政策限制。对家庭场景中的持续感知与画像提出明确风险提示。",
+      "source": "控场AI",
+      "url": "https://kongchang.com/articles/aizhi-neng-ti-ke-pi-di-si-jia-zhen-tan-yin-si-bian-jie-bei-zhong-xie",
+      "keywords": [
+        "个人画像",
+        "AI智能体",
+        "滥用风险",
+        "隐私边界"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "数据安全",
+      "id": 1588
+    },
+    {
+      "date": "2026-12-20",
+      "category": "security",
+      "title": "Ease at the door, eyes in the room: smart home surveillance raises privacy questions",
+      "summary": "文章指出联网设备记录家庭生活习惯并将数据上传至云平台，在不同设备间共享信息，由此带来的家庭监控与隐私风险需要在使用便利性与数据最小化之间取得平衡。",
+      "source": "B&FT",
+      "url": "https://thebftonline.com/article/ease-at-the-door-eyes-in-the-room-smart-home-surveillance",
+      "keywords": [
+        "智能家居监控",
+        "云平台",
+        "数据共享",
+        "隐私风险"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "数据安全",
+      "id": 1589
+    },
+    {
+      "date": "2026-12-20",
+      "category": "security",
+      "title": "浩霸智能家居方案：本地网关保障断网可用与数据隐私",
+      "summary": "方案以本地网关同时解决断网可用性与画面不外传两个客户核心顾虑，前者是可靠性、后者是隐私。文章指出本地网关已成为全屋智能项目签单前必答的关键问题。",
+      "source": "微博",
+      "url": "https://weibo.com/2/detail/5377830382469144",
+      "keywords": [
+        "本地网关",
+        "断网可用",
+        "数据隐私",
+        "全屋智能方案"
+      ],
+      "published": "2026-12-19",
+      "categoryLabel": "数据安全",
+      "id": 1590
     }
   ]
 }
