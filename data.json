@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "news": [
     {
       "id": 1,
@@ -28435,6 +28435,294 @@
       "published": "2026-12-19",
       "categoryLabel": "数据安全",
       "id": 1590
+    },
+    {
+      "date": "2026-12-21",
+      "category": "tech",
+      "title": "端侧AI\"撞线前夜\"已至：模型能力一年降一个数量级",
+      "summary": "面壁智能姚远在MEET2027表示，端侧多模态模型与NPU芯片结合已实现端侧大模型上手机，且每一代模型能力下一年基本可用十分之一参数量实现。端侧模型与芯片的协同优化进入规模化落地前夜，智能家居等终端场景有望承接这一波能力跃迁。",
+      "source": "网易科技",
+      "url": "https://www.163.com/dy/article/LEKE23490511DSSR.html",
+      "keywords": [
+        "端侧推理",
+        "NPU",
+        "多模态",
+        "模型压缩",
+        "面壁智能"
+      ],
+      "published": "2026-12-20",
+      "categoryLabel": "技术前沿",
+      "id": 1591
+    },
+    {
+      "date": "2026-12-21",
+      "category": "tech",
+      "title": "Matter 1.5协议2026年成熟：大疆、中兴加入Matter联盟",
+      "summary": "Matter 1.5在2026年走向成熟，大疆、中兴相继加入CSA Matter联盟；苹果HomePod被用作本地AI底座，Siri能力向家庭场景迁移。跨品牌互联正在解决智能家居长期以来的生态孤岛问题，但协议兼容并不保证高级功能完全互通，语音操作仍需厂商侧兜底。",
+      "source": "新浪新闻",
+      "url": "https://www.sina.cn/weibo/detail/5377845477507697.html",
+      "keywords": [
+        "Matter",
+        "CSA联盟",
+        "跨品牌互联",
+        "HomePod",
+        "本地AI"
+      ],
+      "published": "2026-12-20",
+      "categoryLabel": "技术前沿",
+      "id": 1592
+    },
+    {
+      "date": "2026-12-21",
+      "category": "tech",
+      "title": "算力上天：需求与技术风险——云边端三层协同的算力网络",
+      "summary": "文章系统梳理云、边、端三层算力构成的算力网络，指出边缘节点承担时间短、逻辑简单、需立即响应的运算（如语音唤醒、瞬时决策），云端承接复杂训练。家庭网关作为家庭侧的边缘节点，在实时性与隐私诉求上是云边端分工的关键落点。",
+      "source": "虎嗅网",
+      "url": "https://m.huxiu.com/article/4913908.html",
+      "keywords": [
+        "边缘计算",
+        "云边端",
+        "家庭网关",
+        "算力网络",
+        "实时响应"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "技术前沿",
+      "id": 1593
+    },
+    {
+      "date": "2026-12-21",
+      "category": "policy",
+      "title": "独家对话美的尚喆：强制国标重构智能家电竞争逻辑",
+      "summary": "美的全屋智能总经理尚喆表示，《智能家居互联互通》强制性国家标准已正式进入产业化落地阶段，11月全国首次联调联试落地美的，首批17家企业为期两天的互联互通联合调试标志着标准从文本协议走向产品落地。他强调不互联互通，AI就是\"瞎子聋子\"。",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/roll/2026-12-16/doc-inkehysr1808370.shtml",
+      "keywords": [
+        "强制性国标",
+        "互联互通",
+        "美的",
+        "智慧家庭",
+        "行业标准"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "政策标准",
+      "id": 1594
+    },
+    {
+      "date": "2026-12-21",
+      "category": "policy",
+      "title": "美的推动智能家居互联互通国标，小米在入口控制权上配合调整",
+      "summary": "美的自2015年起持续推动家电互联互通，2026年全国两会上钟铮建议制定国家统一强制性标准，以解决协议碎片化损害用户体验的问题，也意在减少家电企业对单一平台入口的依赖。该报道分析国标推进对各厂商入口控制权格局的影响。",
+      "source": "虎嗅网",
+      "url": "https://www.huxiu.com/article/4914332.html",
+      "keywords": [
+        "互联互通",
+        "国标",
+        "小米",
+        "入口之争",
+        "标准碎片化"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "政策标准",
+      "id": 1595
+    },
+    {
+      "date": "2026-12-21",
+      "category": "policy",
+      "title": "智能家居国标完成联调：先别入坑HA，也别急着卸载",
+      "summary": "文章梳理9月商务部、住房城乡建设部等八部门印发《促进智能家居消费行动方案》，以及工信部推进的《智能家居互联互通》系列强制性国标，覆盖局域网接入要求、测试方法、公共指令集、物模型与安全规范。国标完成联调后，全屋智能选型路径将逐步收敛。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/awwmq3e4/",
+      "keywords": [
+        "促进智能家居消费",
+        "八部门",
+        "联调联试",
+        "国标落地",
+        "选型"
+      ],
+      "published": "2026-12-20",
+      "categoryLabel": "政策标准",
+      "id": 1596
+    },
+    {
+      "date": "2026-12-21",
+      "category": "product",
+      "title": "Apple Home Collection智能家居配件海外开售：含LG摄像头、门铃及智能门锁",
+      "summary": "苹果与LG电子、施耐德电气合作推出的Apple Home Collection系列正式在海外市场开售，涵盖室内及室外摄像头、智能恒温器、温度传感器、可视门铃和智能门锁，首批7款产品售价39.95美元起，进一步完善苹果家庭的入口与传感网络。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-15/doc-inkefsxn1501102.shtml",
+      "keywords": [
+        "Apple Home",
+        "LG",
+        "施耐德电气",
+        "智能门锁",
+        "摄像头"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "产品方案",
+      "id": 1597
+    },
+    {
+      "date": "2026-12-21",
+      "category": "product",
+      "title": "2026年智能家居设备推荐清单：从入户安防到全屋中枢",
+      "summary": "该实测清单覆盖入户安防与全屋中枢两类设备，代表性产品如华为智能门锁2Pro结合多模态生物识别与金融级安全协议，适合对通行效率与防盗等级要求较高的家庭及别墅用户，为2026年家庭设备选型提供参考。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1116284831_122645258",
+      "keywords": [
+        "智能门锁",
+        "多模态识别",
+        "全屋中枢",
+        "选型清单",
+        "家庭安防"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "产品方案",
+      "id": 1598
+    },
+    {
+      "date": "2026-12-21",
+      "category": "product",
+      "title": "2026年全屋智能升级实录：追觅中控屏搭配华为智能门锁的联动体验",
+      "summary": "实测记录了追觅智能中控屏与华为智能门锁的居家场景联动：可视猫眼摄像头配合人体传感器，门外异常徘徊会触发录像并推送至手机，电子反锁键加感应门铃的组合让外卖快递存放更从容。内置WiFi直连可省去额外网关采购。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1115741030_122645258",
+      "keywords": [
+        "中控屏",
+        "智能门锁",
+        "场景联动",
+        "人体传感器",
+        "本地直连"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "产品方案",
+      "id": 1599
+    },
+    {
+      "date": "2026-12-21",
+      "category": "scenario",
+      "title": "AI成了生活搭子：亚龙湾社区老年日间照料中心适老化实践",
+      "summary": "沧州亚龙湾社区老年日间照料中心引入经过适老化测试的智能家居与AI设备，可随时关注老人身体状况，为老人提供更安全、便捷、智能的全天候服务。文章同时涉及人脸识别、智慧出行、智能家居等社区场景的落地细节。",
+      "source": "新浪新闻",
+      "url": "https://k.sina.cn/article_5953189932_162d6782c067056eok.html",
+      "keywords": [
+        "适老化",
+        "社区养老",
+        "AI生活搭子",
+        "人脸识别",
+        "日间照料"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "场景落地",
+      "id": 1600
+    },
+    {
+      "date": "2026-12-21",
+      "category": "scenario",
+      "title": "海尔智家亮相中国房地产科学发展论坛，作答AI好房子标准",
+      "summary": "海尔智家通过\"人家+\"战略落地，联动车企、社区、健康、能源等领域生态伙伴，覆盖多元化生活空间：开车时车内一键即可提前开启家中空调，推门即是适宜温度。智慧家庭与房地产、社区场景的融合成为新落地路径。",
+      "source": "网易科技",
+      "url": "https://www.163.com/dy/article/LE9G7PN40530UO89.html",
+      "keywords": [
+        "AI好房子",
+        "海尔智家",
+        "车家互联",
+        "生态联动",
+        "场景落地"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "场景落地",
+      "id": 1601
+    },
+    {
+      "date": "2026-12-21",
+      "category": "scenario",
+      "title": "智能家居与智慧社区平台架构解析：协议栈、数据主权与工程化落地实践",
+      "summary": "文章从工程视角解析智能家居与智慧社区的分层平台架构，介绍与大华乐享等伙伴共建智能家居Skill，长租公寓全场景管理系统已实现规模落地，适老、办公、公寓等业态共享底层驱动，体现\"底层驱动只写一次、上层业态按需组合\"的价值兑现。",
+      "source": "掘金",
+      "url": "https://juejin.cn/post/7719710713707692041",
+      "keywords": [
+        "智慧社区",
+        "协议栈",
+        "数据主权",
+        "长租公寓",
+        "分层架构"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "场景落地",
+      "id": 1602
+    },
+    {
+      "date": "2026-12-21",
+      "category": "scenario",
+      "title": "1个月上线、研发成本降50%：视洞科技用AgentCore重塑500万用户的智能安防体验",
+      "summary": "视洞科技基于AWS AgentCore构建智能安防Agent方案，实现1个月上线、研发成本下降50%，服务500万用户。案例显示多Agent协同架构在智能安防这类高频、强时延要求的家庭与商用场景中已具备规模化工程能力。",
+      "source": "AWS 解决方案案例",
+      "url": "https://aws.amazon.com/cn/solutions/case-studies/visioninsight/",
+      "keywords": [
+        "AgentCore",
+        "多Agent",
+        "智能安防",
+        "成本下降",
+        "规模化"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "场景落地",
+      "id": 1603
+    },
+    {
+      "date": "2026-12-21",
+      "category": "security",
+      "title": "联发科mt_wifi驱动高危漏洞：附近攻击者可无密码接入WPA2/WPA3路由器",
+      "summary": "2026年12月，oss-security披露联发科闭源内核驱动mt_wifi多处严重漏洞，波及大量使用该驱动的家用路由器与智能家居网关。处于无线信号范围内的攻击者无需密码即可直接连入受WPA2/WPA3保护的Wi-Fi网络，部分机型破解仅需约10分钟。",
+      "source": "VPNRice",
+      "url": "https://vpnrice.com/zh/news/mediatek-mt-wifi-wpa2-wpa3-zero-key-router-flaw-openwrt-guide",
+      "keywords": [
+        "联发科",
+        "mt_wifi",
+        "路由器漏洞",
+        "WPA3",
+        "家庭网络"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "数据安全",
+      "id": 1604
+    },
+    {
+      "date": "2026-12-21",
+      "category": "security",
+      "title": "专家披露苹果iPhone摄像头隐私漏洞，绿灯不亮照样录",
+      "summary": "该漏洞追踪编号为CVE-2026-86990，根源来自苹果处理音视频的CoreMedia框架缺陷，攻击者在隐私指示灯未亮起的情况下即可调用摄像头。苹果已于10月26日通过iOS 27.2修复，并同步更新iPadOS 26.7.2、18.7.11、macOS Tahoe等版本，称未发现被主动利用。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-18/doc-inkepahu6128693.shtml",
+      "keywords": [
+        "CVE-2026-86990",
+        "摄像头隐私",
+        "CoreMedia",
+        "iOS 27.2",
+        "家庭监控"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "数据安全",
+      "id": 1605
+    },
+    {
+      "date": "2026-12-21",
+      "category": "security",
+      "title": "智能家居与数据安全：如何保护隐私、家庭网络与Wi-Fi",
+      "summary": "文章给出智能家庭数据安全的可操作规则：从网络分区隔离到GDPR、Data Act与《网络弹性法案》提供的保障，覆盖访客与租客的隐私权益。对应到中国场景，家庭网关分网、本地存储与设备最小权限是落地关键。",
+      "source": "idealista",
+      "url": "https://www.idealista.it/news/finanza/casa/2026/12/18/536064-casa-smart-e-sicurezza-dei-dati-come-proteggere-privacy-rete-domestica-e-wi-fi",
+      "keywords": [
+        "数据安全",
+        "网络分区",
+        "GDPR",
+        "隐私保护",
+        "家庭Wi-Fi"
+      ],
+      "published": "2026-12-19",
+      "categoryLabel": "数据安全",
+      "id": 1606
     }
   ]
 }
