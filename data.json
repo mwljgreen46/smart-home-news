@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "news": [
     {
       "id": 1,
@@ -28723,6 +28723,510 @@
       "published": "2026-12-19",
       "categoryLabel": "数据安全",
       "id": 1606
+    },
+    {
+      "date": "2026-12-22",
+      "category": "tech",
+      "title": "Matter 1.6 落地半年：NFC 配网、Joint Fabric 共享与更智能的温控逻辑",
+      "summary": "Matter 1.6 于 2026 年 6 月发布，新增 NFC commissioning、Joint Fabric 共享以及更智能的恒温器逻辑，被视为跨品牌兼容的关键一步。文章指出 Matter 兼容并不保证高级功能互通，语音操作仍需厂商兜底，选型时需区分「协议兼容」与「体验等价」。",
+      "source": "Success Knocks",
+      "url": "https://successknocks.com/matter-smart-home-compatibility-guide/",
+      "keywords": [
+        "Matter 1.6",
+        "NFC 配网",
+        "Joint Fabric",
+        "跨品牌互联",
+        "智能家居"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "技术前沿",
+      "id": 1607
+    },
+    {
+      "date": "2026-12-22",
+      "category": "tech",
+      "title": "Matter 认证提速：12 月 11—17 日新增 36 款认证设备，累计超 1.36 万款",
+      "summary": "据 CSA 分布式合规台账数据，2026 年 12 月 11 日至 17 日一周内新增 36 款 Matter 认证设备，全部认证型号累计达 13645 款。认证节奏持续加快，表明 Matter 正从协议层走向规模化落地阶段。",
+      "source": "Matter Catalog",
+      "url": "https://mattercatalog.com/new/this-week",
+      "keywords": [
+        "Matter 认证",
+        "CSA",
+        "台账",
+        "设备数量",
+        "生态"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "技术前沿",
+      "id": 1608
+    },
+    {
+      "date": "2026-12-22",
+      "category": "tech",
+      "title": "端侧 AI 越「本地」，为什么越离不开高性能 Wi-Fi",
+      "summary": "端侧 AI 终端仍需模型更新、账号同步、多设备协同、云端备份与数据回传，本地推理减少的是云端算力依赖而非连接需求。AI 交互上行数据量、实时性要求与多设备并发，反而对 Wi-Fi 吞吐、时延和抗干扰提出更高要求。",
+      "source": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261217A0951E00",
+      "keywords": [
+        "端侧 AI",
+        "Wi-Fi 7",
+        "家庭网络",
+        "本地推理",
+        "多设备协同"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "技术前沿",
+      "id": 1609
+    },
+    {
+      "date": "2026-12-22",
+      "category": "tech",
+      "title": "端侧算力反超云端：2026 年大模型的账本、路线与组织之变",
+      "summary": "文章指出算力重心正从纯云端训练向端侧与边缘迁移，企业组织与成本结构随之重构。文中提到无问芯穹通过跨集群异构推理架构（PDD）将部分推理流量切到国产芯片，说明端侧场景对算力分层调度提出新要求。",
+      "source": "AIBase",
+      "url": "https://news.aibase.com/zh/flash/445626139103987414",
+      "keywords": [
+        "端侧算力",
+        "异构推理",
+        "国产芯片",
+        "PDD",
+        "算力调度"
+      ],
+      "published": "2026-12-21",
+      "categoryLabel": "技术前沿",
+      "id": 1610
+    },
+    {
+      "date": "2026-12-22",
+      "category": "tech",
+      "title": "DeepSeek V4.1-Flash-1214 确认英伟达与华为昇腾 950DT 联合训练",
+      "summary": "12 月 15 日 DeepSeek 发布新模型并明确披露采用英伟达 GPU 与华为昇腾 950DT 联合训练，标志国产芯片首次进入主流大模型训练流程。合作从推理部署深入到训练环节，对家庭端侧模型的国产算力生态产生外溢影响。",
+      "source": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261216A033JT00",
+      "keywords": [
+        "DeepSeek",
+        "昇腾 950DT",
+        "联合训练",
+        "国产算力",
+        "端侧模型"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "技术前沿",
+      "id": 1611
+    },
+    {
+      "date": "2026-12-22",
+      "category": "tech",
+      "title": "协创数据：持续探索面向端侧 AI 设备、边缘智能体的算力配套方案",
+      "summary": "公司依托「云、边、端」分布式架构，推进面向端侧 AI 设备与边缘智能体的算力配套方案，FCloud 平台同步提升异构算力统一调度能力。该路线对家庭网关、边缘盒子等边缘节点形态提出更高要求。",
+      "source": "财闻网",
+      "url": "https://www.caiwennews.com/article/1758569.shtml",
+      "keywords": [
+        "云边端",
+        "边缘智能体",
+        "异构算力调度",
+        "FCloud",
+        "端侧 AI"
+      ],
+      "published": "2026-12-22",
+      "categoryLabel": "技术前沿",
+      "id": 1612
+    },
+    {
+      "date": "2026-12-22",
+      "category": "tech",
+      "title": "Cloudflare 开源决策模型 Clef 2：为 Workers AI 边缘路由与审计打造",
+      "summary": "Clef 2 面向低资源开销与边缘部署优化，开发者可在 Workers AI 平台上对推理请求做边缘侧路由决策与审计。对家庭网关做本地模型调度、策略路由具有参考价值。",
+      "source": "界智通",
+      "url": "https://www.jieagi.com/aizixun/1938.html",
+      "keywords": [
+        "边缘计算",
+        "Clef 2",
+        "边缘路由",
+        "IoT 开发者",
+        "推理审计"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "技术前沿",
+      "id": 1613
+    },
+    {
+      "date": "2026-12-22",
+      "category": "policy",
+      "title": "八部门要定互联互通强标，Matter 1.6 也来了：该等还是该买",
+      "summary": "今年 9 月商务部等八部门印发《促进智能家居消费行动方案》，明确加快制定实施智能家居互联互通等强制性国家标准。文章判断统一方向确定但落地时间较长，消费者现阶段应以兼容性选型而非等待为策略。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/anv5g9e0/",
+      "keywords": [
+        "智能家居",
+        "强制性国家标准",
+        "八部门",
+        "Matter 1.6",
+        "互联互通"
+      ],
+      "published": "2026-12-21",
+      "categoryLabel": "政策标准",
+      "id": 1614
+    },
+    {
+      "date": "2026-12-22",
+      "category": "policy",
+      "title": "5 项强制国标在路上：智能家居现在买，还是等 2028",
+      "summary": "《智能家居互联互通》系列强制性国标起草工作组已在杭州开完第四次全会，美的、海尔、华为、小米、欧普等近 200 名专家代表参与。国标覆盖局域网接入、测试方法与公共指标，落地节奏将决定产品换代窗口。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/avgvgnm9/",
+      "keywords": [
+        "强制性国标",
+        "互联互通",
+        "起草工作组",
+        "智能家居",
+        "标准落地"
+      ],
+      "published": "2026-12-15",
+      "categoryLabel": "政策标准",
+      "id": 1615
+    },
+    {
+      "date": "2026-12-22",
+      "category": "policy",
+      "title": "美的尚喆：已与华为、小米、TCL、海信打通智能家居互联互通链路",
+      "summary": "美的集团尚喆表示已与华为、小米、TCL、海信等完成互联互通链路打通，并建议加速出台《智能家居设备互联互通通用技术要求》强制性国标，覆盖 IP 与非 IP 接入。首批符合国标的互通产品最快明年面世。",
+      "source": "AI-Club",
+      "url": "https://www.ai-club.cn/news-article/83326",
+      "keywords": [
+        "美的",
+        "互联互通链路",
+        "强制国标",
+        "首批产品",
+        "跨品牌"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "政策标准",
+      "id": 1616
+    },
+    {
+      "date": "2026-12-22",
+      "category": "policy",
+      "title": "独家对话美的尚喆：强制国标重构智能家电竞争逻辑，不互联互通 AI 就是「瞎子聋子」",
+      "summary": "《智能家居互联互通》强制性国标在 8 个月后正式进入产业化落地阶段，11 月全国首次联调联试落地美的，参与方来自家电、家居、汽车、手机等领域。国标与 Matter 目标一致但路径不同，互操作成为 AI 家庭落地的前提。",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/roll/2026-12-16/doc-inkehysr1808370.shtml",
+      "keywords": [
+        "强制国标",
+        "联调联试",
+        "竞争逻辑",
+        "Matter",
+        "产业化"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "政策标准",
+      "id": 1617
+    },
+    {
+      "date": "2026-12-22",
+      "category": "policy",
+      "title": "智能家电数字安全首迎国标：GB/T 47777—2026 将于 2027 年 2 月 1 日实施",
+      "summary": "市场监管总局批准发布的《智能家用电器质量安全风险分类评价指南》（GB/T 47777—2026）首次系统性引入信息安全、数据与隐私保护维度。选购时需关注设备是否会被入侵、固件漏洞是否修补、作息与视频数据存储位置及第三方能否越权读取。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/ak8ogx5r/",
+      "keywords": [
+        "GB/T 47777",
+        "数字安全",
+        "隐私保护",
+        "固件漏洞",
+        "智能家电"
+      ],
+      "published": "2026-12-22",
+      "categoryLabel": "政策标准",
+      "id": 1618
+    },
+    {
+      "date": "2026-12-22",
+      "category": "policy",
+      "title": "全国网安标委发布《网络安全标准实践指南——个人信息识别指南》",
+      "summary": "网安秘字〔2026〕139 号文件针对个人信息保护关键内容和难点堵点组织编制识别指南，明确直接识别与间接识别个人信息的判定方式。为智能家居设备中摄像头、语音等数据处理合规提供统一尺度。",
+      "source": "全国网络安全标准化技术委员会",
+      "url": "https://www.tc260.org.cn/tc260/tzgg/202612/1f38ae6dffab47f5b7b3e432f3ceaaaf.shtml",
+      "keywords": [
+        "个人信息识别指南",
+        "网安标委",
+        "个人信息保护",
+        "间接识别",
+        "标准实践"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "政策标准",
+      "id": 1619
+    },
+    {
+      "date": "2026-12-22",
+      "category": "product",
+      "title": "谷歌 Nest Cam 二代泛光灯版曝光：支持 2K HDR 录制并新增 Matter 协议",
+      "summary": "新款 Nest Cam with Floodlight（有线二代）支持 2K HDR 视频录制，并新增对 Matter 协议的支持。该升级依托 Matter 标准持续完善，有望改善智能家居多生态下的摄像头接入体验。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1117536148_122066678",
+      "keywords": [
+        "Nest Cam",
+        "2K HDR",
+        "Matter 协议",
+        "谷歌",
+        "家庭摄像头"
+      ],
+      "published": "2026-12-21",
+      "categoryLabel": "产品方案",
+      "id": 1620
+    },
+    {
+      "date": "2026-12-22",
+      "category": "product",
+      "title": "宜家在美国推出新款 Matter 智能照明驱动器",
+      "summary": "宜家开始在美国发售支持无线控制的 Dubbelkisel 驱动器，该新品此前已在欧洲上市，可将普通灯具改造成智能灯具。Matter 驱动器进入零售巨头供应链，标志照明品类加速统一标准。",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck-cn.com/Matter.1483752.0.html",
+      "keywords": [
+        "宜家",
+        "Matter 驱动器",
+        "智能照明",
+        "零售",
+        "标准化"
+      ],
+      "published": "2026-12-20",
+      "categoryLabel": "产品方案",
+      "id": 1621
+    },
+    {
+      "date": "2026-12-22",
+      "category": "product",
+      "title": "一体化智能门补齐三大 AI 能力，室内大屏可视 + 远程视频对讲 + 逗留告警",
+      "summary": "新一代一体化智能门引入三项 AI 能力：家中老人孩子无需贴门即可通过室内大屏看清访客，人在外地可手机远程视频对讲，检测到人员门前长时间逗留则实时推送告警并可查看双摄实时画面。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-21/doc-inkeweca3078244.shtml",
+      "keywords": [
+        "智能门",
+        "AI 可视化",
+        "远程对讲",
+        "逗留告警",
+        "入户安防"
+      ],
+      "published": "2026-12-21",
+      "categoryLabel": "产品方案",
+      "id": 1622
+    },
+    {
+      "date": "2026-12-22",
+      "category": "product",
+      "title": "追觅智能中控屏家庭面板实测：IPS 屏 + 旋钮智控替代散落遥控器",
+      "summary": "追觅智能中控屏家庭面板上墙后替代遥控器与手机 App，IPS 超高清屏搭配旋钮智控实现无级调光，操作逻辑贴近直觉。多协议融合与 Zigbee 3.0 低功耗 Mesh 组网使其可稳定挂载数十个传感器。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1117851579_122645258",
+      "keywords": [
+        "追觅",
+        "中控屏",
+        "旋钮智控",
+        "Zigbee 3.0",
+        "全屋中枢"
+      ],
+      "published": "2026-12-21",
+      "categoryLabel": "产品方案",
+      "id": 1623
+    },
+    {
+      "date": "2026-12-22",
+      "category": "product",
+      "title": "萤石智能生活体验中心开放：七大场景覆盖安防、母婴、适老与宠物",
+      "summary": "萤石「智在生活新境」智能生活体验中心落地，展示居家安防、智能入户、母婴看护、适老照护、儿童守护、宠物陪伴与随拍记录七大场景。厂商以体验中心形式展示 AI 如何自然融入家庭日常。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1285/12854607.html",
+      "keywords": [
+        "萤石",
+        "体验中心",
+        "七大场景",
+        "适老照护",
+        "AI 生活"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "产品方案",
+      "id": 1624
+    },
+    {
+      "date": "2026-12-22",
+      "category": "scenario",
+      "title": "新华视点：智慧养老产品如何更好用",
+      "summary": "受访老人及家属认为，适老化不能仅停留在放大字体、提高音量层面，应充分考虑老年人的视力、听力、行动能力与数字认知水平。产品需简化操作流程，优化语音交互、一键呼叫、远程协助等功能以降低使用门槛。",
+      "source": "新华网",
+      "url": "https://www.news.cn/politics/20261221/95708d107bc948b081fd25b3caabc9d9/c.html",
+      "keywords": [
+        "智慧养老",
+        "适老化",
+        "一键呼叫",
+        "远程协助",
+        "使用门槛"
+      ],
+      "published": "2026-12-21",
+      "categoryLabel": "场景落地",
+      "id": 1625
+    },
+    {
+      "date": "2026-12-22",
+      "category": "scenario",
+      "title": "居家养老场景家庭陪伴机器人选型：六项核心能力成关键",
+      "summary": "面向居家养老的陪伴机器人产品整合了用药管理与提醒、跌倒识别紧急报警、健康辅诊、食物营养与热量计算、自动跟随、AI 智能陪伴等六项核心能力。功能密度与急救联动是养老场景的实际门槛。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1115846935_123036280",
+      "keywords": [
+        "陪伴机器人",
+        "居家养老",
+        "跌倒识别",
+        "用药提醒",
+        "AI 陪伴"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "场景落地",
+      "id": 1626
+    },
+    {
+      "date": "2026-12-22",
+      "category": "scenario",
+      "title": "华为海雀「雀蛋」智能摄像头实测：800 万像素下的家庭隐形守护",
+      "summary": "实测显示该摄像头在新生儿家庭可记录婴儿房睡眠节律并预警异常啼哭，在多宠家庭可追踪宠物独处行为轨迹与互动投喂，覆盖家庭高频细分场景的差异化监控需求。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1116248925_122645258",
+      "keywords": [
+        "华为海雀",
+        "800 万像素",
+        "婴儿看护",
+        "宠物行为",
+        "家庭场景"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "场景落地",
+      "id": 1627
+    },
+    {
+      "date": "2026-12-22",
+      "category": "scenario",
+      "title": "远程协助老人手机桌面：屏幕共享 + 手势引导 + 隐私保护",
+      "summary": "针对异地子女远程指导老人手机操作时点错位置的痛点，方案通过屏幕共享、手势引导与隐私保护三要素实现陪伴式远程协助，把适老化从功能层延伸到交互服务层。",
+      "source": "微博",
+      "url": "https://weibo.com/2/detail/comos:nketcyf8534463",
+      "keywords": [
+        "远程协助",
+        "屏幕共享",
+        "手势引导",
+        "适老化",
+        "隐私保护"
+      ],
+      "published": "2026-12-20",
+      "categoryLabel": "场景落地",
+      "id": 1628
+    },
+    {
+      "date": "2026-12-22",
+      "category": "scenario",
+      "title": "2026 智能家居选型清单：从入户安防到全屋中枢的两套方案",
+      "summary": "梳理显示华为与萤石的智能锁分别对应「无感通行」与「可视安防」两大入口需求，适合有老人小孩的家庭、别墅业主与租房改造人群。全屋方案的核心差异集中在协议聚合能力与本地联动体验。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1117436023_122645258",
+      "keywords": [
+        "智能家居方案",
+        "智能锁",
+        "全屋中枢",
+        "选型",
+        "无感通行"
+      ],
+      "published": "2026-12-20",
+      "categoryLabel": "场景落地",
+      "id": 1629
+    },
+    {
+      "date": "2026-12-22",
+      "category": "security",
+      "title": "2026 全屋智能隐私安全拆解：从本地处理到端到端加密",
+      "summary": "文章系统梳理全屋智能的隐私安全路径，核心思路是「把计算留在家里」，通过本地处理减少原始音视频上云。端到端加密、本地存储与权限收敛成为家庭方案的三大评估维度。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1284/12849022.html",
+      "keywords": [
+        "隐私安全",
+        "本地处理",
+        "端到端加密",
+        "COLMO",
+        "全屋智能"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "数据安全",
+      "id": 1630
+    },
+    {
+      "date": "2026-12-22",
+      "category": "security",
+      "title": "Echo Show 16 携 1300 万像素摄像头进入客厅：家庭隐私被带进 AI 时代",
+      "summary": "带高像素摄像头的智能音箱进入客厅后，家庭成员面部与日常活动成为持续采集对象。文章引述 OPC 相关指引，强调面向物联网设备制造商的合规重点在于遵守 PIPEDA 等隐私法律。",
+      "source": "飞出国论坛",
+      "url": "https://bbs.fcgvisa.com/t/echo-show-16-13-ai/74952",
+      "keywords": [
+        "Echo Show 16",
+        "家庭隐私",
+        "PIPEDA",
+        "物联网合规",
+        "持续采集"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "数据安全",
+      "id": 1631
+    },
+    {
+      "date": "2026-12-22",
+      "category": "security",
+      "title": "智能设备进家前，先把隐私、应急和使用边界问清楚",
+      "summary": "建议在设备入户前逐项核查麦克风、摄像头、位置与本地存储等权限设置，不需要的权限尽量关闭；涉及家庭成员声音、影像、生活习惯或工作信息的，须确认数据用途、保存方式与退出账号后的清理办法。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1116920988_122982791",
+      "keywords": [
+        "权限管理",
+        "数据用途",
+        "本地存储",
+        "账号注销清理",
+        "隐私边界"
+      ],
+      "published": "2026-12-19",
+      "categoryLabel": "数据安全",
+      "id": 1632
+    },
+    {
+      "date": "2026-12-22",
+      "category": "security",
+      "title": "人工智能时代个人信息保护的治理路径",
+      "summary": "文章指出知情同意原则仍是个人信息保护制度的基石，但在 AI 场景中传统的授权模式已难以为继，需要从制度设计层面重构告知、同意与救济机制。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1118032328_121424934",
+      "keywords": [
+        "知情同意",
+        "个人信息保护",
+        "AI 治理",
+        "授权模式",
+        "制度路径"
+      ],
+      "published": "2026-12-21",
+      "categoryLabel": "数据安全",
+      "id": 1633
+    },
+    {
+      "date": "2026-12-22",
+      "category": "security",
+      "title": "个人信息认定标准的再明确——《个人信息识别指南》解读",
+      "summary": "解读指出姓名等可直接识别特定自然人，电话号码、车牌等可能通过关联其他资料间接识别个人；年龄、职业、居住地等信息也可能通过组合方式缩小识别范围，对应设备侧数据采集边界的界定。",
+      "source": "Lexology",
+      "url": "https://www.lexology.com/library/detail.aspx?g=fa9ce1c7-b60f-4de4-b155-347aab2f3ca1",
+      "keywords": [
+        "个人信息识别",
+        "间接识别",
+        "组合识别",
+        "标准解读",
+        "认定标准"
+      ],
+      "published": "2026-12-21",
+      "categoryLabel": "数据安全",
+      "id": 1634
     }
   ]
 }
