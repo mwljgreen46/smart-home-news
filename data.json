@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "news": [
     {
       "id": 1,
@@ -29227,6 +29227,294 @@
       "published": "2026-12-21",
       "categoryLabel": "数据安全",
       "id": 1634
+    },
+    {
+      "date": "2026-12-23",
+      "category": "tech",
+      "title": "Matter 1.6.1 规范发布，持续推进跨品牌互联互通",
+      "summary": "Matter 1.6.1 版本规范已于 2026 年 9 月 16 日发布，CSA 持续完善智能家居与 IoT 设备的互联互通能力。该标准仍是全球智能家居跨品牌互联的事实基座，国内则同步推进强制性国标路线，两条技术路线最终目标一致。",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Matter_(standard)",
+      "keywords": [
+        "Matter 1.6.1",
+        "互联互通",
+        "CSA",
+        "智能家居标准",
+        "IoT"
+      ],
+      "published": "2026-12-22",
+      "categoryLabel": "技术前沿",
+      "id": 1635
+    },
+    {
+      "date": "2026-12-23",
+      "category": "tech",
+      "title": "迈特芯余浩：端侧跑大模型，主控芯片还缺什么",
+      "summary": "迈特芯在 GAIR 2026 上表示，从 2024 年终端运行语言模型、2025 年支持 MoE 模型，到近期拓展多模态模型与 VLA、世界模型的本地化部署，端侧 AI 芯片能力持续演进。演讲同时剖析了主控芯片在内存带宽、低功耗与模型适配上的现存短板。",
+      "source": "网易",
+      "url": "https://www.163.com/dy/article/LEP1IAA50511DPVD.html",
+      "keywords": [
+        "端侧大模型",
+        "主控芯片",
+        "MoE",
+        "VLA",
+        "本地化部署"
+      ],
+      "published": "2026-12-22",
+      "categoryLabel": "技术前沿",
+      "id": 1636
+    },
+    {
+      "date": "2026-12-23",
+      "category": "tech",
+      "title": "为什么越来越多的行业开始重视边缘智能",
+      "summary": "文章指出边缘智能并非取代云计算，而是与其互补，当前技术架构正朝“云-边-端”三级协同体系演进：云端负责复杂模型训练与全局优化，边缘节点承担本地实时任务。该分工正是家庭网关承担本地联动与断网可用的技术逻辑。",
+      "source": "技象科技",
+      "url": "https://www.techphant.cn/blog/109959.html",
+      "keywords": [
+        "边缘智能",
+        "云边端协同",
+        "家庭网关",
+        "实时推理",
+        "架构演进"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "技术前沿",
+      "id": 1637
+    },
+    {
+      "date": "2026-12-23",
+      "category": "policy",
+      "title": "美的等 17 家完成跨品牌联调，智能家居互联互通进入标准落地阶段",
+      "summary": "首批 17 家企业为期两天的互联互通联合调试完成，标志着智能家居互联互通强制性国家标准正式从文本协议走向产品落地。业内预计最快明年首批符合国标的互通产品将面向消费者上市。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/az8zr3r5/",
+      "keywords": [
+        "互联互通",
+        "强制性国标",
+        "联合调试",
+        "美的",
+        "样机测试"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "政策标准",
+      "id": 1638
+    },
+    {
+      "date": "2026-12-23",
+      "category": "policy",
+      "title": "智能家居国标完成联调：现有生态与新标准的兼容路径",
+      "summary": "文章梳理了工信部推进的《智能家居互联互通》系列强制性国标，覆盖局域网接入要求、测试方法与公共指标，并回溯 9 月商务部等八部门印发的《促进智能家居消费行动方案》。对现有用户与平台生态的迁移影响是关注重点。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/awwmq3e4/",
+      "keywords": [
+        "智能家居国标",
+        "八部门",
+        "行动方案",
+        "局域网接入",
+        "兼容性"
+      ],
+      "published": "2026-12-20",
+      "categoryLabel": "政策标准",
+      "id": 1639
+    },
+    {
+      "date": "2026-12-23",
+      "category": "policy",
+      "title": "美的尚喆：已与华为、小米、TCL、海信打通互联互通链路",
+      "summary": "美的尚喆表示，公司已与华为、小米、TCL、海信等多家企业打通智能家居互联互通链路并完成互操作验证，首批符合国标的互通产品最快明年上市。钟铮同时建议加速出台《智能家居设备互联互通通用技术要求》强制性国标。",
+      "source": "认知",
+      "url": "https://renzhiwake.com/news/news-9e3ca6e8c8a1",
+      "keywords": [
+        "美的",
+        "互联互通",
+        "强制性国标",
+        "互操作验证",
+        "标准建议"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "政策标准",
+      "id": 1640
+    },
+    {
+      "date": "2026-12-23",
+      "category": "policy",
+      "title": "智能体互联七项国家标准发布，市场监管总局详解落地路径",
+      "summary": "市场监管总局详解智能体互联七项国家标准的落地路径，下一步工信部将按“依业分类、依类定性、类性定级、底座夯实、技术引领”的思路推进标准体系，包括隐私保护等方向的统筹。智能体协同标准落地将直接影响家庭多 Agent 编排的合规性。",
+      "source": "AIBase",
+      "url": "https://news.aibase.com/zh/flash/1093532296964567341",
+      "keywords": [
+        "智能体互联",
+        "国家标准",
+        "市场监管总局",
+        "隐私保护",
+        "多Agent"
+      ],
+      "published": "2026-12-21",
+      "categoryLabel": "政策标准",
+      "id": 1641
+    },
+    {
+      "date": "2026-12-23",
+      "category": "product",
+      "title": "COLMO 全屋智能走“把计算留在家里”的隐私路径",
+      "summary": "COLMO AI HOME 提出的隐私安全实现路径是本地化处理，让数据在家门口完成而不依赖云端。该路线把家庭算力与本地模型能力作为产品卖点，反映全屋智能厂商正在从互联转向数据闭环的竞争重心。",
+      "source": "中关村在线",
+      "url": "https://news.zol.com.cn/1284/12849022.html",
+      "keywords": [
+        "COLMO",
+        "全屋智能",
+        "本地计算",
+        "数据不出户",
+        "隐私"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "产品方案",
+      "id": 1642
+    },
+    {
+      "date": "2026-12-23",
+      "category": "product",
+      "title": "2026 智能家居推荐清单：从入户安防到全屋中枢的产品化方案",
+      "summary": "清单按场景梳理智能家居产品组合，以华为与萤石的智能锁分别对应“无感通行”与“可视安防”两类入口需求，并指出适合有老人小孩的家庭、别墅业主或租房改造人群。产品选型正从单品参数转向场景方案化。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1117436023_122645258",
+      "keywords": [
+        "智能家居方案",
+        "智能锁",
+        "全屋中枢",
+        "入户安防",
+        "选型"
+      ],
+      "published": "2026-12-20",
+      "categoryLabel": "产品方案",
+      "id": 1643
+    },
+    {
+      "date": "2026-12-23",
+      "category": "product",
+      "title": "心忆康康 AI 陪伴机器人实测：作为家庭管家联动照明与安防",
+      "summary": "实测显示该 AI 陪伴机器人除陪伴与早教互动外，还可作为中枢节点联动照明、安防等 IoT 生态，实现无感化智能服务。家用机器人从单体玩具向“陪伴 + 家庭中枢”双角色演进是明确产品趋势。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1118178691_122645060",
+      "keywords": [
+        "陪伴机器人",
+        "家庭中枢",
+        "IoT联动",
+        "无感化",
+        "AI陪伴"
+      ],
+      "published": "2026-12-22",
+      "categoryLabel": "产品方案",
+      "id": 1644
+    },
+    {
+      "date": "2026-12-23",
+      "category": "product",
+      "title": "如何选择适配居家养老场景的家庭陪伴机器人",
+      "summary": "文章提出完整居家养老智能设备需要硬件、交互、服务三个层面协同，形成三层闭环：底层以移动底盘与 AI 机器视觉作为硬件基座保障移动能力与环境感知，上层承接交互与服务。适合养老场景的产品选型正走向系统化评估。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1115846935_123036280",
+      "keywords": [
+        "居家养老",
+        "陪伴机器人",
+        "机器视觉",
+        "服务闭环",
+        "适老产品"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "产品方案",
+      "id": 1645
+    },
+    {
+      "date": "2026-12-23",
+      "category": "scenario",
+      "title": "上海推出社区智能照护机器人租赁：先到社区服务点咨询",
+      "summary": "在上海为家中老人租一台照护机器人，可先到所在社区服务点咨询办理。相关实践要求将智能照护机器人与陪伴机器人纳入社区服务目录，是养老服务从家庭自购向社区统一供给落地的样本。",
+      "source": "Spke News",
+      "url": "https://www.spke.com/en/article/shanghai-care-robot-community-rental",
+      "keywords": [
+        "上海",
+        "照护机器人",
+        "社区服务点",
+        "养老服务目录",
+        "租赁"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "场景落地",
+      "id": 1646
+    },
+    {
+      "date": "2026-12-23",
+      "category": "scenario",
+      "title": "追觅与萤石实测：无感联动的全屋智能落地体验",
+      "summary": "实测中，追觅中控屏的触控与无级旋钮搭配萤石智能锁的多维识别与双摄看护，把全屋智能落地拆解为日常可感的便利场景。品牌中控 + 安防摄像头的组合成为家庭场景落地的常见搭配。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1115766030_122645258",
+      "keywords": [
+        "无感联动",
+        "中控屏",
+        "智能锁",
+        "双摄看护",
+        "场景落地"
+      ],
+      "published": "2026-12-16",
+      "categoryLabel": "场景落地",
+      "id": 1647
+    },
+    {
+      "date": "2026-12-23",
+      "category": "scenario",
+      "title": "Aqara 空间存在探测器 FP400 与 Aqara Matter 灯具获 Home Assistant 扩展支持",
+      "summary": "Home Assistant 宣布 1 月的 Matter 升级将扩展对 Aqara Spatial Multi-Sensor FP400 及 Aqara Matter 照明产品的支持。开源社区与厂商原生 Matter 实现的协同推进，直接改善存量用户的跨品牌联动体验。",
+      "source": "Aqara Forum",
+      "url": "https://forum.aqara.com/t/home-assistant-matter-upgrade-coming-in-january-for-fp400-aqara-lights-huge-thanks-to-aqara/371069",
+      "keywords": [
+        "Home Assistant",
+        "Matter",
+        "Aqara FP400",
+        "开源生态",
+        "跨品牌"
+      ],
+      "published": "2026-12-19",
+      "categoryLabel": "场景落地",
+      "id": 1648
+    },
+    {
+      "date": "2026-12-23",
+      "category": "security",
+      "title": "智能家电数字安全首迎国标：设备安全与隐私保护有了统一评价框架",
+      "summary": "距实施还有约 41 天，智能家电数字安全强制性国标即将落地，新增设备是否会被入侵、固件漏洞是否修补、用户作息数据与视频画面存放位置、第三方能否绕过授权读取数据等维度，从此有了统一的评价框架。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/ak8ogx5r/",
+      "keywords": [
+        "数字安全国标",
+        "智能家电",
+        "固件漏洞",
+        "隐私保护",
+        "统一评价框架"
+      ],
+      "published": "2026-12-22",
+      "categoryLabel": "数据安全",
+      "id": 1649
+    },
+    {
+      "date": "2026-12-23",
+      "category": "security",
+      "title": "《个人信息识别指南》解读：个人信息认定标准进一步明确",
+      "summary": "解读明确姓名等信息可直接识别特定自然人，电话号码、车辆牌照等可能通过关联资料间接识别个人，年龄、职业、居住地等信息也可通过组合缩小识别范围。识别口径的细化影响家庭多设备数据打通与授权边界。",
+      "source": "Lexology",
+      "url": "https://www.lexology.com/library/detail.aspx?g=fa9ce1c7-b60f-4de4-b155-347aab2f3ca1",
+      "keywords": [
+        "个人信息识别指南",
+        "间接识别",
+        "组合识别",
+        "认定标准",
+        "合规"
+      ],
+      "published": "2026-12-21",
+      "categoryLabel": "数据安全",
+      "id": 1650
     }
   ]
 }
