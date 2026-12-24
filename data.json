@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "news": [
     {
       "id": 1,
@@ -29515,6 +29515,346 @@
       "published": "2026-12-21",
       "categoryLabel": "数据安全",
       "id": 1650
+    },
+    {
+      "date": "2026-12-24",
+      "category": "tech",
+      "title": "Matter 规范发布 1.6.1 版本，智能家居互联标准持续演进",
+      "summary": "Matter 标准最新版本 1.6.1 于 2026 年 9 月 16 日发布，继续完善多生态与设备类型覆盖。Matter 已成为智能家居跨品牌互通的核心技术标准，各平台厂商加速适配。",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Matter_(standard)",
+      "keywords": [
+        "Matter协议",
+        "智能家居",
+        "互联互通",
+        "标准版本"
+      ],
+      "published": "2026-12-22",
+      "categoryLabel": "技术前沿",
+      "id": 1651
+    },
+    {
+      "date": "2026-12-24",
+      "category": "tech",
+      "title": "端侧 AI 越“本地”，为什么越离不开高性能 Wi-Fi？",
+      "summary": "端侧 AI 终端仍需要模型更新、账号同步、多设备协同、云端备份与数据回传，本地推理减少的是云端算力依赖而非连接需求。AI 交互对 Wi-Fi 吞吐、时延与抗干扰提出更高要求。",
+      "source": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261217A0951E00",
+      "keywords": [
+        "端侧AI",
+        "Wi-Fi",
+        "本地推理",
+        "智能家居"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "技术前沿",
+      "id": 1652
+    },
+    {
+      "date": "2026-12-24",
+      "category": "tech",
+      "title": "迈特芯余浩：端侧跑大模型，主控芯片还缺什么？",
+      "summary": "在 GAIR 2026 上，迈特芯提出端侧大模型推理对主控芯片与内存带宽提出新要求，将持续完善 3D 高带宽协处理器芯片与软件生态。目标是支撑 LLM、VLM、VLA 等模型在端侧落地。",
+      "source": "AI-Club",
+      "url": "https://www.ai-club.cn/news-article/88455",
+      "keywords": [
+        "端侧推理",
+        "协处理器",
+        "大模型",
+        "芯片"
+      ],
+      "published": "2026-12-23",
+      "categoryLabel": "技术前沿",
+      "id": 1653
+    },
+    {
+      "date": "2026-12-24",
+      "category": "tech",
+      "title": "Cloudflare 开源决策模型 Clef 2：面向 Workers AI 边缘路由与审计",
+      "summary": "Clef 2 专为低资源开销与边缘部署优化，面向边缘计算与 IoT 开发者，支持在 Workers AI 平台上做边缘路由决策与审计。",
+      "source": "界智通",
+      "url": "https://www.jieagi.com/aizixun/1938.html",
+      "keywords": [
+        "边缘计算",
+        "开源模型",
+        "边缘路由",
+        "IoT"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "技术前沿",
+      "id": 1654
+    },
+    {
+      "date": "2026-12-24",
+      "category": "policy",
+      "title": "智能家居强制国标真来了：共 5 项强制性国家标准进入落地阶段",
+      "summary": "《智能家居互联互通》系列共 5 项强制性国家标准草案涵盖局域网接入要求、局域网接入测试方法、公共指令集、物模型与安全规范。标准主要约束新上市产品，存量老家电不在追溯改造范围。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/aomgz897/",
+      "keywords": [
+        "强制性国标",
+        "智能家居",
+        "互联互通",
+        "物模型"
+      ],
+      "published": "2026-12-23",
+      "categoryLabel": "政策标准",
+      "id": 1655
+    },
+    {
+      "date": "2026-12-24",
+      "category": "policy",
+      "title": "工信部就《智能家居互联互通第1部分：局域网接入要求》等 6 项强标征求意见",
+      "summary": "2026 年 3 月工信部公开征求智能家居互联互通系列强制性国家标准制修订计划项目意见。相关工作已进入样机联调阶段，标准尚未正式发布，强制条款与过渡期以国标委公告为准。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/arzl5o5z/",
+      "keywords": [
+        "工信部",
+        "强制性标准",
+        "局域网接入",
+        "征求意见"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "政策标准",
+      "id": 1656
+    },
+    {
+      "date": "2026-12-24",
+      "category": "policy",
+      "title": "头部家电企业加码智能家居，焦点转向上游技术",
+      "summary": "《促进智能家居消费行动方案》提出统筹支持全屋智能家居购新，并要求加快制定智能家居互联互通等强制性国家标准。头部企业竞争焦点从单一入口转向上游技术与标准话语权。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-23/doc-inkfamyv6833837.shtml",
+      "keywords": [
+        "行动方案",
+        "全屋智能",
+        "家电企业",
+        "国家标准"
+      ],
+      "published": "2026-12-23",
+      "categoryLabel": "政策标准",
+      "id": 1657
+    },
+    {
+      "date": "2026-12-24",
+      "category": "policy",
+      "title": "全国网安标委发布《个人信息保护 个人信息识别指南》实践指南",
+      "summary": "《网络安全标准实践指南——个人信息保护 个人信息识别指南》给出个人信息识别方法，对识别要素进行阐释和示例。为智能家居、智慧养老等场景的个人信息处理者提供合规指引。",
+      "source": "全国网络安全标准化技术委员会",
+      "url": "https://www.tc260.org.cn/tc260/tzgg/202612/1f38ae6dffab47f5b7b3e432f3ceaaaf.shtml",
+      "keywords": [
+        "个人信息",
+        "识别指南",
+        "网络安全标准",
+        "合规"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "政策标准",
+      "id": 1658
+    },
+    {
+      "date": "2026-12-24",
+      "category": "product",
+      "title": "Aqara 扩展 Matter 支持：FP400 空间传感器与 Aqara 照明将接入 Home Assistant",
+      "summary": "Aqara 宣布 Home Assistant 将于 1 月为其空间多传感器 FP400 及 Aqara Matter 照明产品提供扩展支持。这将提升 Aqara 设备在开源生态中的跨平台可用性。",
+      "source": "Aqara Forum",
+      "url": "https://forum.aqara.com/t/home-assistant-matter-upgrade-coming-in-january-for-fp400-aqara-lights-huge-thanks-to-aqara/371069",
+      "keywords": [
+        "Aqara",
+        "Home Assistant",
+        "Matter",
+        "传感器"
+      ],
+      "published": "2026-12-19",
+      "categoryLabel": "产品方案",
+      "id": 1659
+    },
+    {
+      "date": "2026-12-24",
+      "category": "product",
+      "title": "协创数据：探索面向端侧 AI 设备与边缘智能体的算力配套方案",
+      "summary": "公司依托“云、边、端”分布式架构，持续探索面向端侧 AI 设备、边缘智能体的算力配套方案。FCloud 平台同步提升异构算力统一调度能力。",
+      "source": "财闻网",
+      "url": "https://www.caiwennews.com/article/1758569.shtml",
+      "keywords": [
+        "云边端",
+        "边缘智能体",
+        "算力调度",
+        "端侧AI"
+      ],
+      "published": "2026-12-22",
+      "categoryLabel": "产品方案",
+      "id": 1660
+    },
+    {
+      "date": "2026-12-24",
+      "category": "product",
+      "title": "AI 边缘网关在智慧园区设备管理中的应用",
+      "summary": "传统设备管理依赖云端处理，链路长、延迟高。AI 边缘网关在靠近设备的位置本地计算与推理，显著降低响应延迟，满足实时监控与快速响应需求。",
+      "source": "技象科技",
+      "url": "https://www.techphant.cn/blog/109984.html",
+      "keywords": [
+        "AI边缘网关",
+        "智慧园区",
+        "本地推理",
+        "低延迟"
+      ],
+      "published": "2026-12-23",
+      "categoryLabel": "产品方案",
+      "id": 1661
+    },
+    {
+      "date": "2026-12-24",
+      "category": "product",
+      "title": "边缘算力升级，工控机站上 AI 风口",
+      "summary": "新一代边缘工控机采用 12 核 Arm Cortex-A78AE CPU、2048 个 CUDA 核心与 64 个 Tensor Core，AI 性能最高可达 275 TOPS 量级，成为家庭网关与边缘节点的新形态。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/3991557482347529",
+      "keywords": [
+        "边缘算力",
+        "工控机",
+        "家庭网关",
+        "AI性能"
+      ],
+      "published": "2026-12-23",
+      "categoryLabel": "产品方案",
+      "id": 1662
+    },
+    {
+      "date": "2026-12-24",
+      "category": "product",
+      "title": "本地网关方案保障断网可用与数据隐私",
+      "summary": "以本地网关为核心的全屋智能方案强调断网可用与本地数据不出户，回应用户在签单前最关心的可靠性与隐私两大顾虑。",
+      "source": "微博（行业方案）",
+      "url": "https://weibo.com/2/detail/5377830382469144",
+      "keywords": [
+        "本地网关",
+        "断网可用",
+        "数据不出户",
+        "全屋智能"
+      ],
+      "published": "2026-12-20",
+      "categoryLabel": "产品方案",
+      "id": 1663
+    },
+    {
+      "date": "2026-12-24",
+      "category": "scenario",
+      "title": "苏州 AI 养老：养老公寓里的机器“小孙子”，八旬老人不再孤单",
+      "summary": "狮山怡养 AI 康养乐享园已有 27 家具身智能机器人企业参与共创，覆盖安防监护、健康管理、社交互动、智能护理多个场景，形成机器人协同的适老照护体系。",
+      "source": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261201A0FOIY00",
+      "keywords": [
+        "AI养老",
+        "具身智能",
+        "适老照护",
+        "安防监护"
+      ],
+      "published": "2026-12-23",
+      "categoryLabel": "场景落地",
+      "id": 1664
+    },
+    {
+      "date": "2026-12-24",
+      "category": "scenario",
+      "title": "重庆独居老人有了安全守护“小哨兵”：从一键呼救到一键响应",
+      "summary": "重庆以智能设备和数字赋能为抓手打造独居老人安全守护综合场景，针对居家意外“发现晚、处置不及时”痛点。守护老人的不只是设备，而是一整套协同联动的制度安排。",
+      "source": "华龙网",
+      "url": "https://www.cqnews.net/web/content_1584829898931859456.html",
+      "keywords": [
+        "一键呼救",
+        "独居老人",
+        "智慧养老",
+        "响应机制"
+      ],
+      "published": "2026-12-17",
+      "categoryLabel": "场景落地",
+      "id": 1665
+    },
+    {
+      "date": "2026-12-24",
+      "category": "scenario",
+      "title": "智博会观察：面向全球居家智能消费升级，重庆聚力“小场景”后的“大心思”",
+      "summary": "智慧厨房可预判烹饪程序，智慧阳台根据天气提前关窗，智慧客厅空调冷风避人。全屋设备像默契团队，自动协同调节温度、灯光与安防。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/3456747802744453",
+      "keywords": [
+        "全屋智能",
+        "场景协同",
+        "智博会",
+        "居家消费"
+      ],
+      "published": "2026-12-23",
+      "categoryLabel": "场景落地",
+      "id": 1666
+    },
+    {
+      "date": "2026-12-24",
+      "category": "scenario",
+      "title": "AI 智能体杀入家庭，全屋智能牌局怎么变？",
+      "summary": "AI 智能体进入智能家居场景后，设备间能否理解彼此指令成为关键。行业正通过公开协议等方式推进设备互通，Agent 协同成为全屋智能的新竞争维度。",
+      "source": "凤凰网科技",
+      "url": "https://tech.ifeng.com/c/8yxK3j1pSLB",
+      "keywords": [
+        "AI智能体",
+        "全屋智能",
+        "设备互通",
+        "萤石"
+      ],
+      "published": "2026-12-18",
+      "categoryLabel": "场景落地",
+      "id": 1667
+    },
+    {
+      "date": "2026-12-24",
+      "category": "security",
+      "title": "警惕！你的智能家电，正在成为家里的“网络后门”",
+      "summary": "文章梳理智能家电被攻击的典型手法：攻击者可篡改网络数据、拖慢网速，窃取上网记录与登录信息，埋下账号被盗风险。家庭设备安全防护需前置。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1118623550_121106854",
+      "keywords": [
+        "智能家电",
+        "网络漏洞",
+        "隐私泄露",
+        "账号安全"
+      ],
+      "published": "2026-12-23",
+      "categoryLabel": "数据安全",
+      "id": 1668
+    },
+    {
+      "date": "2026-12-24",
+      "category": "security",
+      "title": "1.6 万亿增量市场来了，6 个城市先行落地",
+      "summary": "智慧家庭相关产业规模快速扩张，多个城市率先落地配套政策与试点。中国建筑标准设计研究院总工程师肖明表示，“隐私数据不出户”和“可用不可见”是标准确立的两大重要原则。",
+      "source": "凤凰网财经",
+      "url": "https://finance.ifeng.com/c/8z6oJMH83O2",
+      "keywords": [
+        "隐私数据不出户",
+        "可用不可见",
+        "智慧家庭标准",
+        "试点城市"
+      ],
+      "published": "2026-12-24",
+      "categoryLabel": "数据安全",
+      "id": 1669
+    },
+    {
+      "date": "2026-12-24",
+      "category": "security",
+      "title": "远程协助老人手机桌面：2026 年两大方案横评",
+      "summary": "针对异地子女远程指导老人操作手机的高频痛点，主流方案以屏幕共享、手势引导为主要能力，同时强调操作留痕与隐私保护设计，降低误操作与信息泄露风险。",
+      "source": "微博（行业测评）",
+      "url": "https://weibo.com/2/detail/comos:nketcyf8534463",
+      "keywords": [
+        "适老化",
+        "远程协助",
+        "屏幕共享",
+        "隐私保护"
+      ],
+      "published": "2026-12-20",
+      "categoryLabel": "数据安全",
+      "id": 1670
     }
   ]
 }
