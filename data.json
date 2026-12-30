@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "news": [
     {
       "id": 1,
@@ -31777,6 +31777,380 @@
       "published": "2026-12-24",
       "categoryLabel": "数据安全",
       "id": 1778
+    },
+    {
+      "date": "2026-12-30",
+      "category": "tech",
+      "title": "CES 2027 前瞻丨三款家庭AI中枢拿下创新奖，本地大脑没网也能管家",
+      "summary": "CES 2027 创新奖中三款家庭AI中枢产品入选，分别来自 What's Matter（ModusHome AI Home Core）、ATLO（Nodi）与深圳厂商。共同方向是把本地推理能力下沉到家庭中枢设备，断网状态下仍可完成家庭自动化与管家式服务编排。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/aomm4lz6/",
+      "keywords": [
+        "家庭AI中枢",
+        "CES 2027",
+        "本地推理",
+        "创新奖"
+      ],
+      "published": "2026-12-29",
+      "categoryLabel": "技术前沿",
+      "id": 1779
+    },
+    {
+      "date": "2026-12-30",
+      "category": "tech",
+      "title": "2026“端侧AI战事”升级，苹果谷歌们在拼什么？",
+      "summary": "端侧AI竞争从单一芯片参数转向系统级能力，苹果在 WWDC2026 推出 AFM3 系列端侧大模型框架。文章判断端侧模型不会以独立大模型产品形态出现，而是嵌入汽车、手机、可穿戴设备与智能家居等具体场景。",
+      "source": "36氪",
+      "url": "https://m.36kr.com/p/3864280705520640/",
+      "keywords": [
+        "端侧AI",
+        "AFM3",
+        "智能家居",
+        "系统级能力"
+      ],
+      "published": "2026-12-29",
+      "categoryLabel": "技术前沿",
+      "id": 1780
+    },
+    {
+      "date": "2026-12-30",
+      "category": "tech",
+      "title": "AI由云入端：面壁智能何以定义“真正的端侧”？",
+      "summary": "面壁智能于 2026 年 12 月开源全球首个原生端侧智能体基座 MiniCPM5-15B-A2.5B，以极小激活参数承载大模型能力。其思路是端侧承接对时延、隐私与成本敏感的任务，复杂任务再回退云侧协同。",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/t/2026-12-28/doc-inkftitx0085543.shtml",
+      "keywords": [
+        "端侧智能体",
+        "MiniCPM5",
+        "开源基座",
+        "云边协同"
+      ],
+      "published": "2026-12-28",
+      "categoryLabel": "技术前沿",
+      "id": 1781
+    },
+    {
+      "date": "2026-12-30",
+      "category": "tech",
+      "title": "从NPU 4.0到GPNPU，国科微要做端侧AI的“筑基者”",
+      "summary": "国科微 NPU 已完成三轮迭代，GK7205V1、GK6900/GK6901 等端侧 AI 芯片陆续发布，新一代 GK-NPU4.0 计划 2027 年商业量产，公司募资 50.61 亿元投入端侧 AI 芯片研发。端侧芯片竞争正从硬件参数转向系统能力。",
+      "source": "芯智讯",
+      "url": "https://www.icsmart.cn/145733",
+      "keywords": [
+        "NPU 4.0",
+        "国科微",
+        "端侧AI芯片",
+        "GK6901"
+      ],
+      "published": "2026-12-26",
+      "categoryLabel": "技术前沿",
+      "id": 1782
+    },
+    {
+      "date": "2026-12-30",
+      "category": "policy",
+      "title": "工信部5项《智能家居互联互通》强制性国标已集体立项",
+      "summary": "工信部已为《智能家居互联互通》系列 5 项强制性国家标准集体立项，覆盖局域网接入要求、局域网接入测试方法、公共指令集、物模型与安全规范五大板块。与以往推荐性标准不同，强制性国标直接约束新上市产品。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/ak88n92k/",
+      "keywords": [
+        "强制性国标",
+        "智能家居互联互通",
+        "工信部",
+        "物模型"
+      ],
+      "published": "2026-12-26",
+      "categoryLabel": "政策标准",
+      "id": 1783
+    },
+    {
+      "date": "2026-12-30",
+      "category": "policy",
+      "title": "上海：支持“云边端”智算芯片技术攻关，开展近存计算、存算一体、光计算等架构创新",
+      "summary": "上海市人民政府办公厅印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》，明确支持“云边端”智算芯片技术攻关，推动近存计算、存算一体、光计算等前沿架构创新，并加快高性能服务器与标准化超节点研发迭代。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1121239869_313745",
+      "keywords": [
+        "云边端",
+        "智算芯片",
+        "模塑申城",
+        "存算一体"
+      ],
+      "published": "2026-12-29",
+      "categoryLabel": "政策标准",
+      "id": 1784
+    },
+    {
+      "date": "2026-12-30",
+      "category": "policy",
+      "title": "上海支持智能新品纳入以旧换新范围",
+      "summary": "12月29日上海市人民政府办公厅公布“模塑申城”实施方案，提出加快培育新型智能终端产品，支持符合条件的新产品纳入家电以旧换新政策范围。地方补贴与智能新品供给的联动有望降低家庭智能化改造成本。",
+      "source": "新浪科技",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfvace5603319.shtml",
+      "keywords": [
+        "以旧换新",
+        "智能终端",
+        "上海政策",
+        "消费补贴"
+      ],
+      "published": "2026-12-29",
+      "categoryLabel": "政策标准",
+      "id": 1785
+    },
+    {
+      "date": "2026-12-30",
+      "category": "policy",
+      "title": "中央经济工作会议提出优化消费品以旧换新政策，商务部称2027年将强化精准分类施策",
+      "summary": "12月9日至10日中央经济工作会议部署培育和激发内需潜力，提出优化消费品以旧换新政策。商务部在例行发布会介绍明年将同相关部门优化实施机制，全国财政工作会议亦明确要优化支持范围与补贴标准。",
+      "source": "澎湃新闻",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34793636",
+      "keywords": [
+        "以旧换新",
+        "中央经济工作会议",
+        "精准分类施策",
+        "补贴标准"
+      ],
+      "published": "2026-12-26",
+      "categoryLabel": "政策标准",
+      "id": 1786
+    },
+    {
+      "date": "2026-12-30",
+      "category": "policy",
+      "title": "“十五五”规划纲要：实施数字消费提升行动，制定智能家居互联互通标准",
+      "summary": "《中华人民共和国国民经济和社会发展第十五个五年规划纲要》提出实施数字消费提升行动，推动智能新产品应用，并制定智能家居互联互通标准，推广柔性化定制化消费品生产模式，为智慧家庭产业确立中期政策框架。",
+      "source": "国家发展改革委",
+      "url": "https://www.ndrc.gov.cn/fggz/fzzlgh/gjfzgh/202603/U020260317369114704096.pdf",
+      "keywords": [
+        "十五五规划",
+        "数字消费",
+        "智能家居标准",
+        "互联互通"
+      ],
+      "published": "2026-12-28",
+      "categoryLabel": "政策标准",
+      "id": 1787
+    },
+    {
+      "date": "2026-12-30",
+      "category": "product",
+      "title": "绿联将于1月7日AIoT发布会带来UGOS、HomeAgent、MasterAgent和NAS新品",
+      "summary": "绿联预告 1 月 7 日 AIoT 发布会，届时将发布 UGOS、HomeAgent、MasterAgent 以及 NAS 新品。HomeAgent 与 MasterAgent 的命名指向家庭侧多 Agent 协同架构，NAS 承担家庭数据本地存储与调度职责。",
+      "source": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261221A0DGKE00",
+      "keywords": [
+        "绿联",
+        "HomeAgent",
+        "AIoT",
+        "NAS"
+      ],
+      "published": "2026-12-24",
+      "categoryLabel": "产品方案",
+      "id": 1788
+    },
+    {
+      "date": "2026-12-30",
+      "category": "product",
+      "title": "LG 发布双足家用机器人 CLOiD，CES 2027 拉斯维加斯亮相",
+      "summary": "LG Electronics 在拉斯维加斯 LG World Premiere 上发布双足家用机器人 CLOiD，将于 2027 年 1 月 5 日亮相 CES。韩国与中国厂商在 AI 家电与家用机器人领域的正面竞争正式开启。",
+      "source": "CHOSUNBIZ",
+      "url": "https://biz.chosun.com/en/en-it/2026/12/29/4ZNIG2QSBRARBDQINNVMV6F6UY/",
+      "keywords": [
+        "LG CLOiD",
+        "双足机器人",
+        "家用机器人",
+        "CES 2027"
+      ],
+      "published": "2026-12-29",
+      "categoryLabel": "产品方案",
+      "id": 1789
+    },
+    {
+      "date": "2026-12-30",
+      "category": "product",
+      "title": "MEMKEE 将 CES 首发主动式家庭智能体 MEMKEE MIND，本地运行 AI Agent",
+      "summary": "MEMKEE 将在 CES 首次全球展示主动式家庭智能体 MEMKEE MIND。这是一款配备两轴转动的带屏桌面机器人，屏幕可上下调节、左右转动，并在本地运行 AI Agent 实现主动式家庭交互。",
+      "source": "网易订阅",
+      "url": "https://www.163.com/dy/article/LF1C038B05118DFD.html",
+      "keywords": [
+        "MEMKEE MIND",
+        "家庭智能体",
+        "本地AI Agent",
+        "桌面机器人"
+      ],
+      "published": "2026-12-26",
+      "categoryLabel": "产品方案",
+      "id": 1790
+    },
+    {
+      "date": "2026-12-30",
+      "category": "product",
+      "title": "物奇微多模态3D视觉芯片 WQ5008 落地智慧入户、智慧厨房两大场景",
+      "summary": "物奇微 WQ5008 依托多模态3D硬件加速、高能效NPU与金融级安全体系，为小米 AI 大模型智能门锁与海尔 AI 微蒸烤一体机提供端侧视觉算力支撑，代表 3D 感知芯片在家居入口与厨电场景的商用落地。",
+      "source": "微博",
+      "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405379656416362702",
+      "keywords": [
+        "WQ5008",
+        "3D视觉芯片",
+        "端侧算力",
+        "智慧入户"
+      ],
+      "published": "2026-12-25",
+      "categoryLabel": "产品方案",
+      "id": 1791
+    },
+    {
+      "date": "2026-12-30",
+      "category": "scenario",
+      "title": "1.6万亿增量市场来了，这6个城市先行落地",
+      "summary": "国家发展改革委公布 136 项标志性重大应用场景项目清单，“数字家庭全产业链培育和开放场景”位列其中，建设期三年，将在深圳、青岛、宁波、合肥、东莞、金华 6 城先行落地，湖北、广东等地已出台数字家庭建设地方标准。",
+      "source": "21经济网",
+      "url": "https://www.21jingji.com/article/20261224/herald/d9a9a9005f8a640b67d973adad85b418.html",
+      "keywords": [
+        "数字家庭",
+        "重大应用场景",
+        "六城试点",
+        "发改委清单"
+      ],
+      "published": "2026-12-24",
+      "categoryLabel": "场景落地",
+      "id": 1792
+    },
+    {
+      "date": "2026-12-30",
+      "category": "scenario",
+      "title": "数字家庭场景加速进社区，碧桂园服务“零号居民”已交付超2200台",
+      "summary": "碧桂园服务在深圳市龙岗区美域蓝湾小区推进“零号居民”设备交付，累计超 2200 台。小区门禁、楼栋大门与电梯加装物联感知设备后，机器人可穿行楼栋、自主乘梯。",
+      "source": "观点网",
+      "url": "https://www.guandian.hk/article/20261224/647932.html",
+      "keywords": [
+        "零号居民",
+        "智慧社区",
+        "机器人乘梯",
+        "碧桂园服务"
+      ],
+      "published": "2026-12-24",
+      "categoryLabel": "场景落地",
+      "id": 1793
+    },
+    {
+      "date": "2026-12-30",
+      "category": "scenario",
+      "title": "扬州建成267个颐养社区，智慧养老服务平台将智能安防、健康监测融入居家养老",
+      "summary": "扬州已建成 267 个颐养社区，织密“家门口”养老服务网络。当地建成市级智慧养老服务平台，将智能安防、健康监测等功能融入居家养老服务，实现突发情况信息实时推送。",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1119638865_121106832",
+      "keywords": [
+        "智慧养老平台",
+        "颐养社区",
+        "居家养老",
+        "健康监测"
+      ],
+      "published": "2026-12-25",
+      "categoryLabel": "场景落地",
+      "id": 1794
+    },
+    {
+      "date": "2026-12-30",
+      "category": "scenario",
+      "title": "黄浦打通三大养老场景，把专业照护“搬”进家门",
+      "summary": "上海黄浦区推动长者“不离家、不离亲”，以家庭照护床等标杆设备为起点完成智慧养老院建设，并自主搭建社区一体化养老云平台，统筹三大养老场景信息，实现专业照护服务的家庭内闭环。",
+      "source": "澎湃新闻",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34798270",
+      "keywords": [
+        "家庭照护床",
+        "养老云平台",
+        "黄浦区",
+        "居家照护"
+      ],
+      "published": "2026-12-27",
+      "categoryLabel": "场景落地",
+      "id": 1795
+    },
+    {
+      "date": "2026-12-30",
+      "category": "scenario",
+      "title": "居家养老，保险能帮上什么忙？浙江探路“保险+社区”新解法",
+      "summary": "浙江探索“保险+社区”居家养老模式，驿站配备 7×24 小时远程视频问诊机，9 秒接通医生；居家智能监护体验区模拟烟感报警、燃气泄漏等场景，驿站可协助家庭做智能化改造。",
+      "source": "21财经",
+      "url": "https://m.21jingji.com/article/20261224/herald/6767b9cd258a68395ca95105981c333f.html",
+      "keywords": [
+        "保险+社区",
+        "居家养老",
+        "智能监护",
+        "燃气报警"
+      ],
+      "published": "2026-12-24",
+      "categoryLabel": "场景落地",
+      "id": 1796
+    },
+    {
+      "date": "2026-12-30",
+      "category": "security",
+      "title": "家庭摄像头数据泄露风险：从账户保护到云端安全的完整防线",
+      "summary": "家庭摄像头原本为提升安全感而安装，但账户管理、设备配置与云端服务任一环节出现漏洞，都可能使其成为隐私外泄通道。文章给出从强口令、固件更新到云端存储加密与访问审计的系统性防线。",
+      "source": "flthf",
+      "url": "https://www.flthf.com/news/2026-12-28_eebfd7.html",
+      "keywords": [
+        "摄像头安全",
+        "账户安全",
+        "云端存储",
+        "固件更新"
+      ],
+      "published": "2026-12-28",
+      "categoryLabel": "数据安全",
+      "id": 1797
+    },
+    {
+      "date": "2026-12-30",
+      "category": "security",
+      "title": "韩国12万台摄像头被黑一年后，买家用摄像头我先看星级再谈画质",
+      "summary": "以韩国大规模摄像头被入侵事件为背景，文章提示设备安全评级的重要性；并披露安徽蚌埠独居居民将摄像头交维修人员并提供验证码后，当晚镜头自行转向卧室、陌生账号查看 13 次的案例。",
+      "source": "什么值得买",
+      "url": "https://post.smzdm.com/p/arzz9m8q/",
+      "keywords": [
+        "摄像头入侵",
+        "验证码泄露",
+        "安全评级",
+        "家庭监控"
+      ],
+      "published": "2026-12-26",
+      "categoryLabel": "数据安全",
+      "id": 1798
+    },
+    {
+      "date": "2026-12-30",
+      "category": "security",
+      "title": "男子潜入邻居家安装摄像头偷窥，被判刑8个月",
+      "summary": "被告人董某因满足偷窥欲，购买摄像头并两次侵入邻居王某家中，将摄像头安装在卧室正对床的书桌抽屉下，通过关联软件在线偷窥，被法院判处有期徒刑8个月，构成对家庭隐私的刑事侵害。",
+      "source": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261226A04ZHB00",
+      "keywords": [
+        "偷窥摄像头",
+        "侵犯隐私",
+        "判刑",
+        "家庭安全"
+      ],
+      "published": "2026-12-26",
+      "categoryLabel": "数据安全",
+      "id": 1799
+    },
+    {
+      "date": "2026-12-30",
+      "category": "security",
+      "title": "《领航国际》多模态端侧模型技术解析：本地隐私约束的实现路径与工程取舍",
+      "summary": "文章指出隐私保护在实际工程中远不止“不上传数据”一条，至少包含四层约束要求，并系统解析多模态端侧模型在本地处理条件下的实现路径与算力、内存取舍问题。",
+      "source": "山东省互联网协会",
+      "url": "https://www.sdshzs.org/news/2026-12-24_6f0b16.html",
+      "keywords": [
+        "端侧模型",
+        "隐私约束",
+        "多模态",
+        "本地处理"
+      ],
+      "published": "2026-12-24",
+      "categoryLabel": "数据安全",
+      "id": 1800
     }
   ]
 }
